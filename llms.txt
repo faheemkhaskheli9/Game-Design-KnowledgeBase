@@ -28,6 +28,7 @@
 
 ## process
 
+- [Art style cohesion with mixed asset sources](process/art-style-cohesion.md): A game built from several asset packs often reads as a collage.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
 

@@ -129,6 +129,7 @@ first playable with one level and placeholder art (weeks) -> vertical slice
 - [[core-gameplay-loop]] - the loop whose fun you are trying to find first.
 - [[playtesting-and-metrics]] - how to observe a prototype session.
 - [[game-feel-and-juice]] - the toy-level feel of movement and action.
+- [[art-style-cohesion]] - replacing mixed placeholder packs with one style once the look is judged.
 - [[design-review-checklist]] - a review pass before escalating fidelity.
 
 ## References
