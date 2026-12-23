@@ -9,7 +9,7 @@ use_cases:
   - "pace unlocks so the game keeps introducing new things"
   - "our endgame is a treadmill and numbers keep inflating"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-23
 sources:
   - https://gamebalanceconcepts.wordpress.com/
   - https://www.artofgamedesign.com/
@@ -31,6 +31,7 @@ A progression system is the structure through which a player gets better, gets m
 - **Prestige / reset loops**: the player voluntarily resets progress for a permanent multiplier (idle games, some ARPGs' seasonal ladders). It restarts the fast early game on top of a slow late game.
 - **Power creep**: each release must beat the last, so old content becomes obsolete and balance drifts. It is the vertical-progression disease.
 - **Unlock pacing**: the schedule on which new mechanics, tools and content appear. Often more important than the XP curve itself.
+- **Use-based (learn-by-doing) progression**: each attribute or skill gains XP only from the actions that use it, with no character level. Skyrim scales an action's base XP by a per-skill use multiplier plus an offset, and the cost of the next point grows about with the square of the skill level (UESP, Skyrim:Leveling). Kenshi multiplies training XP by the gap between your skill and the opponent's opposing skill: from about x6 when the opponent is far stronger down to x0.1 once you are well past them, and by up to about x1.67 when you are outnumbered (Kenshi wiki, "Stronger Opponent Logic"; community-measured, the formula is not public). The general rule: XP = base x (effort actually spent) x f(challenge / own skill), where f falls toward a floor for trivial work, so grinding easy targets stops paying and hard, costly actions pay most.
 
 ## When to use / scenarios
 - Playtesters say "I am not sure what I am working toward" - add a visible ladder with a next step always within about one session.
@@ -89,4 +90,6 @@ Run it and read the shape: linear reaches level 60 in about 6 hours, while polyn
 - Adams and Dormans, "Game Mechanics: Advanced Game Design" (progression mechanisms and escalation).
 - Supergiant Games, Hades overview: https://en.wikipedia.org/wiki/Hades_(video_game)
 - Cellar Door Games, Rogue Legacy overview: https://en.wikipedia.org/wiki/Rogue_Legacy
+- UESP, Skyrim:Leveling (skill use multiplier and offset, skill improve cost): https://en.uesp.net/wiki/Skyrim:Leveling
+- Kenshi wiki, Stronger Opponent Logic (training XP vs the opponent's skill gap): https://www.kenshi.wiki/w/Stronger_Opponent_Logic
 - Nicholas Lovell, "The Curve" and the GamesBrief blog on long-term engagement: https://www.gamesbrief.com/
