@@ -82,6 +82,7 @@ Design checklist for each tutorial beat:
 - Assuming all platforms share mental models: a mobile player expects touch gestures to be self-evident; a PC player may expect a key-rebind menu in the first minute.
 
 ## Related
+- [[hud-and-menu-ux]] - what the HUD must show, and how to keep it readable.
 - [[level-design-and-pacing]] - the introduce/develop/twist structure is the backbone of level-based teaching.
 - [[retention-and-session-design]] - the first session is the first retention test.
 - [[playtesting-and-metrics]] - funnel analytics and observation find where onboarding fails.

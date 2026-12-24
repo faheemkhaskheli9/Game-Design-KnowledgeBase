@@ -44,6 +44,7 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Currency inflation, everything is cheap or unaffordable | [[game-economy-sources-and-sinks]] |
 | Fights are repetitive | [[combat-and-encounter-design]], [[level-design-and-pacing]], [[meaningful-choices]] |
 | Players get lost or skip content | [[level-design-and-pacing]], [[onboarding-and-tutorials]] |
+| Cluttered HUD, unreadable or confusing menus | [[hud-and-menu-ux]], [[onboarding-and-tutorials]], [[playtesting-and-metrics]] |
 | Story does not land, players skip it | [[narrative-and-player-agency]], [[level-design-and-pacing]] |
 | Adding PvP, co-op or social features | [[multiplayer-and-social-play]], [[game-balance]], [[player-motivation-and-player-types]] |
 | Monetization or live-ops without dark patterns | [[retention-and-session-design]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
