@@ -8,7 +8,7 @@ use_cases:
   - "How should I scope and sequence early development?"
   - "When should we kill or pivot a concept?"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
   - https://www.gdcvault.com/

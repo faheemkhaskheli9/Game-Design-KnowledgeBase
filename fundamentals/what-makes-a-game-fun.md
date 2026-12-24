@@ -8,7 +8,7 @@ use_cases:
   - "We keep adding features and the game does not feel any better"
   - "Design discussions turn into taste arguments with no shared frame"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - http://users.cs.northwestern.edu/~hunicke/MDA.pdf
   - https://www.theoryoffun.com/

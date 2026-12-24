@@ -9,7 +9,7 @@ use_cases:
   - "I am building a turn-based or creature-battler combat system with type matchups"
   - "encounters come too fast or too slow and the pacing feels flat"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - "https://gamebalanceconcepts.wordpress.com"
   - "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions"

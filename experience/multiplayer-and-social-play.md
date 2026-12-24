@@ -11,7 +11,7 @@ use_cases:
   - "designing an asymmetric multiplayer game like one versus many"
   - "I want a multiplayer game that works without both players online at once"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://en.wikipedia.org/wiki/Elo_rating_system
   - http://www.glicko.net/glicko/glicko.pdf
@@ -29,7 +29,7 @@ Multiplayer design shapes how people relate to each other through the game: whet
 - **Skill rating**: a number estimating strength so matches are close. Elo updates after each game from expected vs actual result. Glicko adds a rating deviation (uncertainty), so new or inactive players move faster. TrueSkill (Microsoft) models each player as a mean and uncertainty and handles teams and free-for-all.
 - **Matchmaking goals**: close matches, short queues, low latency. They conflict; tune the trade-off, do not pretend all three are free.
 - **Relatedness** (self-determination theory): players stay for people. Features creating social bonds: guilds or clans, friends lists, gifting, trading, shared goals, voice or emotes.
-- **Asymmetric multiplayer**: players have different roles and power (Dead by Daylight, Evolve, Mario Party-style one versus three), so balance is about experience and win rate across roles, not identical tools.
+- **Asymmetric multiplayer**: players have different roles and power (Dead by Daylight; Evolve, whose official servers have closed; Mario Party-style one versus three), so balance is about experience and win rate across roles, not identical tools.
 - **Spectating and async play**: watching (esports, Twitch) and non-simultaneous play (Words With Friends, Clash Royale replays, Dark Souls messages and bloodstains, Animal Crossing visits) extend multiplayer beyond synchronous sessions.
 - **Anti-griefing design**: reduce the tools for harm and the payoff for it, rather than only punishing after the fact.
 

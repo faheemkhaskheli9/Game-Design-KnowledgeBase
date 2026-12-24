@@ -9,7 +9,7 @@ use_cases:
   - "how much screen shake, particles and sound should I add"
   - "the game works mechanically but is not satisfying to play moment to moment"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - http://www.game-feel.com/
   - https://www.youtube.com/watch?v=AJdEqssNZ-U

@@ -9,7 +9,7 @@ use_cases:
   - "I have a spreadsheet of stats and need to know if it is balanced"
   - "asymmetric factions or characters feel unfair against each other"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - "https://gamebalanceconcepts.wordpress.com"
   - "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions"
@@ -24,7 +24,7 @@ Balance is the practice of tuning a game's numbers and relationships so that the
 - **Dominant strategy**: an option that is best regardless of what the opponent or situation does. It kills choice, see [[meaningful-choices]].
 - **Intransitive relationships**: A beats B, B beats C, C beats A (rock-paper-scissors). They stop any single option from dominating and create counterplay. Fire/Water/Grass in Pokemon is the best-known example.
 - **Cost curve / power budget**: every option has a cost; its total benefit should equal what the cost buys, using a common currency such as mana, gold or points. Outliers on the curve are either bargains (overpowered) or traps.
-- **Symmetric vs asymmetric balance**: symmetric games (Chess pieces, mirror matches) are balanced by construction; asymmetric ones (StarCraft factions, Root, Overwatch heroes) are balanced by approximately equal win rates and by different play patterns, never identical power.
+- **Symmetric vs asymmetric balance**: symmetric games (Chess, mirror matches) give both sides the same tools, so only turn order or map side needs correcting (White scores roughly 52 to 56 percent in Chess); asymmetric ones (StarCraft factions, Root, Overwatch heroes) are balanced by approximately equal win rates and by different play patterns, never identical power.
 - **Fun over fair**: numbers that are perfectly fair but dull are worse than slightly lopsided options that are exciting. Players tolerate "strong but telegraphed" far better than "weak but safe".
 - **Win rate and pick rate**: the two metrics to read together. High pick and high win rate means overpowered; high pick and low win rate means a trap that looks good; low pick and high win rate means undiscovered or too hard.
 - **Degenerate strategies**: tactics that exploit a rule loophole (infinite combos, stalling) and break the intended experience.
@@ -39,7 +39,7 @@ Balance is the practice of tuning a game's numbers and relationships so that the
 ## How it works / example
 Method (after Ian Schreiber's balance course): choose a currency, price each option, then check against the curve, then simulate, then playtest.
 
-1. **Pick a cost resource and fit a line.** In many card games, each mana point buys roughly a fixed amount of stats. Hearthstone's vanilla minions were famously on the curve of 2x+1 total stats for x mana (commonly cited by players; check against the current game before using the exact numbers).
+1. **Pick a cost resource and fit a line.** In many card games, each mana point buys roughly a fixed amount of stats. Hearthstone's early text-free minions sat near 2x+1 total stats for x mana, a benchmark players called the vanilla test. Newer cards have moved past it, which is power creep in action.
 2. **Price abilities in the same currency** (a draw is worth some stats, a charge is worth some stats) by testing, then keep a table.
 3. **Check outliers**, then decide: an option above the curve must be nerfed or given a downside; below the curve is a trap or must have a hidden utility.
 4. **Test the matchups** with a simulation or a matrix of win rates.
@@ -109,4 +109,5 @@ Patch strategy:
 - Ernest Adams and Joris Dormans, "Game Mechanics: Advanced Game Design" (2012).
 - Jesse Schell, "The Art of Game Design", chapter on balance and lenses of fairness and meaningful choices.
 - Sid Meier, "Interesting Decisions", GDC 2012: https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions
+- First-move advantage in chess: https://en.wikipedia.org/wiki/First-move_advantage_in_chess
 - Elias, Garfield, Gutschera, "Characteristics of Games" (2012).

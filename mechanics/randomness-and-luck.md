@@ -9,7 +9,7 @@ use_cases:
   - "I want replayability but not frustration from random outcomes"
   - "players do not trust the displayed hit chance or drop rate"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - "https://gamebalanceconcepts.wordpress.com"
   - "https://dota2.fandom.com/wiki/Random_Distribution"

@@ -8,7 +8,7 @@ use_cases:
   - "Different players want different things; how do I design for all of them?"
   - "Players stopped enjoying the game once we added rewards"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://selfdeterminationtheory.org/
   - https://mud.co.uk/richard/hcds.htm

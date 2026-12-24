@@ -9,7 +9,7 @@ use_cases:
   - "pace unlocks so the game keeps introducing new things"
   - "our endgame is a treadmill and numbers keep inflating"
 status: draft
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 sources:
   - https://gamebalanceconcepts.wordpress.com/
   - https://www.artofgamedesign.com/

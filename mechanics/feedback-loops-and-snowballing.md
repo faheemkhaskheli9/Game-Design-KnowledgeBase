@@ -9,7 +9,7 @@ use_cases:
   - "my racing or party game feels unfair because of rubber-banding"
   - "I need a system that makes a game end in a satisfying finish"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - "https://gamebalanceconcepts.wordpress.com"
   - "https://machinations.io"

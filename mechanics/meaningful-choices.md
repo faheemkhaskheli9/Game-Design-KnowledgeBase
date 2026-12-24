@@ -9,7 +9,7 @@ use_cases:
   - "one build or strategy always wins and the rest feel like traps"
   - "how do I tell if a decision in my game is actually a decision?"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions"
   - "https://gamebalanceconcepts.wordpress.com"

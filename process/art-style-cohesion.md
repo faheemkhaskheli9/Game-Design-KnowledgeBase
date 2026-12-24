@@ -7,7 +7,7 @@ use_cases:
   - "players say the graphics look cheap or generic"
   - "choosing which free or bought assets to keep in a 3D game"
 status: draft
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 sources:
   - https://www.wayline.io/blog/asset-packs-vs-kitbashing
   - https://unity.com/blog/game-art-styles-guide
