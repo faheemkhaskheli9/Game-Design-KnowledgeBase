@@ -9,11 +9,9 @@ use_cases:
 status: draft
 last_verified: 2026-12-23
 sources:
-  - https://www.wayline.io/blog/unity-asset-pack-visual-consistency
-  - https://www.wayline.io/blog/troubleshooting-asset-pack-style-clashes-solutions
-  - https://www.wayline.io/blog/avoid-pitfalls-mixing-game-art-styles
+  - https://www.wayline.io/blog/asset-packs-vs-kitbashing
   - https://unity.com/blog/game-art-styles-guide
-  - https://bugnet.io/blog/how-to-avoid-the-asset-store-look
+  - https://bugnet.io/blog/how-to-make-good-game-art-when-you-cant-draw
 ---
 
 # Art style cohesion with mixed asset sources
@@ -75,7 +73,6 @@ Worked case (a semi-realistic 3D action RPG, 2026):
 - [[prototyping-and-finding-the-fun]] - placeholder art is fine while prototyping; cohesion matters once the look is judged.
 
 ## References
-- Wayline, "Unity asset pack visual consistency" and "Troubleshooting asset pack style clashes".
-- Wayline, "Avoid pitfalls mixing game art styles".
+- Wayline, "When to Use Asset Packs Instead of Kitbashing".
 - Unity blog, "Finding a visual style for your game".
-- Bugnet, "How to avoid the asset store look".
+- Bugnet, "How to Make Good Game Art When You Can't Draw".

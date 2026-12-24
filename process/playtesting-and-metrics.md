@@ -10,7 +10,7 @@ use_cases:
 status: draft
 last_verified: 2026-10-14
 sources:
-  - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781138098770
+  - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
   - https://www.gdcvault.com/
   - https://www.gamedeveloper.com/
 ---
@@ -135,7 +135,7 @@ gave up. The diagnosis is a readability problem, and more health makes it worse.
 
 ## References
 - Tracy Fullerton, *Game Design Workshop* (chapters on playtesting methods):
-  https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781138098770
+  https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
 - Jesse Schell, *The Art of Game Design* (playtesting lenses).
 - GDC Vault: talks on playtesting, user research and telemetry
   (e.g., Halo and Valve analyses): https://www.gdcvault.com/

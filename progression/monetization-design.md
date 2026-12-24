@@ -11,13 +11,17 @@ status: draft
 last_verified: 2026-12-24
 review_days: 90
 sources:
-  - https://www.reedsmith.com/articles/pegi-launches-interactive-risk-categories-overhauls-age-ratings-for-loot-boxes-in-game-spending-and-communication-features/
+  - https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
+  - https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items
+  - https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key+principles+on+in-game+virtual+currencies.pdf
   - https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act_0.pdf
-  - https://www.reedsmith.com/articles/qas-on-the-eu-consumer-protection-authorities-joint-guidance-paper/
-  - https://www.mayerbrown.com/en/insights/publications/2026/04/enforcement-of-brazils-eca-digital-introduces-new-obligations-for-companies
+  - https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained
+  - https://www.gamingcommission.be/sites/default/files/2024-12/Workshop%2020240130%20-%20Report%20(EN).pdf
+  - https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
   - https://ftc.gov/business-guidance/blog/2025/01/level-tips-businesses-ftcs-settlement-genshin-impact-developer-hoyoverse
   - https://www.classification.gov.au/about-us/media-and-news/news/new-classifications-for-gambling-content-video-games
   - https://www.raadvanstate.nl/actueel/nieuws/@130206/dwangsom-onterecht-opgelegd-loot-boxes/
+  - https://support.google.com/googleplay/android-developer/answer/16954621
 ---
 
 # Monetization design and current rules
@@ -59,18 +63,20 @@ pressure as of December 2026. The rules move fast and this is design guidance, n
 
 | Where | Status | What it means for design |
 |---|---|---|
-| PEGI (Europe) | In force for games submitted from June 2026; already rated games are generally not re-rated | Paid random items: PEGI 16 by default. Time- or quantity-limited offers: at least PEGI 12. NFT or blockchain trading: PEGI 18. Daily quests, streaks and unrestricted chat are also assessed |
-| EU consumer authorities | Key principles, March 2025; not binding, but they show how existing law is read | Show the real-money price; do not hide cost behind several currencies; do not force buying unwanted currency; respect withdrawal rights; protect children |
-| EU Digital Fairness Act | **Proposal only**, COM(2026) 1100, 11 November 2026 | Would ban paid loot boxes and pay-to-win for minors, turn paid currency off by default for them, require odds for adults, and let adults switch off compulsive-use features such as streaks. May change in Parliament and Council |
-| Belgium | Regulator position since 2018 | Paid loot boxes are treated as gambling; many publishers remove them there |
+| PEGI (Europe) | In force for games submitted from June 2026. Since October 2026 PEGI is also re-rating some existing digital-only games | Paid random items: PEGI 16, or 18 for social casino games; existing games rated 3, 7 or 12 that have them move to 16. Time- or quantity-limited offers: PEGI 12, or 7 if spending is off by default. Daily quests and streaks: PEGI 7, or 12 if players lose something by not returning. NFT trading, or chat with no block, mute or moderation: PEGI 18 |
+| EU consumer authorities | Key principles, March 2025; not binding, but they show how existing law is read. In 2026 the authorities opened coordinated action against nine game companies | Show the real-money price; do not hide cost behind several currencies; do not force buying unwanted currency; respect withdrawal rights; protect children |
+| EU Digital Fairness Act | **Proposal only**, COM(2026) 1100, 11 November 2026 | For minors: no paid random items (Art. 15), no pay-to-win or pay-to-progress (Art. 16), paid currency off by default (Art. 14). For everyone: odds shown and a way to switch paid random items off. Adults can switch off addictive features (Art. 17). May change in Parliament and Council |
+| EU KIDS Act | **Proposal only**, COM(2026) 681, 17 September 2026 | Would keep minors away from loot boxes and similar items, and add age recommendations and parental controls for online games. May change |
+| Belgium | Regulator position since 2018; enforcement has proved difficult | Paid loot boxes are treated as gambling. A January 2024 regulator workshop did not favour a general ban, so check the current position before release |
 | Netherlands | Council of State, 9 March 2022 | The penalty against EA over FIFA packs was overturned: the packs were part of a wider game of skill |
-| Brazil | Law 15.211/2025, in force since 17 March 2026 | Loot boxes prohibited in games aimed at, or likely to be used by, minors; age checks or a version without them |
+| Brazil | Law 15.211/2025, Art. 20, in force since 17 March 2026 | Loot boxes prohibited in games aimed at, or likely to be used by, minors. Decree 12.880/2026 requires age checks, unless loot boxes are absent or restricted by default |
 | Australia | Since 22 September 2024 | Paid chance-based purchases: at least M. Simulated gambling: R 18+ |
-| United States | FTC settlement with the Genshin Impact publisher, January 2025 ($20 million) | One company's order, but a clear signal: disclose odds and real cost; no loot box sales to under-16s without parental consent |
+| United States | FTC settlement with the Genshin Impact publisher, January 2025 ($20 million) | One company's order, but a clear signal: disclose odds and exchange rates; no loot box sales to under-16s without parental consent; if loot boxes sell for virtual currency, also offer a direct real-money price |
 
-**App stores.** Commission and external-payment rules are changing too. Google announced lower Play fees with a staggered
-regional rollout from June 2026, and the US Supreme Court is due to hear Apple v. Epic, on external-link fees, in January
-2027. Read the current store terms before building a web shop into the revenue plan.
+**App stores.** Commission and external-payment rules are changing too. Since 30 June 2026 Google Play charges lower fees
+in the US, EEA and UK (10% on the first $1 million and on subscriptions, about 20% on new installs, plus 5% if Play billing is
+used); the rest of the world follows by 30 September 2027. The US Supreme Court has taken Apple v. Epic, on external-link
+fees; argument is reported for January 2027. Read the current store terms before building a web shop into the revenue plan.
 
 **Redesign example.** A free action game plans a gem currency sold in packs of 500, a 450-gem weapon crate and a pass whose
 rewards vanish after 30 days.
@@ -90,7 +96,7 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 ## Gotchas
 - Selling the cure for friction you added on purpose. Players notice, and it poisons the base game.
 - Assuming "no real-money loot boxes" when players buy gems and gems buy crates. That counts as paid.
-- Copying a competitor's shop: older games may keep a rating a new submission would not get.
+- Copying a competitor's shop: an older game may not have been re-rated yet, and yours will be rated under the new rules.
 - A pity system that makes the real odds differ from the displayed odds; publish the effective rate ([[reward-schedules-and-loot]]).
 - Treating revenue per user as success without watching refunds, reviews and how concentrated spending is.
 
@@ -102,11 +108,14 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - [[design-review-checklist]] - the ethics questions to run before building.
 
 ## References
-- Reed Smith on the PEGI interactive risk categories (2026) and on the EU in-game currency principles (2025).
-- European Commission, proposal for a Digital Fairness Act, COM(2026) 1100 final.
-- Mayer Brown on enforcement of Brazil's ECA Digital (2026).
+- PEGI, "PEGI expands age rating criteria with interactive risk categories" and "PEGI Updates Age Ratings of Existing Games with Paid Random Items" (2026).
+- EU consumer authorities, Key principles on in-game virtual currencies (March 2025), and the later action against game companies: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2018
+- European Commission, proposal for a Digital Fairness Act, COM(2026) 1100 final, and "The KIDS Act explained".
+- Belgian Gaming Commission, loot box workshop report (January 2024).
+- Brazil, Law 15.211/2025 and Decree 12.880/2026 (in Portuguese): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
 - US FTC business guidance on the Genshin Impact settlement (2025).
 - Australian Classification, gambling-like content in games (2024).
 - Raad van State, case 202005769/1, 9 March 2022 (in Dutch).
-- Android Developers Blog, "A new era for choice and openness" (March 2026): https://android-developers.googleblog.com/2026/03/a-new-era-for-choice-and-openness.html
+- Google Play Console Help, service fee changes (2026).
 - US Supreme Court docket 25-1311, Apple Inc. v. Epic Games, Inc.
+- How this was checked: official pages read through search extracts, not opened in full. The Apple v. Epic argument date comes from press reports only.

@@ -57,7 +57,7 @@ Test your retention design with a simple question: if the player stopped playing
 
 ## Gotchas
 - FOMO design (limited-time exclusive rewards that disappear forever, streak loss, "your friends are waiting") produces short-term engagement and long-term resentment. Ethical alternative: make events rerunnable, make rewards cosmetic, and cap penalties.
-- Return pressure is now an age-rating matter in Europe: since June 2026 PEGI assesses "play-by-appointment" features such as daily quests and login streaks, and is stricter when missing a day costs the player something. See [[monetization-design]].
+- Return pressure is now an age-rating matter in Europe: since June 2026 PEGI assesses "play-by-appointment" features such as daily quests and login streaks: PEGI 7, or PEGI 12 when players lose something by not returning. See [[monetization-design]].
 - Loss aversion tricks, such as showing the exact value the player will lose by leaving, are a recognized dark pattern.
 - Measure retention alongside satisfaction. A game can have excellent day-30 retention among a minority who feel trapped; surveys and sentiment reveal it.
 - Session length creep: each added daily task adds minutes; check the total against the time players actually have.

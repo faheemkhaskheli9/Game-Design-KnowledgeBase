@@ -10,7 +10,7 @@ use_cases:
 status: draft
 last_verified: 2026-10-14
 sources:
-  - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781138098770
+  - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
   - https://www.gdcvault.com/
   - https://www.gamedeveloper.com/
 ---
@@ -136,7 +136,7 @@ first playable with one level and placeholder art (weeks) -> vertical slice
 
 ## References
 - Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating
-  Innovative Games*: https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781138098770
+  Innovative Games*: https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
 - Jesse Schell, *The Art of Game Design* (chapters on iteration and the
   loop of prototyping).
 - Steve Swink, *Game Feel* (toy-first thinking).

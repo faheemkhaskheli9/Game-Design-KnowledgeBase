@@ -68,7 +68,7 @@ print(resolve({"move": "offer", "price": "free"}, floor=40, last_offer=60))
 **Steam disclosure.** Valve's content survey separates pre-generated and live-generated AI content. After a January 2026
 rewrite the focus is on content players consume, including the store page; efficiency tools used in development are not
 the target. Live-generated content also needs a description of the guardrails that stop illegal output, and players can
-report it from the overlay. Developers remain responsible for what appears. Read the current survey text before
+report it from the overlay. Valve does not currently accept live-generated adult sexual content. Developers remain responsible for what appears. Read the current survey text before
 submitting, and check other stores separately.
 
 **Before shipping generated assets**: check tool licence terms, keep a record of what was generated and with what, get consent

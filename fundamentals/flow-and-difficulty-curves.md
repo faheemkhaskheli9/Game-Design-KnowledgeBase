@@ -10,7 +10,7 @@ use_cases:
 status: draft
 last_verified: 2026-12-24
 sources:
-  - https://www.harpercollins.com/products/flow-mihaly-csikszentmihalyi
+  - https://mitpressbookstore.mit.edu/book/9780061339202
   - https://www.theoryoffun.com/
   - https://www.gdcvault.com/
   - https://www.gamedeveloper.com/
@@ -135,7 +135,7 @@ failure cost to the aesthetic you want.
 
 ## References
 - Mihaly Csikszentmihalyi, *Flow: The Psychology of Optimal Experience*:
-  https://www.harpercollins.com/products/flow-mihaly-csikszentmihalyi
+  https://mitpressbookstore.mit.edu/book/9780061339202
 - Raph Koster, *A Theory of Fun for Game Design*: https://www.theoryoffun.com/
 - Michael Booth, "The AI Systems of Left 4 Dead" (Valve, AIIDE/Artificial
   Intelligence in the Game Industry material; search https://www.gdcvault.com/).

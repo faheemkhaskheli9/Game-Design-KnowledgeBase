@@ -92,7 +92,7 @@ Run it and read the shape: linear reaches level 60 in about 6 hours, while polyn
 - Supergiant Games, Hades overview: https://en.wikipedia.org/wiki/Hades_(video_game)
 - Cellar Door Games, Rogue Legacy overview: https://en.wikipedia.org/wiki/Rogue_Legacy
 - UESP, Skyrim:Leveling (skill use multiplier and offset, skill improve cost): https://en.uesp.net/wiki/Skyrim:Leveling
-- Kenshi wiki, Stronger Opponent Logic (training XP vs the opponent's skill gap): https://www.kenshi.wiki/w/Stronger_Opponent_Logic
-- Raph Koster, "Use-based systems" (uneven use rates, results-based credit): https://raphkoster.com/?p=592
+- Kenshi wiki, Stronger Opponent Logic (training XP vs the opponent's skill gap): https://kenshi.fandom.com/wiki/Stronger_Opponent_Logic
+- Raph Koster, "Use-based systems" (uneven use rates, results-based credit): https://www.raphkoster.com/2006/07/18/use-based-systems/
 - "The Pitfalls of Progression" (what levels do that removing them loses): https://nongmotrash.github.io/NEW/writing/game-design/1/index.html
 - Nicholas Lovell, "The Curve" and the GamesBrief blog on long-term engagement: https://www.gamesbrief.com/
