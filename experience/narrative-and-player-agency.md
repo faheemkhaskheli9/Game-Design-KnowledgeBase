@@ -81,6 +81,7 @@ systemic / emergent     low*    no           RimWorld, Crusader Kings
 
 ## Related
 - [[meaningful-choices]] - choices that matter are the mechanical core of agency.
+- [[quests-and-objectives]] - giving story goals a playable shape.
 - [[generative-ai-in-games]] - generated dialogue, and why it rarely replaces authored story.
 - [[level-design-and-pacing]] - spaces carry environmental storytelling and set emotional rhythm.
 - [[feedback-loops-and-snowballing]] - emergent stories often come from systemic feedback loops.

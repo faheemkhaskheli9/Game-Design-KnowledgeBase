@@ -2,11 +2,12 @@
 
 A reference on game design and gameplay for people and AI coding agents: what
 makes games fun, core loops, difficulty and flow, player motivation, mechanics
-and balance, randomness, combat, enemy behaviour, puzzles, procedural generation,
+and balance, randomness, combat, enemy behaviour, puzzles, quests, crafting and
+inventory, saving and checkpoints, procedural generation,
 progression, rewards and loot, economies, monetization and its rules, retention
 (without dark patterns), game feel, camera and controls, audio, accessibility,
 onboarding, level design, narrative, multiplayer, prototyping, design specs,
-generative AI and playtesting.
+generative AI, playtesting, scope planning and launch.
 
 - `INDEX.md` - every topic with tags and use cases (generated).
 - `python search.py "players quit early"` - find the right topic from a question.

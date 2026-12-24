@@ -85,6 +85,7 @@ With a proportional sink, average wealth converges toward income divided by spen
 ## Related
 - [[progression-systems]] - XP and currency are both flows with sources and sinks.
 - [[reward-schedules-and-loot]] - drops are the main faucet; salvage and crafting are sinks.
+- [[crafting-and-inventory]] - recipes as sinks, and finding money loops.
 - [[retention-and-session-design]] - daily income caps and long-term goals shape economy flow.
 - [[feedback-loops-and-snowballing]] - rich-get-richer dynamics in an economy are a feedback loop.
 - [[monetization-design]] - what the premium currency may buy, and how to show its price.

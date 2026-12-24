@@ -105,6 +105,7 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - [[game-economy-sources-and-sinks]] - keeping earned and bought currency apart.
 - [[retention-and-session-design]] - passes, streaks and daily goals without pressure.
 - [[game-balance]] - checking whether a paid item is a paid advantage.
+- [[launch-and-store-page]] - launch price, discounts and refunds.
 - [[design-review-checklist]] - the ethics questions to run before building.
 
 ## References

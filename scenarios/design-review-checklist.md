@@ -68,6 +68,8 @@ A question list for reviewing a game design, feature or mechanic before building
 **Process**
 22. What is the cheapest prototype that tests the riskiest assumption? ([[prototyping-and-finding-the-fun]])
 23. What will you measure or watch in the next playtest to know it worked? ([[playtesting-and-metrics]])
+24. What does it cost to finish, including saving, menus and testing, and what will be cut if it takes twice as long? ([[scope-and-production-planning]])
+25. Can the player stop at any moment, and is the cost of failing fair and visible in advance? ([[saving-checkpoints-and-failure]])
 
 Example: a proposal adds "daily login rewards that escalate for 30 days and reset on a missed day". Q11 and Q13 flag it (rewards for logging in, not playing; reset punishes absence), and Q20 flags the loss-aversion pressure. Revision: rewards for a daily play goal, no reset, catch-up allowed.
 
