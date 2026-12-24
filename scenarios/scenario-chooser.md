@@ -32,7 +32,7 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 |---|---|
 | Starting a new game from an idea | [[what-makes-a-game-fun]], [[core-gameplay-loop]], [[prototyping-and-finding-the-fun]] |
 | "It's boring" / players feel nothing | [[core-gameplay-loop]], [[meaningful-choices]], [[game-feel-and-juice]], [[what-makes-a-game-fun]] |
-| Controls feel floaty, hits feel weak | [[game-feel-and-juice]], [[combat-and-encounter-design]] |
+| Controls feel floaty, hits feel weak | [[game-feel-and-juice]], [[action-animation-phases]], [[combat-and-encounter-design]] |
 | Too hard / too easy / players stuck at one spot | [[flow-and-difficulty-curves]], [[level-design-and-pacing]], [[playtesting-and-metrics]] |
 | Players quit in the first minutes | [[onboarding-and-tutorials]], [[core-gameplay-loop]], [[playtesting-and-metrics]] |
 | Players do not come back the next day | [[retention-and-session-design]], [[progression-systems]], [[player-motivation-and-player-types]] |

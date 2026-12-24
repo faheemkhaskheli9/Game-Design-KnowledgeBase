@@ -5,6 +5,7 @@
 
 ## experience
 
+- [Action animation phases](experience/action-animation-phases.md): A player action reads well when it has three visible phases: anticipation (wind-up), the active swing, and recovery (follow-through back to idle).
 - [Game feel and juice](experience/game-feel-and-juice.md): Game feel is the tactile, moment-to-moment quality of controlling something in a game: how fast it answers, how it accelerates, how it collides, how it sounds and looks when you act.
 - [HUD and menu UX](experience/hud-and-menu-ux.md): The HUD answers "what do I need to know right now?" and menus answer "what can I do about it?".
 - [Level design and pacing](experience/level-design-and-pacing.md): Level design arranges space, challenges and information so the player is taught, tested, surprised and given rest in a deliberate rhythm.
