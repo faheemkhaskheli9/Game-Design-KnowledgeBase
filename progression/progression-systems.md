@@ -32,6 +32,7 @@ A progression system is the structure through which a player gets better, gets m
 - **Power creep**: each release must beat the last, so old content becomes obsolete and balance drifts. It is the vertical-progression disease.
 - **Unlock pacing**: the schedule on which new mechanics, tools and content appear. Often more important than the XP curve itself.
 - **Use-based (learn-by-doing) progression**: each attribute or skill gains XP only from the actions that use it, with no character level. Skyrim scales an action's base XP by a per-skill use multiplier plus an offset, and the cost of the next point grows about with the square of the skill level (UESP, Skyrim:Leveling). Kenshi multiplies training XP by the gap between your skill and the opponent's opposing skill: from about x6 when the opponent is far stronger down to x0.1 once you are well past them, and by up to about x1.67 when you are outnumbered (Kenshi wiki, "Stronger Opponent Logic"; community-measured, the formula is not public). The general rule: XP = base x (effort actually spent) x f(challenge / own skill), where f falls toward a floor for trivial work, so grinding easy targets stops paying and hard, costly actions pay most.
+- **Removing the character level** (going fully use-based): two traps. Skills used often (walking, basic attacks) outgrow rare ones (crafting a masterwork) only because they fire more, so weight credit by outcome and difficulty, not by count (Raph Koster, "Use-based systems"). And levels did real work: pacing unlocks, scaling foes and showing growth at a glance. Keep a visible rank derived from total training (sum of trained points, milestones) to carry those jobs, and drop only the XP bar, the level-up event and unspent stat points.
 
 ## When to use / scenarios
 - Playtesters say "I am not sure what I am working toward" - add a visible ladder with a next step always within about one session.
@@ -92,4 +93,6 @@ Run it and read the shape: linear reaches level 60 in about 6 hours, while polyn
 - Cellar Door Games, Rogue Legacy overview: https://en.wikipedia.org/wiki/Rogue_Legacy
 - UESP, Skyrim:Leveling (skill use multiplier and offset, skill improve cost): https://en.uesp.net/wiki/Skyrim:Leveling
 - Kenshi wiki, Stronger Opponent Logic (training XP vs the opponent's skill gap): https://www.kenshi.wiki/w/Stronger_Opponent_Logic
+- Raph Koster, "Use-based systems" (uneven use rates, results-based credit): https://raphkoster.com/?p=592
+- "The Pitfalls of Progression" (what levels do that removing them loses): https://nongmotrash.github.io/NEW/writing/game-design/1/index.html
 - Nicholas Lovell, "The Curve" and the GamesBrief blog on long-term engagement: https://www.gamesbrief.com/
