@@ -76,7 +76,7 @@ pressure as of December 2026. The rules move fast and this is design guidance, n
 **App stores.** Commission and external-payment rules are changing too. Since 30 June 2026 Google Play charges lower fees
 in the US, EEA and UK (10% on the first $1 million and on subscriptions, about 20% on new installs, plus 5% if Play billing is
 used); the rest of the world follows by 30 September 2027. The US Supreme Court has taken Apple v. Epic, on external-link
-fees; argument is reported for January 2027. Read the current store terms before building a web shop into the revenue plan.
+fees; argument is set for 11 January 2027. Read the current store terms before building a web shop into the revenue plan.
 
 **Redesign example.** A free action game plans a gem currency sold in packs of 500, a 450-gem weapon crate and a pass whose
 rewards vanish after 30 days.
@@ -117,5 +117,5 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - Australian Classification, gambling-like content in games (2024).
 - Raad van State, case 202005769/1, 9 March 2022 (in Dutch).
 - Google Play Console Help, service fee changes (2026).
-- US Supreme Court docket 25-1311, Apple Inc. v. Epic Games, Inc.
-- How this was checked: official pages read through search extracts, not opened in full. The Apple v. Epic argument date comes from press reports only.
+- US Supreme Court, Apple Inc. v. Epic Games, Inc., No. 25-1311, January 2027 calendar: https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalJanuary2027.pdf
+- How this was checked: official pages read through search extracts, not opened in full.

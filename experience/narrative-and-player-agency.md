@@ -12,7 +12,7 @@ use_cases:
 status: draft
 last_verified: 2026-12-24
 sources:
-  - https://web.archive.org/web/2020/https://clicknothing.typepad.com/click_nothing/2007/10/ludonarrative-d.html
+  - https://clicknothing.com/2007/10/07/ludonarrative-d/
   - https://www.gamedeveloper.com/design/environmental-storytelling-creating-immersive-3d-worlds-using-lessons-learned-from-the-theme-park-industry
   - https://www.schellgames.com/art-of-game-design
 ---
@@ -88,7 +88,7 @@ systemic / emergent     low*    no           RimWorld, Crusader Kings
 - [[onboarding-and-tutorials]] - exposition and teaching compete for the same attention in the first hour.
 
 ## References
-- Clint Hocking, "Ludonarrative Dissonance in Bioshock" (2007; the Typepad host closed on 2025-09-30, so this is an archive link): https://web.archive.org/web/2020/https://clicknothing.typepad.com/click_nothing/2007/10/ludonarrative-d.html
+- Clint Hocking, "Ludonarrative Dissonance in Bioshock" (2007): https://clicknothing.com/2007/10/07/ludonarrative-d/
 - Don Carson, "Environmental Storytelling: Creating Immersive 3D Worlds Using Lessons Learned from the Theme Park Industry" (Gamasutra/Game Developer): https://www.gamedeveloper.com/design/environmental-storytelling-creating-immersive-3d-worlds-using-lessons-learned-from-the-theme-park-industry
 - Jesse Schell, "The Art of Game Design: A Book of Lenses" (story and world chapters): https://www.schellgames.com/art-of-game-design
 - Katie Salen and Eric Zimmerman, "Rules of Play: Game Design Fundamentals" (MIT Press, 2003) - embedded vs emergent narrative.
