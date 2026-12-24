@@ -26,6 +26,7 @@
 - [Game balance](mechanics/game-balance.md): Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless.
 - [Meaningful choices](mechanics/meaningful-choices.md): A game is largely a stream of decisions.
 - [Randomness and luck](mechanics/randomness-and-luck.md): Randomness adds variety, surprise and a way for weaker players to win sometimes; it also breaks the link between decision and outcome, and humans misjudge streaks.
+- [Settlement expansion and terrain adaptation](mechanics/settlement-expansion-and-terrain.md): How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit.
 
 ## process
 
