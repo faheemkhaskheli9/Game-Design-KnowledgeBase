@@ -86,6 +86,7 @@ Costs are stored as negatives so that higher is always better. Dagger is flagged
 ## Related
 - [[game-balance]] - how to detect and remove dominant strategies and cost-curve outliers.
 - [[randomness-and-luck]] - risk and uncertainty turn a plain choice into a gamble worth weighing.
+- [[puzzle-design]] - when there is one right answer and finding it is the fun.
 - [[progression-systems]] - upgrade and unlock screens are the most common place for false choices.
 - [[core-gameplay-loop]] - the loop is where decisions repeat; each lap should offer one worth making.
 - [[playtesting-and-metrics]] - pick rates and win rates reveal which options are dead or dominant.

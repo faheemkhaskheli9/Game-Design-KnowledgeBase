@@ -114,10 +114,11 @@ The PRD run should show the same proc rate with a much shorter worst drought. Se
 - **Players blame RNG for losses and take credit for wins**: expect complaints about fairness even at the stated odds; verify the implementation with a large-sample test before changing the design.
 - **Multiple stacked rolls** (hit, then crit, then block) compound variance beyond intuition.
 - **Reroll and save-scum loopholes**: if a seed is tied to a save, players will reload until it suits them. Decide whether that is acceptable.
-- **Quoted percentages in marketing** must match the code, and in some jurisdictions loot-box odds must be disclosed.
+- **Quoted percentages in marketing** must match the code, and in some jurisdictions paid loot-box odds must be disclosed ([[monetization-design]]).
 
 ## Related
 - [[meaningful-choices]] - randomness only pays off if the player has a choice in how to respond.
+- [[procedural-generation]] - input randomness applied to levels and content.
 - [[reward-schedules-and-loot]] - drop tables, pity timers and variable ratio rewards.
 - [[game-balance]] - balance with expected value and variance, not only averages.
 - [[feedback-loops-and-snowballing]] - luck acts as a negative feedback on skill advantage.

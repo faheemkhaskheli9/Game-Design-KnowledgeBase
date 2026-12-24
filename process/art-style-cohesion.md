@@ -71,6 +71,7 @@ Worked case (a semi-realistic 3D action RPG, 2026):
   humans and animals are scarce, so plan budget or a generator pipeline.
 
 ## Related
+- [[generative-ai-in-games]] - generated assets need the same art bible check, plus disclosure.
 - [[prototyping-and-finding-the-fun]] - placeholder art is fine while prototyping; cohesion matters once the look is judged.
 
 ## References

@@ -7,7 +7,7 @@ use_cases:
   - "critique my game idea and find what will make it boring"
   - "check a new mechanic, reward system or monetization plan for problems"
 status: stable
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://schellgames.com/art-of-game-design
   - https://users.cs.northwestern.edu/~hunicke/MDA.pdf
@@ -57,14 +57,19 @@ A question list for reviewing a game design, feature or mechanic before building
 16. Do the story and the mechanics say the same thing? ([[narrative-and-player-agency]])
 17. With other players: is losing still fun, and can bad actors ruin it for others? ([[multiplayer-and-social-play]])
 
-**Ethics**
-18. Would you be comfortable explaining every engagement or monetization mechanic to the players, including parents of child players? ([[retention-and-session-design]], [[reward-schedules-and-loot]])
+**Access and presentation**
+18. Can someone play it without sound, without colour vision, with remapped controls and with larger text? ([[accessibility-design]], [[audio-and-music-design]])
+19. Does the camera show the player what they need before they must act on it? ([[camera-and-controls]])
+
+**Ethics and rules**
+20. Would you be comfortable explaining every engagement or monetization mechanic to the players, including parents of child players? ([[monetization-design]], [[retention-and-session-design]], [[reward-schedules-and-loot]])
+21. Does it add paid randomness, premium currency, streaks or AI-generated content? Check the age rating and store disclosure effects. ([[monetization-design]], [[generative-ai-in-games]])
 
 **Process**
-19. What is the cheapest prototype that tests the riskiest assumption? ([[prototyping-and-finding-the-fun]])
-20. What will you measure or watch in the next playtest to know it worked? ([[playtesting-and-metrics]])
+22. What is the cheapest prototype that tests the riskiest assumption? ([[prototyping-and-finding-the-fun]])
+23. What will you measure or watch in the next playtest to know it worked? ([[playtesting-and-metrics]])
 
-Example: a proposal adds "daily login rewards that escalate for 30 days and reset on a missed day". Q11 and Q13 flag it (rewards for logging in, not playing; reset punishes absence), and Q18 flags the loss-aversion pressure. Revision: rewards for a daily play goal, no reset, catch-up allowed.
+Example: a proposal adds "daily login rewards that escalate for 30 days and reset on a missed day". Q11 and Q13 flag it (rewards for logging in, not playing; reset punishes absence), and Q20 flags the loss-aversion pressure. Revision: rewards for a daily play goal, no reset, catch-up allowed.
 
 ## Trade-offs
 - Thoroughness vs speed: for a small tweak, answer only the questions the change touches. Run the full list on new systems.
@@ -76,6 +81,7 @@ Example: a proposal adds "daily login rewards that escalate for 30 days and rese
 - Numbers changes (damage, prices, drop rates) look small in a diff but change the whole economy and balance; give them a full review.
 
 ## Related
+- [[design-docs-and-specs]] - the document this list is usually run against.
 - [[scenario-chooser]] - start from a symptom instead of a design.
 - [[what-makes-a-game-fun]] - the MDA lens this list is ordered by.
 - [[playtesting-and-metrics]] - how to verify the answers.

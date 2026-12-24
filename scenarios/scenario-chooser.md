@@ -8,7 +8,7 @@ use_cases:
   - "map a playtest complaint to the design topic that fixes it"
   - "starting a new game and want to know what to design first"
 status: stable
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://schellgames.com/art-of-game-design
   - https://users.cs.northwestern.edu/~hunicke/MDA.pdf
@@ -47,7 +47,19 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Cluttered HUD, unreadable or confusing menus | [[hud-and-menu-ux]], [[onboarding-and-tutorials]], [[playtesting-and-metrics]] |
 | Story does not land, players skip it | [[narrative-and-player-agency]], [[level-design-and-pacing]] |
 | Adding PvP, co-op or social features | [[multiplayer-and-social-play]], [[game-balance]], [[player-motivation-and-player-types]] |
-| Monetization or live-ops without dark patterns | [[retention-and-session-design]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
+| Monetization or live-ops without dark patterns | [[monetization-design]], [[retention-and-session-design]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
+| Selling loot boxes, passes or premium currency; which rules apply | [[monetization-design]], [[reward-schedules-and-loot]] |
+| Some players cannot see, hear, read or press what the game needs | [[accessibility-design]], [[hud-and-menu-ux]], [[camera-and-controls]] |
+| Camera fights the player, motion sickness, awkward controls | [[camera-and-controls]], [[game-feel-and-juice]] |
+| The game sounds flat, noisy or repetitive | [[audio-and-music-design]], [[game-feel-and-juice]] |
+| Enemies or NPCs seem stupid, robotic or unfair | [[enemy-and-npc-behaviour]], [[combat-and-encounter-design]] |
+| Puzzles are guessed, brute-forced or stall players | [[puzzle-design]], [[onboarding-and-tutorials]], [[playtesting-and-metrics]] |
+| Generated levels all feel the same or are sometimes unwinnable | [[procedural-generation]], [[randomness-and-luck]] |
+| Villages or colonies stop growing, buildings fail on hills | [[settlement-expansion-and-terrain]], [[procedural-generation]] |
+| Art looks mismatched or like an asset pack | [[art-style-cohesion]] |
+| Using generative AI for assets, dialogue or NPCs | [[generative-ai-in-games]], [[art-style-cohesion]], [[narrative-and-player-agency]] |
+| Writing a design doc, or a spec an agent or teammate can build from | [[design-docs-and-specs]], [[design-review-checklist]] |
+| Know the genre, want its loop and known traps | [[genre-guide]], [[core-gameplay-loop]] |
 | Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]] |
 | Reviewing a design doc or feature before building | [[design-review-checklist]] |
 
@@ -67,6 +79,7 @@ A learning app with streaks reports high day-1 usage but a cliff after a missed 
 - Designing for yourself: the designer has mastered the game and cannot feel its difficulty or confusion. Always test with fresh players.
 
 ## Related
+- [[genre-guide]] - start from a genre instead of a symptom.
 - [[design-review-checklist]] - question list for reviewing a design before building it.
 - [[what-makes-a-game-fun]] - the lens most rows start from.
 - [[playtesting-and-metrics]] - how to find out which symptom you actually have.

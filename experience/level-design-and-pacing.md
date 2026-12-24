@@ -10,11 +10,11 @@ use_cases:
   - "my open world feels empty or overstuffed"
   - "how should gating and backtracking work in a metroidvania"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://www.youtube.com/watch?v=dBmIkEvEBtA
   - https://www.youtube.com/@GMTK
-  - https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9781138595295
+  - https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9780815361367
   - https://steamcdn-a.akamaihd.net/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf
 ---
 
@@ -82,11 +82,14 @@ Open-world density: a common heuristic is to ensure the player always sees somet
 - [[onboarding-and-tutorials]] - the same teach/test/twist structure drives tutorial level design.
 - [[flow-and-difficulty-curves]] - intensity curves are the level-scale version of the difficulty curve.
 - [[combat-and-encounter-design]] - encounters are the beats inside the level's rhythm.
+- [[puzzle-design]] - ordering puzzles inside a level.
+- [[procedural-generation]] - pacing when no designer places the rooms.
+- [[camera-and-controls]] - guidance only works if the camera shows it.
 - [[progression-systems]] - gates tie spatial progress to abilities and power.
 - [[narrative-and-player-agency]] - environmental storytelling lives in the same spaces.
 
 ## References
 - Mark Brown (Game Maker's Toolkit), "Super Mario 3D World's 4 Step Level Design": https://www.youtube.com/watch?v=dBmIkEvEBtA
-- Christopher Totten (ed.), "An Architectural Approach to Level Design" (2nd ed.), CRC Press.
+- Christopher W. Totten, "An Architectural Approach to Level Design" (2nd ed., 2019), CRC Press: https://www.routledge.com/An-Architectural-Approach-to-Level-Design/Totten/p/book/9780815361367
 - Michael Booth (Valve), "The AI Systems of Left 4 Dead": https://steamcdn-a.akamaihd.net/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf
 - Game Maker's Toolkit channel, level design series: https://www.youtube.com/@GMTK

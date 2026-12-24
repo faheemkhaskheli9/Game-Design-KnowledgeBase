@@ -6,6 +6,7 @@ use_cases:
   - <phrased like a design request, e.g. "players get bored after the first ten minutes">
 status: draft            # draft | stable | needs-review
 last_verified: YYYY-MM-DD
+# review_days: 90        # optional; only for law, store policy or fast-moving tech
 sources:
   - <book / GDC talk / paper / designer article URL>
 ---

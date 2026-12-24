@@ -57,6 +57,8 @@ Ground that was already walkable stays walkable after the clamp, and neighbors o
 - Without a status line saying what is missing, a blocked expansion looks like a bug.
 
 ## Related
+- [[procedural-generation]] - the general generate-and-test method this applies.
+- [[enemy-and-npc-behaviour]] - scoring options, used here to pick sites.
 - [[feedback-loops-and-snowballing]] - daughter villages compound growth, so cap them with land or population.
 - [[game-economy-sources-and-sinks]] - founding supplies are a sink for a full village's surplus.
 

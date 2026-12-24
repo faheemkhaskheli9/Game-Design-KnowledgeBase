@@ -9,7 +9,7 @@ use_cases:
   - "decide whether paid random rewards (loot boxes) are acceptable"
   - "rewards stopped feeling exciting after a few hours"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://en.wikipedia.org/wiki/Reinforcement
   - https://gamebalanceconcepts.wordpress.com/
@@ -67,7 +67,9 @@ print("95th percentile:", runs[int(len(runs) * 0.95)])
 print("worst case:", runs[-1])
 ```
 
-Compare with `pity_step=0` and `pity_cap=10**9`: the median is similar but the tail is huge, and those tail players are the ones who quit and post angry threads. Pity cuts the tail without changing the average feel much. Always report the percentiles, not just the mean.
+With this seed the median is about 30 drops and nobody waits more than 61. Without pity (`pity_step=0`, `pity_cap=10**9`) a flat 0.2% chance has a median of about 346 drops and a 95th percentile near 1,500. So a ramp this steep does two things: it cuts the tail, and it makes legendaries far more common overall. The advertised 0.2% is no longer the real rate.
+
+If you want pity to trim only the tail, start the ramp late (for example after the median wait) or lower the base rate so the long-run average stays where you want it. Report the median, the 95th percentile and the effective rate, not just the base chance, and publish the effective rate if the roll is paid.
 
 ## Trade-offs
 - **Frequency vs value**: frequent small drops keep the loop busy but cheapen loot; rare big drops feel special but frustrate. Use a steep rarity ladder with frequent fillers that feed crafting or salvage.
@@ -82,13 +84,14 @@ Compare with `pity_step=0` and `pity_cap=10**9`: the median is similar but the t
 - Reward inflation: raising the average reward each patch to keep players interested leads to power creep.
 
 ### Ethics
-Variable-ratio rewards sold for money are loot boxes. Zendle and Cairns (2018, PLOS ONE) found a correlation between loot box spending and problem gambling severity among players surveyed; correlation is not proof of causation, but regulators in several countries (Belgium and the Netherlands among them) have acted on the concern. Dark patterns include: undisclosed odds, near-miss animations, time-limited "last chance" offers, targeting children, and making progress impossible without a purchase. Respectful alternatives: disclose odds, offer direct purchase of items at a price (as in many cosmetic stores), keep random rewards earnable in play, impose spending caps, and keep minors out of paid randomness entirely. If you would not show the odds screen to a parent, redesign it.
+Variable-ratio rewards sold for money are loot boxes. Zendle and Cairns (2018, PLOS ONE) found a correlation between loot box spending and problem gambling severity among players surveyed; correlation is not proof of causation, but regulators have acted on the concern. The position differs by country and changes quickly (Belgium treats paid loot boxes as gambling; the Dutch penalty against EA was overturned in 2022; Brazil restricts them for minors since March 2026; PEGI rates them 16 by default since June 2026). See [[monetization-design]] for the dated table. Dark patterns include: undisclosed odds, near-miss animations, time-limited "last chance" offers, targeting children, and making progress impossible without a purchase. Respectful alternatives: disclose odds, offer direct purchase of items at a price (as in many cosmetic stores), keep random rewards earnable in play, impose spending caps, and keep minors out of paid randomness entirely. If you would not show the odds screen to a parent, redesign it.
 
 ## Related
 - [[progression-systems]] - rewards give the progression ladder its steps.
 - [[randomness-and-luck]] - drop randomness shares the same variance and fairness concerns.
 - [[game-economy-sources-and-sinks]] - loot is a faucet; salvage and crafting are sinks.
 - [[retention-and-session-design]] - reward timing shapes sessions and return habits.
+- [[monetization-design]] - selling content fairly, and current loot box rules.
 - [[player-motivation-and-player-types]] - collectors and achievers respond differently to loot.
 
 ## References

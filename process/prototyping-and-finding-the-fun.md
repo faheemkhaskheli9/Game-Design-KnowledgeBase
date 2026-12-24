@@ -130,6 +130,8 @@ first playable with one level and placeholder art (weeks) -> vertical slice
 - [[playtesting-and-metrics]] - how to observe a prototype session.
 - [[game-feel-and-juice]] - the toy-level feel of movement and action.
 - [[art-style-cohesion]] - replacing mixed placeholder packs with one style once the look is judged.
+- [[design-docs-and-specs]] - writing down what the prototype proved.
+- [[generative-ai-in-games]] - fast placeholders, and what they do not prove.
 - [[design-review-checklist]] - a review pass before escalating fidelity.
 
 ## References

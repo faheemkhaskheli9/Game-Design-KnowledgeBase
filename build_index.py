@@ -1,22 +1,27 @@
-"""Regenerate INDEX.md and llms.txt from the frontmatter of every topic file.
+"""Regenerate INDEX.md, llms.txt and index.json from the frontmatter of every topic file.
 
 Run after adding or editing a topic:  python build_index.py
+In CI:  python build_index.py --check  (also fails if a generated file was out of date)
 Stdlib only; parses the simple frontmatter shape used in _template.md.
 Fails on invalid frontmatter (missing keys, category not the folder, unknown
 status, undated last_verified, empty sources/use_cases), a missing template
 section, a thin section (under MIN_WORDS words, or a ## Related with no
 [[links]]), a broken [[link]] (topics and glossary.md), or a relative
 Markdown link in any .md file whose target file or #anchor does not exist;
-warns on orphan topics and on topics whose last_verified is older than STALE_DAYS;
+warns on orphan topics and on topics whose last_verified is older than STALE_DAYS
+(or than the topic's own optional review_days);
 prints info lines for topics only one other topic links to and for the
 number of topics no glossary.md term links to.
 """
+import json
 import re
+import sys
 from collections import Counter
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).parent
+GENERATED = ("INDEX.md", "llms.txt", "index.json")
 GLOSSARY = "glossary.md"  # not a topic, but its [[links]] are checked
 SKIP = {"README.md", "AGENTS.md", "CLAUDE.md", "INDEX.md", "ROADMAP.md", "_template.md", GLOSSARY}
 STALE_DAYS = {}  # design principles age slowly; add a shorter limit for fast-moving categories
@@ -81,12 +86,17 @@ def frontmatter(text):
     return meta
 
 
-def summary_line(text):
-    """First sentence of the ## Summary section, for llms.txt."""
+def summary_text(text):
+    """The first paragraph of the ## Summary section on one line."""
     m = re.search(r"^## Summary\n+(.+?)(?:\n\n|\n#|\Z)", text.replace("\r\n", "\n"), re.S | re.M)
     if not m:
         return ""
-    return re.split(r"(?<=[.!?])\s", " ".join(m.group(1).split()), maxsplit=1)[0]
+    return " ".join(m.group(1).split())
+
+
+def summary_line(text):
+    """First sentence of the summary, for llms.txt."""
+    return re.split(r"(?<=[.!?])\s", summary_text(text), maxsplit=1)[0]
 
 
 def problems(rel, text):
@@ -105,6 +115,8 @@ def problems(rel, text):
             date.fromisoformat(meta["last_verified"])
         except ValueError:
             errs.append(f"last_verified {meta['last_verified']!r} is not a YYYY-MM-DD date")
+    if "review_days" in meta and not re.fullmatch(r"[1-9]\d*", str(meta["review_days"])):
+        errs.append(f"review_days {meta['review_days']!r} is not a positive whole number")
     errs += [f"{k} is empty" for k in ("sources", "use_cases") if not meta.get(k)]
     prose = re.sub(r"```.*?```", "", text.replace("\r\n", "\n"), flags=re.S)
     errs += [f"missing section ## {s}" for s in SECTIONS
@@ -120,19 +132,19 @@ def problems(rel, text):
     return errs
 
 
-def stale_days(category, verified, today):
-    """Days past the category's threshold, or None if fresh/undated."""
+def stale_days(category, verified, today, review_days=None):
+    """Days past the topic's own or its category's threshold, or None if fresh/undated."""
     try:
         age = (today - date.fromisoformat(verified)).days
     except (TypeError, ValueError):
         return None
-    limit = STALE_DAYS.get(category, DEFAULT_STALE_DAYS)
+    limit = int(review_days or STALE_DAYS.get(category, DEFAULT_STALE_DAYS))
     return age - limit if age > limit else None
 
 
 def build(today=None):
     today = today or date.today()
-    groups, bad, stale, out_links, llms = {}, [], [], {}, {}
+    groups, bad, stale, out_links, llms, records = {}, [], [], {}, {}, []
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT).as_posix()
         if path.name in SKIP or rel.startswith("."):
@@ -153,7 +165,14 @@ def build(today=None):
             f"| {meta.get('status', '?')} | {verified} |"
         )
         llms.setdefault(cat, []).append(f"- [{meta['title']}]({rel}): {summary_line(text)}".rstrip(": "))
-        over = stale_days(cat, verified, today)
+        related = re.search(r"^## Related[ \t]*\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+        records.append({
+            "id": path.stem, "path": rel, "title": meta["title"], "category": cat,
+            "tags": meta.get("tags", []), "use_cases": uses, "summary": summary_text(text),
+            "status": meta["status"], "last_verified": verified,
+            "related": list(dict.fromkeys(links(related.group(1)))) if related else [],
+        })
+        over = stale_days(cat, verified, today, meta.get("review_days"))
         if over is not None:
             stale.append(f"{rel} (last_verified {verified}, {over} days past the limit)")
 
@@ -186,12 +205,16 @@ def build(today=None):
         "",
         "> Reference on game design, gameplay and what makes games engaging, for people and AI agents.",
         "> One topic per Markdown file; INDEX.md has tags and use cases, glossary.md defines terms.",
+        "> Start with a symptom at scenarios/scenario-chooser.md or a genre at scenarios/genre-guide.md.",
         "",
     ]
     for cat in sorted(llms):
         txt += [f"## {cat}", "", *llms[cat], ""]
-    txt += ["## Optional", "", "- [Glossary](glossary.md): terms linked to the topic that explains each", ""]
+    txt += ["## Optional", "", "- [index.json](index.json): every topic with tags, use cases, summary and related ids", "- [Glossary](glossary.md): terms linked to the topic that explains each", ""]
     (ROOT / "llms.txt").write_text("\n".join(txt), encoding="utf-8", newline="\n")
+
+    (ROOT / "index.json").write_text(
+        json.dumps({"topics": records}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
     broken = [f"{rel} -> [[{l}]]" for rel, ls in out_links.values() for l in ls if l not in out_links]
     gloss = ROOT / GLOSSARY
@@ -208,7 +231,12 @@ def build(today=None):
     return total, bad, broken, orphans, stale, weak, unglossed
 
 
+def generated():
+    return {n: (ROOT / n).read_bytes() if (ROOT / n).exists() else None for n in GENERATED}
+
+
 if __name__ == "__main__":
+    before = generated()
     total, bad, broken, orphans, stale, weak, unglossed = build()
     print(f"indexed {total} topics")
     print(f"info: {unglossed} topic(s) have no {GLOSSARY} term linking to them")
@@ -222,3 +250,6 @@ if __name__ == "__main__":
     if bad or broken:
         raise SystemExit("\n".join(["invalid topics:", *(f"  {b}" for b in bad),
                                     "broken links:", *(f"  {b}" for b in broken)]))
+    changed = [n for n, old in before.items() if generated()[n] != old]
+    if "--check" in sys.argv and changed:
+        raise SystemExit(f"out of date, rebuilt now - commit: {', '.join(changed)}")

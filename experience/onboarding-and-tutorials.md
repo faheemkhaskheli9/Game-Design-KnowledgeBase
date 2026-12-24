@@ -83,6 +83,7 @@ Design checklist for each tutorial beat:
 
 ## Related
 - [[hud-and-menu-ux]] - what the HUD must show, and how to keep it readable.
+- [[accessibility-design]] - offer the essential settings before the first input.
 - [[level-design-and-pacing]] - the introduce/develop/twist structure is the backbone of level-based teaching.
 - [[retention-and-session-design]] - the first session is the first retention test.
 - [[playtesting-and-metrics]] - funnel analytics and observation find where onboarding fails.

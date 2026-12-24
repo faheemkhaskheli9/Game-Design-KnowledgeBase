@@ -2,9 +2,13 @@
 
 > Reference on game design, gameplay and what makes games engaging, for people and AI agents.
 > One topic per Markdown file; INDEX.md has tags and use cases, glossary.md defines terms.
+> Start with a symptom at scenarios/scenario-chooser.md or a genre at scenarios/genre-guide.md.
 
 ## experience
 
+- [Accessibility design](experience/accessibility-design.md): Accessibility is removing demands that stop people from playing and that the game does not need.
+- [Audio and music design](experience/audio-and-music-design.md): Game audio does three jobs: it confirms what the player did, tells them what they cannot see, and sets the mood.
+- [Camera and controls](experience/camera-and-controls.md): The camera decides what the player knows and the controls decide what they can do about it.
 - [Game feel and juice](experience/game-feel-and-juice.md): Game feel is the tactile, moment-to-moment quality of controlling something in a game: how fast it answers, how it accelerates, how it collides, how it sounds and looks when you act.
 - [HUD and menu UX](experience/hud-and-menu-ux.md): The HUD answers "what do I need to know right now?" and menus answer "what can I do about it?".
 - [Level design and pacing](experience/level-design-and-pacing.md): Level design arranges space, challenges and information so the player is taught, tested, surprised and given rest in a deliberate rhythm.
@@ -22,21 +26,27 @@
 ## mechanics
 
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
+- [Enemy and NPC behaviour](mechanics/enemy-and-npc-behaviour.md): Game AI exists to give the player an interesting time, not to win.
 - [Feedback loops and snowballing](mechanics/feedback-loops-and-snowballing.md): A feedback loop is a rule where the output of the system feeds back into its input.
 - [Game balance](mechanics/game-balance.md): Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless.
 - [Meaningful choices](mechanics/meaningful-choices.md): A game is largely a stream of decisions.
+- [Procedural generation](mechanics/procedural-generation.md): Procedural generation makes content by rules instead of by hand.
+- [Puzzle design](mechanics/puzzle-design.md): A puzzle is a problem with an answer that the player finds by understanding something.
 - [Randomness and luck](mechanics/randomness-and-luck.md): Randomness adds variety, surprise and a way for weaker players to win sometimes; it also breaks the link between decision and outcome, and humans misjudge streaks.
 - [Settlement expansion and terrain adaptation](mechanics/settlement-expansion-and-terrain.md): How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit.
 
 ## process
 
 - [Art style cohesion with mixed asset sources](process/art-style-cohesion.md): A game built from several asset packs often reads as a collage.
+- [Design documents and feature specs](process/design-docs-and-specs.md): A design document exists so that people who were not in your head build the same game.
+- [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
 
 ## progression
 
 - [Game economy - sources and sinks](progression/game-economy-sources-and-sinks.md): A game economy is the set of resources, how they enter the game (sources or faucets), how they leave (sinks or drains), and how players convert them.
+- [Monetization design and current rules](progression/monetization-design.md): Monetization is a design system: what you sell shapes the loop, the economy and how much players trust you.
 - [Progression systems](progression/progression-systems.md): A progression system is the structure through which a player gets better, gets more options, or sees more of the game over time.
 - [Retention and session design](progression/retention-and-session-design.md): Retention is whether players come back; session design is how a single visit is shaped.
 - [Reward schedules and loot](progression/reward-schedules-and-loot.md): A reward schedule is the rule that decides when and how often a player gets something.
@@ -44,8 +54,10 @@
 ## scenarios
 
 - [Design review checklist](scenarios/design-review-checklist.md): A question list for reviewing a game design, feature or mechanic before building it, in the spirit of Schell's lenses.
+- [Genre guide - what each genre needs first](scenarios/genre-guide.md): A router from genre to topics.
 - [Scenario chooser - what to read for this design problem](scenarios/scenario-chooser.md): A router from symptoms (playtest complaints, metrics, design goals) to the topic files that address them.
 
 ## Optional
 
+- [index.json](index.json): every topic with tags, use cases, summary and related ids
 - [Glossary](glossary.md): terms linked to the topic that explains each

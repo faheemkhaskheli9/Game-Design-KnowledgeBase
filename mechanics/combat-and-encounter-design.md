@@ -90,6 +90,8 @@ for a in T:
 - [[randomness-and-luck]] - hit chances, crits and procs shape how much luck enters combat.
 - [[meaningful-choices]] - targeting, positioning and ability use should be real decisions.
 - [[level-design-and-pacing]] - encounters live inside a level's rhythm of tension and rest.
+- [[enemy-and-npc-behaviour]] - how individual enemies decide, coordinate and show intent.
+- [[camera-and-controls]] - an unseen attacker is often a camera problem.
 - [[game-feel-and-juice]] - hit feedback, animation timing and sound make attacks readable and satisfying.
 - [[flow-and-difficulty-curves]] - encounter difficulty should track player skill growth.
 

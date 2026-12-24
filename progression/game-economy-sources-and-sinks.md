@@ -9,12 +9,13 @@ use_cases:
   - "separate soft and hard currency without making the game pay to win"
   - "simulate an economy before shipping it"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://gamebalanceconcepts.wordpress.com/
   - https://machinations.io/
   - https://en.wikipedia.org/wiki/Diablo_III
-  - https://en.wikipedia.org/wiki/Eve_Online
+  - https://www.eveonline.com/news/view/monthly-economic-report-may-2026
+  - https://worldofwarcraft.blizzard.com/en-us/news/18141101/introducing-the-wow-token
   - https://www.gamesbrief.com/
 ---
 
@@ -39,7 +40,7 @@ A game economy is the set of resources, how they enter the game (sources or fauc
 - Do NOT add a currency for its own sake. Every currency needs its own faucets, sinks and a reason to exist; otherwise fold it into an existing one.
 
 ## How it works / example
-Real cases: WoW's gold inflates over expansions because new content adds faucets faster than sinks, so Blizzard introduced big sinks (mounts, the token system, repair costs, auction house fees). EVE Online runs a mostly player-driven economy in which destruction of ships is the dominant sink; the studio publishes monthly economic reports and employs economists. Diablo 3 launched a real-money and gold auction house; because players could buy gear instead of finding it, the loot loop lost value, and Blizzard shut the auction house down in 2014 and rebalanced loot toward finding items in play.
+Real cases: WoW's gold inflates over expansions because new content adds faucets faster than sinks, so Blizzard relies on large sinks (vendor mounts costing up to millions of gold, repair costs, auction house cuts). The WoW Token is often listed as a sink but is not one: it moves existing gold from one player to another, and Blizzard's FAQ says the auction house takes no cut on it. EVE Online runs a mostly player-driven economy in which destruction of ships is the dominant sink; the studio publishes a Monthly Economic Report listing faucets, sinks, production and destruction (still running in 2026), which is a good template for your own dashboard. Diablo 3 launched a real-money and gold auction house; because players could buy gear instead of finding it, the loot loop lost value, and Blizzard shut the auction house down in 2014 and rebalanced loot toward finding items in play.
 
 A minimal simulation shows how a sink rate reaches equilibrium.
 
@@ -86,11 +87,13 @@ With a proportional sink, average wealth converges toward income divided by spen
 - [[reward-schedules-and-loot]] - drops are the main faucet; salvage and crafting are sinks.
 - [[retention-and-session-design]] - daily income caps and long-term goals shape economy flow.
 - [[feedback-loops-and-snowballing]] - rich-get-richer dynamics in an economy are a feedback loop.
+- [[monetization-design]] - what the premium currency may buy, and how to show its price.
 - [[game-balance]] - economy tuning is balance work at the systemic level.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts" (economy and resource sessions): https://gamebalanceconcepts.wordpress.com/
 - Adams and Dormans, "Game Mechanics: Advanced Game Design" and Machinations: https://machinations.io/
 - Diablo III overview, including the auction house removal: https://en.wikipedia.org/wiki/Diablo_III
-- EVE Online overview and economic reports: https://en.wikipedia.org/wiki/Eve_Online
+- CCP, EVE Online Monthly Economic Report (example): https://www.eveonline.com/news/view/monthly-economic-report-may-2026
+- Blizzard, "Introducing the WoW Token" (no auction house cut): https://worldofwarcraft.blizzard.com/en-us/news/18141101/introducing-the-wow-token
 - Nicholas Lovell, GamesBrief on free-to-play economies: https://www.gamesbrief.com/
