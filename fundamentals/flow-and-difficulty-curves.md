@@ -8,9 +8,9 @@ use_cases:
   - "Should I add difficulty settings or dynamic difficulty?"
   - "How punishing should death or failure be?"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
-  - https://www.harpercollins.com/products/flow-mihaly-csikszentmihalyi
+  - https://mitpressbookstore.mit.edu/book/9780061339202
   - https://www.theoryoffun.com/
   - https://www.gdcvault.com/
   - https://www.gamedeveloper.com/
@@ -80,12 +80,13 @@ def sawtooth(level, period=5, base=1.0, slope=0.1, rest=0.6):
     peak = base + slope * level
     return peak * (rest if level % period == period - 1 else 1.0)
 
-diff = 1.0
+diff, streak, last = 1.0, 0, None
 for outcome in ["die", "die", "die", "win", "win", "win", "win"]:
-    d = 1 if outcome == "die" else 0
-    c = 1 - d
-    diff = update_difficulty(diff, d * 3, c * 3)
-    print(outcome, round(diff, 2))
+    streak = streak + 1 if outcome == last else 1   # counts consecutive results
+    last = outcome
+    diff = update_difficulty(diff, streak if outcome == "die" else 0,
+                             streak if outcome == "win" else 0)
+    print(outcome, streak, round(diff, 2))   # moves only from the third in a row
 
 print([round(sawtooth(i), 2) for i in range(10)])
 ```
@@ -129,11 +130,12 @@ failure cost to the aesthetic you want.
 - [[level-design-and-pacing]] - the sawtooth applied to spaces and encounters.
 - [[combat-and-encounter-design]] - tuning the individual encounters on the curve.
 - [[game-balance]] - numerical tuning behind the curve.
+- [[accessibility-design]] - assists for players the default curve shuts out.
 - [[playtesting-and-metrics]] - finding drop-off spikes in real data.
 
 ## References
 - Mihaly Csikszentmihalyi, *Flow: The Psychology of Optimal Experience*:
-  https://www.harpercollins.com/products/flow-mihaly-csikszentmihalyi
+  https://mitpressbookstore.mit.edu/book/9780061339202
 - Raph Koster, *A Theory of Fun for Game Design*: https://www.theoryoffun.com/
 - Michael Booth, "The AI Systems of Left 4 Dead" (Valve, AIIDE/Artificial
   Intelligence in the Game Industry material; search https://www.gdcvault.com/).

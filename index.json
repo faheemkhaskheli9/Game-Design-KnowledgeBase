@@ -1,0 +1,1171 @@
+{
+ "topics": [
+  {
+   "id": "accessibility-design",
+   "path": "experience/accessibility-design.md",
+   "title": "Accessibility design",
+   "category": "experience",
+   "tags": [
+    "accessibility",
+    "subtitles",
+    "remapping",
+    "colour-blind",
+    "motor",
+    "cognitive",
+    "photosensitivity",
+    "assist-mode",
+    "xag",
+    "inclusive-design"
+   ],
+   "use_cases": [
+    "make the game playable for people with visual, hearing, motor or cognitive disabilities",
+    "which accessibility options should we build first?",
+    "subtitles, remapping, colour-blind modes and text size",
+    "do accessibility laws or store tags apply to my game?"
+   ],
+   "summary": "Accessibility is removing demands that stop people from playing and that the game does not need. A demand that is the point of the game (timing in a rhythm game) can stay, with options around it; a demand that is an accident (tiny text, fixed controls) should go. Most high-value fixes are cheap if planned before UI, input and audio are built, and expensive after.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "hud-and-menu-ux",
+    "camera-and-controls",
+    "audio-and-music-design",
+    "flow-and-difficulty-curves",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "audio-and-music-design",
+   "path": "experience/audio-and-music-design.md",
+   "title": "Audio and music design",
+   "category": "experience",
+   "tags": [
+    "audio",
+    "sound-design",
+    "music",
+    "adaptive-music",
+    "mixing",
+    "ducking",
+    "feedback",
+    "silence"
+   ],
+   "use_cases": [
+    "the game sounds flat, noisy or repetitive",
+    "make music react to what happens in the game",
+    "players miss important sounds in busy fights",
+    "which sounds does my prototype need first?"
+   ],
+   "summary": "Game audio does three jobs: it confirms what the player did, tells them what they cannot see, and sets the mood. Design it as information first and atmosphere second. Use this topic to decide which sounds to make, which one wins when many play at once, and how music follows play.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-feel-and-juice",
+    "accessibility-design",
+    "combat-and-encounter-design",
+    "level-design-and-pacing",
+    "enemy-and-npc-behaviour"
+   ]
+  },
+  {
+   "id": "camera-and-controls",
+   "path": "experience/camera-and-controls.md",
+   "title": "Camera and controls",
+   "category": "experience",
+   "tags": [
+    "camera",
+    "controls",
+    "input",
+    "side-scroller",
+    "third-person",
+    "look-ahead",
+    "dead-zone",
+    "motion-sickness",
+    "touch",
+    "gamepad"
+   ],
+   "use_cases": [
+    "the camera fights the player or hides what matters",
+    "players feel motion sick",
+    "how should a 2D side-scroller camera follow the character?",
+    "map actions to gamepad, keyboard or touch"
+   ],
+   "summary": "The camera decides what the player knows and the controls decide what they can do about it. Both are good when nobody mentions them. Use this topic when players complain of losing sight of things, feeling sick, or fighting the scheme; those complaints often arrive disguised as \"too hard\".",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-feel-and-juice",
+    "level-design-and-pacing",
+    "accessibility-design",
+    "combat-and-encounter-design",
+    "onboarding-and-tutorials"
+   ]
+  },
+  {
+   "id": "game-feel-and-juice",
+   "path": "experience/game-feel-and-juice.md",
+   "title": "Game feel and juice",
+   "category": "experience",
+   "tags": [
+    "game-feel",
+    "juice",
+    "screen-shake",
+    "hit-stop",
+    "input-latency",
+    "coyote-time",
+    "jump-buffering",
+    "polish",
+    "celeste",
+    "vlambeer"
+   ],
+   "use_cases": [
+    "the controls feel floaty, stiff or unresponsive even though the numbers look right",
+    "hits and pickups feel weak, like nothing happens when I attack",
+    "the platformer feels unfair because jumps get eaten near ledges",
+    "how much screen shake, particles and sound should I add",
+    "the game works mechanically but is not satisfying to play moment to moment"
+   ],
+   "summary": "Game feel is the tactile, moment-to-moment quality of controlling something in a game: how fast it answers, how it accelerates, how it collides, how it sounds and looks when you act. Juice is the layer of redundant feedback (shake, particles, sound, squash and stretch, hit-stop) that makes actions feel powerful. Use this topic when a game is mechanically correct but dull to touch, or when a punishing-feeling game turns out to be an input-handling problem rather than a difficulty problem.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "core-gameplay-loop",
+    "prototyping-and-finding-the-fun",
+    "combat-and-encounter-design",
+    "audio-and-music-design",
+    "camera-and-controls",
+    "flow-and-difficulty-curves",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "hud-and-menu-ux",
+   "path": "experience/hud-and-menu-ux.md",
+   "title": "HUD and menu UX",
+   "category": "experience",
+   "tags": [
+    "hud",
+    "ui",
+    "ux",
+    "menus",
+    "minimap",
+    "readability",
+    "accessibility",
+    "contrast"
+   ],
+   "use_cases": [
+    "review the HUD and menus and find what to fix",
+    "the screen is cluttered or players miss important information",
+    "text is hard to read or cut off in menus",
+    "minimap markers do not tell players what is dangerous"
+   ],
+   "summary": "The HUD answers \"what do I need to know right now?\" and menus answer \"what can I do about it?\". Most HUD problems are not missing information but wrong priority: too much shown at once, one colour meaning two things, or text that cannot be read at the player's distance and scale. This topic gives a way to review both from real screenshots.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-feel-and-juice",
+    "onboarding-and-tutorials",
+    "accessibility-design",
+    "playtesting-and-metrics",
+    "level-design-and-pacing"
+   ]
+  },
+  {
+   "id": "level-design-and-pacing",
+   "path": "experience/level-design-and-pacing.md",
+   "title": "Level design and pacing",
+   "category": "experience",
+   "tags": [
+    "level-design",
+    "pacing",
+    "kishotenketsu",
+    "intensity-curve",
+    "landmarks",
+    "gating",
+    "metroidvania",
+    "open-world",
+    "guidance"
+   ],
+   "use_cases": [
+    "my levels feel like a flat sequence of the same challenge",
+    "players get lost and do not know where to go",
+    "how do I structure a level around one mechanic",
+    "the game is exhausting with no moments to breathe",
+    "my open world feels empty or overstuffed",
+    "how should gating and backtracking work in a metroidvania"
+   ],
+   "summary": "Level design arranges space, challenges and information so the player is taught, tested, surprised and given rest in a deliberate rhythm. Pacing is the shape of intensity over time; good levels rise and fall rather than staying at one level. Use it when levels feel samey, players get lost, or sessions feel either monotonous or exhausting.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "onboarding-and-tutorials",
+    "flow-and-difficulty-curves",
+    "combat-and-encounter-design",
+    "puzzle-design",
+    "procedural-generation",
+    "camera-and-controls",
+    "progression-systems",
+    "narrative-and-player-agency"
+   ]
+  },
+  {
+   "id": "multiplayer-and-social-play",
+   "path": "experience/multiplayer-and-social-play.md",
+   "title": "Multiplayer and social play",
+   "category": "experience",
+   "tags": [
+    "multiplayer",
+    "matchmaking",
+    "elo",
+    "glicko",
+    "trueskill",
+    "toxicity",
+    "co-op",
+    "asymmetric",
+    "guilds",
+    "spectating",
+    "social"
+   ],
+   "use_cases": [
+    "new players get crushed in matchmaking and quit",
+    "how should I rate and match players by skill",
+    "players are toxic or griefing each other",
+    "should my game be co-op or competitive",
+    "how do I make players feel connected to each other",
+    "designing an asymmetric multiplayer game like one versus many",
+    "I want a multiplayer game that works without both players online at once"
+   ],
+   "summary": "Multiplayer design shapes how people relate to each other through the game: whether they cooperate or compete, who they are matched with, how bad behaviour is discouraged, and what ties them into a community. Most retention in long-lived multiplayer games comes from relationships and fair matches more than from content. Use this topic when planning modes, matchmaking, social features or fixing a toxic or lopsided player experience.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "player-motivation-and-player-types",
+    "feedback-loops-and-snowballing",
+    "game-balance",
+    "retention-and-session-design",
+    "game-economy-sources-and-sinks"
+   ]
+  },
+  {
+   "id": "narrative-and-player-agency",
+   "path": "experience/narrative-and-player-agency.md",
+   "title": "Narrative and player agency",
+   "category": "experience",
+   "tags": [
+    "narrative",
+    "story",
+    "agency",
+    "ludonarrative",
+    "environmental-storytelling",
+    "branching",
+    "emergent-narrative",
+    "consequences"
+   ],
+   "use_cases": [
+    "players skip all my cutscenes and dialogue",
+    "the story and the gameplay feel disconnected",
+    "should my story branch or stay linear",
+    "how do I make player choices feel like they matter",
+    "how do I tell a story without text or cutscenes",
+    "what is the difference between embedded and emergent narrative"
+   ],
+   "summary": "Game narrative is the story a player experiences through actions as well as words. The central design tension is authorial control (a crafted story) against player agency (the player's own decisions). Use this topic to decide how much story the game carries, where it lives (cutscenes, space, systems, choices), and how to keep play and story pulling the same way.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "meaningful-choices",
+    "generative-ai-in-games",
+    "level-design-and-pacing",
+    "feedback-loops-and-snowballing",
+    "player-motivation-and-player-types",
+    "onboarding-and-tutorials"
+   ]
+  },
+  {
+   "id": "onboarding-and-tutorials",
+   "path": "experience/onboarding-and-tutorials.md",
+   "title": "Onboarding and tutorials",
+   "category": "experience",
+   "tags": [
+    "onboarding",
+    "tutorial",
+    "ftue",
+    "progressive-disclosure",
+    "teach-by-doing",
+    "portal",
+    "super-mario-bros",
+    "drop-off"
+   ],
+   "use_cases": [
+    "new players quit in the first five minutes",
+    "my tutorial is a wall of text and nobody reads it",
+    "how do I teach a complex mechanic without a lecture",
+    "players do not understand the core mechanic after the tutorial",
+    "where in the tutorial are people dropping off"
+   ],
+   "summary": "Onboarding is everything between first launch and the moment the player can play the game on their own and wants to continue: first-time user experience (FTUE), tutorials, early levels and the first rewards. The best onboarding is mostly invisible: the game teaches by getting the player to do the thing in a safe space, then raising the stakes. It solves early churn, confusion and the \"I read it but still do not get it\" problem.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "hud-and-menu-ux",
+    "accessibility-design",
+    "level-design-and-pacing",
+    "retention-and-session-design",
+    "playtesting-and-metrics",
+    "progression-systems",
+    "player-motivation-and-player-types"
+   ]
+  },
+  {
+   "id": "core-gameplay-loop",
+   "path": "fundamentals/core-gameplay-loop.md",
+   "title": "Core gameplay loop",
+   "category": "fundamentals",
+   "tags": [
+    "core-loop",
+    "verbs",
+    "nested-loops",
+    "session",
+    "Halo",
+    "Stardew-Valley",
+    "Hades",
+    "Vampire-Survivors"
+   ],
+   "use_cases": [
+    "I have a game idea and need to define what the player actually does repeatedly",
+    "Players enjoy the first hour then quit; the game feels repetitive",
+    "Our feature list is long but the game has no clear center",
+    "How do I structure short, medium and long-term goals?"
+   ],
+   "summary": "The core loop is the repeating cycle of actions a player performs, the feedback they get, and the reason to go around again. Good games nest several loops: seconds, minutes (a session) and weeks (the long game). If the innermost loop is not satisfying by itself, no amount of meta-progression or content will fix it. Define the loop first and cut features that do not feed it.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "what-makes-a-game-fun",
+    "progression-systems",
+    "retention-and-session-design",
+    "reward-schedules-and-loot",
+    "genre-guide",
+    "prototyping-and-finding-the-fun"
+   ]
+  },
+  {
+   "id": "flow-and-difficulty-curves",
+   "path": "fundamentals/flow-and-difficulty-curves.md",
+   "title": "Flow and difficulty curves",
+   "category": "fundamentals",
+   "tags": [
+    "flow",
+    "difficulty",
+    "DDA",
+    "sawtooth",
+    "assist-mode",
+    "Celeste",
+    "Left-4-Dead",
+    "Resident-Evil-4"
+   ],
+   "use_cases": [
+    "Players say the game is too hard in one section and too easy in another",
+    "Beginners quit while veterans are bored; how do I serve both?",
+    "Should I add difficulty settings or dynamic difficulty?",
+    "How punishing should death or failure be?"
+   ],
+   "summary": "Flow is the state of absorbed engagement that occurs when a challenge matches the player's skill and the goals are clear. Difficulty design is the craft of keeping challenge inside that channel while skill changes through play. The main tools are a rising-and-resting (sawtooth) curve, adaptive systems such as dynamic difficulty adjustment, player-selected options, and a failure cost that keeps trying worthwhile.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "onboarding-and-tutorials",
+    "level-design-and-pacing",
+    "combat-and-encounter-design",
+    "game-balance",
+    "accessibility-design",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "player-motivation-and-player-types",
+   "path": "fundamentals/player-motivation-and-player-types.md",
+   "title": "Player motivation and player types",
+   "category": "fundamentals",
+   "tags": [
+    "motivation",
+    "SDT",
+    "Bartle",
+    "Quantic-Foundry",
+    "intrinsic",
+    "extrinsic",
+    "overjustification"
+   ],
+   "use_cases": [
+    "Who is this game for and what will keep them playing?",
+    "Should we add achievements, badges and daily rewards?",
+    "Different players want different things; how do I design for all of them?",
+    "Players stopped enjoying the game once we added rewards"
+   ],
+   "summary": "Players come to games for different reasons, and the reasons predict which mechanics will please them. Self-Determination Theory (SDT) gives a research-backed core: people are intrinsically motivated by competence, autonomy and relatedness. Player-type models (Bartle, Quantic Foundry) are useful for brainstorming audiences but are coarse. Add extrinsic rewards carefully, since they can crowd out the enjoyment they were meant to boost.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "what-makes-a-game-fun",
+    "reward-schedules-and-loot",
+    "progression-systems",
+    "multiplayer-and-social-play",
+    "meaningful-choices"
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun",
+   "path": "fundamentals/what-makes-a-game-fun.md",
+   "title": "What makes a game fun",
+   "category": "fundamentals",
+   "tags": [
+    "fun",
+    "MDA",
+    "aesthetics",
+    "dynamics",
+    "mastery",
+    "learning",
+    "Lazzaro",
+    "theory"
+   ],
+   "use_cases": [
+    "I need a vocabulary to say what kind of fun my game is supposed to deliver",
+    "Players say the game is fine but get bored after a few hours",
+    "We keep adding features and the game does not feel any better",
+    "Design discussions turn into taste arguments with no shared frame"
+   ],
+   "summary": "\"Fun\" is not one thing. The most useful working definitions treat fun as the pleasure of a player doing something their brain finds rewarding: learning a pattern, expressing themselves, beating a challenge, or being with others. A designer who can name which kind of fun they are building can choose mechanics on purpose, and can diagnose why a game stopped being fun. Use this file as the base lens before reaching for any specific system.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "core-gameplay-loop",
+    "flow-and-difficulty-curves",
+    "player-motivation-and-player-types",
+    "meaningful-choices",
+    "prototyping-and-finding-the-fun"
+   ]
+  },
+  {
+   "id": "combat-and-encounter-design",
+   "path": "mechanics/combat-and-encounter-design.md",
+   "title": "Combat and encounter design",
+   "category": "mechanics",
+   "tags": [
+    "combat",
+    "encounters",
+    "telegraphing",
+    "enemy-roles",
+    "bosses",
+    "type-matchups",
+    "turn-based",
+    "real-time",
+    "creature-battler"
+   ],
+   "use_cases": [
+    "fights feel unfair, cheap or impossible to read",
+    "every encounter plays the same, enemies are just bags of hit points",
+    "how do I design a boss fight that teaches and then tests the player?",
+    "I am building a turn-based or creature-battler combat system with type matchups",
+    "encounters come too fast or too slow and the pacing feels flat"
+   ],
+   "summary": "Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk? Good encounters make the player's options matter, make threats readable before they land, and vary the question from fight to fight. This topic covers attack readability, enemy roles and combinations, counterplay, matchup systems, turn-based versus real-time choices, bosses and encounter pacing.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-balance",
+    "randomness-and-luck",
+    "meaningful-choices",
+    "level-design-and-pacing",
+    "enemy-and-npc-behaviour",
+    "camera-and-controls",
+    "game-feel-and-juice",
+    "flow-and-difficulty-curves"
+   ]
+  },
+  {
+   "id": "enemy-and-npc-behaviour",
+   "path": "mechanics/enemy-and-npc-behaviour.md",
+   "title": "Enemy and NPC behaviour",
+   "category": "mechanics",
+   "tags": [
+    "enemy-ai",
+    "npc",
+    "state-machine",
+    "behaviour-tree",
+    "goap",
+    "utility-ai",
+    "barks",
+    "stealth",
+    "companions",
+    "fear"
+   ],
+   "use_cases": [
+    "enemies seem stupid, robotic or unfairly good",
+    "choose between a state machine, behaviour tree, planner or utility AI",
+    "make a group of enemies attack without overwhelming the player",
+    "companions get in the way or feel useless"
+   ],
+   "summary": "Game AI exists to give the player an interesting time, not to win. Enemies look intelligent when players can read what they notice, intend and react to. This topic covers designing that behaviour, picking the simplest technique that supports it, and tuning groups and companions.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "combat-and-encounter-design",
+    "flow-and-difficulty-curves",
+    "audio-and-music-design",
+    "settlement-expansion-and-terrain",
+    "generative-ai-in-games"
+   ]
+  },
+  {
+   "id": "feedback-loops-and-snowballing",
+   "path": "mechanics/feedback-loops-and-snowballing.md",
+   "title": "Feedback loops and snowballing",
+   "category": "mechanics",
+   "tags": [
+    "feedback-loop",
+    "snowball",
+    "rubber-banding",
+    "catch-up",
+    "comeback",
+    "machinations",
+    "mario-kart",
+    "strategy"
+   ],
+   "use_cases": [
+    "the player who gets ahead early always wins and the rest of the match is pointless",
+    "matches drag on because nobody can close out a lead",
+    "how do I give trailing players a chance without making leading feel pointless?",
+    "my racing or party game feels unfair because of rubber-banding",
+    "I need a system that makes a game end in a satisfying finish"
+   ],
+   "summary": "A feedback loop is a rule where the output of the system feeds back into its input. Positive loops amplify (the leader gets stronger, so the leader gets further ahead); negative loops dampen (the leader is slowed or the trailer helped). Choosing how much of each your game has decides whether matches are decisive, close, comeback-friendly or dull, and it is among the cheapest levers to shape the arc of a session.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-balance",
+    "randomness-and-luck",
+    "game-economy-sources-and-sinks",
+    "progression-systems",
+    "multiplayer-and-social-play",
+    "settlement-expansion-and-terrain"
+   ]
+  },
+  {
+   "id": "game-balance",
+   "path": "mechanics/game-balance.md",
+   "title": "Game balance",
+   "category": "mechanics",
+   "tags": [
+    "balance",
+    "dominant-strategy",
+    "rock-paper-scissors",
+    "cost-curve",
+    "power-budget",
+    "patching",
+    "simulation",
+    "asymmetric"
+   ],
+   "use_cases": [
+    "one weapon, class, card or strategy is picked or wins far more than the rest",
+    "how do I price units, cards or items so they are fair for their cost?",
+    "should I buff the weak option or nerf the strong one?",
+    "I have a spreadsheet of stats and need to know if it is balanced",
+    "asymmetric factions or characters feel unfair against each other"
+   ],
+   "summary": "Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless. It is not the same as equality: a balanced game can have wildly different options as long as each has a niche and a cost. Use this topic when a strategy dominates, when pricing items or units, or when planning patches.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "meaningful-choices",
+    "feedback-loops-and-snowballing",
+    "playtesting-and-metrics",
+    "combat-and-encounter-design",
+    "game-economy-sources-and-sinks"
+   ]
+  },
+  {
+   "id": "meaningful-choices",
+   "path": "mechanics/meaningful-choices.md",
+   "title": "Meaningful choices",
+   "category": "mechanics",
+   "tags": [
+    "decisions",
+    "interesting-decisions",
+    "trade-offs",
+    "dominant-strategy",
+    "choice-paralysis",
+    "deckbuilder",
+    "tactics"
+   ],
+   "use_cases": [
+    "players just pick the obvious option every time, the choice feels like a chore",
+    "I need to make this upgrade/loot/card pick screen more interesting",
+    "players freeze or alt-tab when shown too many options",
+    "one build or strategy always wins and the rest feel like traps",
+    "how do I tell if a decision in my game is actually a decision?"
+   ],
+   "summary": "A game is largely a stream of decisions. A decision is worth putting in front of a player only if it is interesting: the options are all plausible, the player can reason about them, and the outcome visibly matters later. Sid Meier's shorthand is that a game is \"a series of interesting decisions\"; Salen and Zimmerman call the related property meaningful play. Use this topic to audit any pick screen, build system, or tactical turn, and to fix choices that feel obvious, arbitrary, or overwhelming.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-balance",
+    "randomness-and-luck",
+    "puzzle-design",
+    "progression-systems",
+    "core-gameplay-loop",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "procedural-generation",
+   "path": "mechanics/procedural-generation.md",
+   "title": "Procedural generation",
+   "category": "mechanics",
+   "tags": [
+    "procedural",
+    "pcg",
+    "roguelike",
+    "generator",
+    "seed",
+    "spelunky",
+    "oatmeal-problem",
+    "constraints",
+    "validation"
+   ],
+   "use_cases": [
+    "generated levels all feel the same",
+    "some generated maps are unfair or cannot be completed",
+    "should I generate content or make it by hand?",
+    "test a level generator automatically"
+   ],
+   "summary": "Procedural generation makes content by rules instead of by hand. It pays off when players replay enough to need variety, or when unknown layouts are the challenge. It does not create interest by itself: a generator multiplies the quality of its parts and rules. The design work is deciding what must vary, what must never break, and how to check both.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "randomness-and-luck",
+    "level-design-and-pacing",
+    "settlement-expansion-and-terrain",
+    "generative-ai-in-games",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "puzzle-design",
+   "path": "mechanics/puzzle-design.md",
+   "title": "Puzzle design",
+   "category": "mechanics",
+   "tags": [
+    "puzzle",
+    "insight",
+    "aha",
+    "hints",
+    "red-herring",
+    "portal",
+    "the-witness",
+    "baba-is-you",
+    "teaching"
+   ],
+   "use_cases": [
+    "design puzzles that feel clever instead of obscure",
+    "players brute-force or guess the solution",
+    "players get stuck and quit; should I add hints?",
+    "order puzzles so each one teaches the next"
+   ],
+   "summary": "A puzzle is a problem with an answer that the player finds by understanding something. The pleasure is the change in understanding, not the opened door. Good puzzles come from the consequences of simple rules; bad ones hide information or ask the player to read the designer's mind.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "level-design-and-pacing",
+    "onboarding-and-tutorials",
+    "flow-and-difficulty-curves",
+    "playtesting-and-metrics",
+    "meaningful-choices"
+   ]
+  },
+  {
+   "id": "randomness-and-luck",
+   "path": "mechanics/randomness-and-luck.md",
+   "title": "Randomness and luck",
+   "category": "mechanics",
+   "tags": [
+    "randomness",
+    "luck",
+    "prd",
+    "pity-timer",
+    "shuffle-bag",
+    "probability",
+    "fairness",
+    "roguelike",
+    "xcom"
+   ],
+   "use_cases": [
+    "players complain that the RNG is unfair or that they got a streak of bad luck",
+    "how much luck should a competitive game have versus skill?",
+    "loot or gacha drops feel awful for unlucky players",
+    "I want replayability but not frustration from random outcomes",
+    "players do not trust the displayed hit chance or drop rate"
+   ],
+   "summary": "Randomness adds variety, surprise and a way for weaker players to win sometimes; it also breaks the link between decision and outcome, and humans misjudge streaks. The craft is choosing where randomness enters (before the player decides or after), how much, and how to shape the distribution so outcomes feel fair even when they are not independent. Use it to tune the skill and luck mix, and to fix the \"bad streak\" experience.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "meaningful-choices",
+    "procedural-generation",
+    "reward-schedules-and-loot",
+    "game-balance",
+    "feedback-loops-and-snowballing",
+    "combat-and-encounter-design"
+   ]
+  },
+  {
+   "id": "settlement-expansion-and-terrain",
+   "path": "mechanics/settlement-expansion-and-terrain.md",
+   "title": "Settlement expansion and terrain adaptation",
+   "category": "mechanics",
+   "tags": [
+    "settlement",
+    "colony",
+    "npc-village",
+    "terrain",
+    "site-selection",
+    "leveling",
+    "minecraft",
+    "gdmc",
+    "city-builder"
+   ],
+   "use_cases": [
+    "NPC villages fill up and then stop growing",
+    "AI settlers need to choose where to found a new village",
+    "buildings only fit on flat ground, or auto-leveling leaves cliffs and ugly plateaus"
+   ],
+   "summary": "How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit. It solves growth that stalls at a cap, and generated towns that either need perfectly flat land or bulldoze the map.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "procedural-generation",
+    "enemy-and-npc-behaviour",
+    "feedback-loops-and-snowballing",
+    "game-economy-sources-and-sinks"
+   ]
+  },
+  {
+   "id": "art-style-cohesion",
+   "path": "process/art-style-cohesion.md",
+   "title": "Art style cohesion with mixed asset sources",
+   "category": "process",
+   "tags": [
+    "art-direction",
+    "asset-packs",
+    "pbr",
+    "visual-identity",
+    "style-guide"
+   ],
+   "use_cases": [
+    "the game looks like a mix of different asset packs",
+    "players say the graphics look cheap or generic",
+    "choosing which free or bought assets to keep in a 3D game"
+   ],
+   "summary": "A game built from several asset packs often reads as a collage. The packs use different proportions, palettes, texel densities and shading models, for example hand-painted stylized assets next to photo-scanned PBR ones. The fix has two parts. Write down one target style. Then remove or rework every asset that breaks it, usually by keeping the shape and replacing the surface.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "generative-ai-in-games",
+    "prototyping-and-finding-the-fun"
+   ]
+  },
+  {
+   "id": "design-docs-and-specs",
+   "path": "process/design-docs-and-specs.md",
+   "title": "Design documents and feature specs",
+   "category": "process",
+   "tags": [
+    "gdd",
+    "design-document",
+    "spec",
+    "one-page",
+    "pillars",
+    "scope",
+    "acceptance-criteria",
+    "ai-agents",
+    "handoff"
+   ],
+   "use_cases": [
+    "write a game design document people will read",
+    "turn an idea into a spec a programmer or AI agent can build",
+    "the team keeps building different versions of the same feature",
+    "the project keeps growing; decide what to cut"
+   ],
+   "summary": "A design document exists so that people who were not in your head build the same game. Long documents go unread and out of date, so write the least that prevents a wrong build: a one-page vision, a one-page spec per feature, and numbers in data files. The same qualities make a spec usable by an AI coding agent, which will fill every gap with a guess.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "prototyping-and-finding-the-fun",
+    "design-review-checklist",
+    "core-gameplay-loop",
+    "playtesting-and-metrics",
+    "generative-ai-in-games"
+   ]
+  },
+  {
+   "id": "generative-ai-in-games",
+   "path": "process/generative-ai-in-games.md",
+   "title": "Generative AI in game design and production",
+   "category": "process",
+   "tags": [
+    "generative-ai",
+    "llm",
+    "npc-dialogue",
+    "disclosure",
+    "steam",
+    "prototyping",
+    "guardrails",
+    "ai-assets"
+   ],
+   "use_cases": [
+    "should we use generative AI for art, text, voices or code?",
+    "design an NPC that talks through a language model",
+    "what AI use must be disclosed on Steam?",
+    "AI-generated content makes the game feel generic"
+   ],
+   "summary": "Generative AI can speed up exploration and produce content, before release or live during play. The design question is the same as for any tool: what does the player get that they would not have had? This topic covers where it helps, how to design live generation safely, and what stores ask you to disclose as of December 2026.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "procedural-generation",
+    "enemy-and-npc-behaviour",
+    "narrative-and-player-agency",
+    "art-style-cohesion",
+    "design-docs-and-specs"
+   ]
+  },
+  {
+   "id": "playtesting-and-metrics",
+   "path": "process/playtesting-and-metrics.md",
+   "title": "Playtesting and metrics",
+   "category": "process",
+   "tags": [
+    "playtest",
+    "think-aloud",
+    "telemetry",
+    "funnel",
+    "retention",
+    "heatmap",
+    "analytics"
+   ],
+   "use_cases": [
+    "How do I run a playtest and get useful feedback?",
+    "Players drop off somewhere and I do not know why",
+    "What should I measure in my game?",
+    "Playtesters keep suggesting features; what do I do with that?"
+   ],
+   "summary": "Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel. Metrics (telemetry) show what happens at scale but not why. Use qualitative sessions to find problems and telemetry to size them, and treat player-suggested solutions as symptoms to investigate, not instructions to follow.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "prototyping-and-finding-the-fun",
+    "retention-and-session-design",
+    "onboarding-and-tutorials",
+    "game-balance",
+    "design-review-checklist"
+   ]
+  },
+  {
+   "id": "prototyping-and-finding-the-fun",
+   "path": "process/prototyping-and-finding-the-fun.md",
+   "title": "Prototyping and finding the fun",
+   "category": "process",
+   "tags": [
+    "prototype",
+    "paper-prototype",
+    "greybox",
+    "vertical-slice",
+    "kill-criteria",
+    "iteration",
+    "Tetris",
+    "Portal"
+   ],
+   "use_cases": [
+    "I have a game idea; how do I know if it is fun before building it fully?",
+    "We are months in and the game still does not feel good",
+    "How should I scope and sequence early development?",
+    "When should we kill or pivot a concept?"
+   ],
+   "summary": "Prototyping is building the cheapest thing that can answer one design question, then playing it. \"Find the fun\" means proving the core interaction is enjoyable before investing in content, art and systems. Fast, disposable prototypes across paper, greybox and vertical slice stages expose problems when they are cheap to fix, and give you honest grounds to kill an idea.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "what-makes-a-game-fun",
+    "core-gameplay-loop",
+    "playtesting-and-metrics",
+    "game-feel-and-juice",
+    "art-style-cohesion",
+    "design-docs-and-specs",
+    "generative-ai-in-games",
+    "design-review-checklist"
+   ]
+  },
+  {
+   "id": "game-economy-sources-and-sinks",
+   "path": "progression/game-economy-sources-and-sinks.md",
+   "title": "Game economy - sources and sinks",
+   "category": "progression",
+   "tags": [
+    "economy",
+    "faucets",
+    "sinks",
+    "inflation",
+    "currency",
+    "crafting",
+    "trading",
+    "eve",
+    "wow",
+    "diablo-3"
+   ],
+   "use_cases": [
+    "in-game currency is worthless because players have too much",
+    "design currencies, crafting and shops for an RPG or survival game",
+    "decide whether to allow player-to-player trading",
+    "separate soft and hard currency without making the game pay to win",
+    "simulate an economy before shipping it"
+   ],
+   "summary": "A game economy is the set of resources, how they enter the game (sources or faucets), how they leave (sinks or drains), and how players convert them. The designer's job is to keep flows balanced so rewards stay meaningful over months. Unbalanced flows cause inflation, scarcity or exploits that no combat tuning can fix.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "progression-systems",
+    "reward-schedules-and-loot",
+    "retention-and-session-design",
+    "feedback-loops-and-snowballing",
+    "monetization-design",
+    "game-balance"
+   ]
+  },
+  {
+   "id": "monetization-design",
+   "path": "progression/monetization-design.md",
+   "title": "Monetization design and current rules",
+   "category": "progression",
+   "tags": [
+    "monetization",
+    "free-to-play",
+    "gacha",
+    "legal",
+    "europe",
+    "battle-pass",
+    "loot-boxes",
+    "premium-currency",
+    "pay-to-win",
+    "regulation",
+    "pegi",
+    "dark-patterns",
+    "dlc"
+   ],
+   "use_cases": [
+    "choose a business model: premium, DLC, free-to-play, battle pass or ads",
+    "sell loot boxes, passes or premium currency without breaking rules or trust",
+    "check what age rating or law a monetization feature triggers",
+    "players call the game pay to win"
+   ],
+   "summary": "Monetization is a design system: what you sell shapes the loop, the economy and how much players trust you. This topic covers choosing a model, deciding what money may buy, and the rules on paid randomness, premium currency and return pressure as of December 2026. The rules move fast and this is design guidance, not legal advice: re-check the table before release.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "reward-schedules-and-loot",
+    "game-economy-sources-and-sinks",
+    "retention-and-session-design",
+    "game-balance",
+    "design-review-checklist"
+   ]
+  },
+  {
+   "id": "progression-systems",
+   "path": "progression/progression-systems.md",
+   "title": "Progression systems",
+   "category": "progression",
+   "tags": [
+    "progression",
+    "xp",
+    "levels",
+    "unlocks",
+    "meta-progression",
+    "roguelite",
+    "prestige",
+    "power-creep"
+   ],
+   "use_cases": [
+    "players feel no sense of growth after the first hours",
+    "design an XP and level curve for an RPG or action game",
+    "add meta-progression so failed roguelite runs still matter",
+    "pace unlocks so the game keeps introducing new things",
+    "our endgame is a treadmill and numbers keep inflating"
+   ],
+   "summary": "A progression system is the structure through which a player gets better, gets more options, or sees more of the game over time. It answers \"why keep playing?\" with visible growth. Good progression pairs short-term gains (a new skill every session) with long-term goals (a build, a rank, an ending), and it feeds the core loop rather than replacing it.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "core-gameplay-loop",
+    "game-economy-sources-and-sinks",
+    "reward-schedules-and-loot",
+    "retention-and-session-design",
+    "game-balance"
+   ]
+  },
+  {
+   "id": "retention-and-session-design",
+   "path": "progression/retention-and-session-design.md",
+   "title": "Retention and session design",
+   "category": "progression",
+   "tags": [
+    "retention",
+    "sessions",
+    "streaks",
+    "daily-goals",
+    "live-ops",
+    "one-more-turn",
+    "dark-patterns",
+    "fomo"
+   ],
+   "use_cases": [
+    "players churn after the first week",
+    "design daily or weekly goals without nagging players",
+    "decide how long a play session should be on mobile versus PC",
+    "add a streak or login reward ethically",
+    "plan a live-ops content cadence"
+   ],
+   "summary": "Retention is whether players come back; session design is how a single visit is shaped. Healthy retention comes from a game that is worth returning to: clear goals, satisfying stopping points and fresh content. Unhealthy retention comes from pressure and fear of missing out. This file covers the tools and where the ethical line sits.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "core-gameplay-loop",
+    "progression-systems",
+    "reward-schedules-and-loot",
+    "monetization-design",
+    "playtesting-and-metrics",
+    "player-motivation-and-player-types"
+   ]
+  },
+  {
+   "id": "reward-schedules-and-loot",
+   "path": "progression/reward-schedules-and-loot.md",
+   "title": "Reward schedules and loot",
+   "category": "progression",
+   "tags": [
+    "rewards",
+    "loot",
+    "drop-rates",
+    "pity",
+    "variable-ratio",
+    "rarity",
+    "loot-boxes",
+    "ethics",
+    "diablo"
+   ],
+   "use_cases": [
+    "design a loot table and rarity tiers for drops",
+    "players feel loot is boring or too predictable",
+    "add bad-luck protection so unlucky players are not stuck",
+    "decide whether paid random rewards (loot boxes) are acceptable",
+    "rewards stopped feeling exciting after a few hours"
+   ],
+   "summary": "A reward schedule is the rule that decides when and how often a player gets something. Loot is the most common reward vehicle: random items with rarity tiers. Variable schedules create strong anticipation, which is why they drive games like Diablo, but the same mechanism underlies gambling, so the design must be deliberate about excitement versus exploitation.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "progression-systems",
+    "randomness-and-luck",
+    "game-economy-sources-and-sinks",
+    "retention-and-session-design",
+    "monetization-design",
+    "player-motivation-and-player-types"
+   ]
+  },
+  {
+   "id": "design-review-checklist",
+   "path": "scenarios/design-review-checklist.md",
+   "title": "Design review checklist",
+   "category": "scenarios",
+   "tags": [
+    "checklist",
+    "review",
+    "critique",
+    "lenses",
+    "design-doc"
+   ],
+   "use_cases": [
+    "review this game design or feature before we build it",
+    "critique my game idea and find what will make it boring",
+    "check a new mechanic, reward system or monetization plan for problems"
+   ],
+   "summary": "A question list for reviewing a game design, feature or mechanic before building it, in the spirit of Schell's lenses. Each question names the topic that explains how to fix a \"no\". Use it on design docs, feature proposals, and when an AI agent is asked to add or change gameplay, so changes are checked against what makes games engaging rather than only against whether they work.",
+   "status": "stable",
+   "last_verified": "2026-12-24",
+   "related": [
+    "design-docs-and-specs",
+    "scenario-chooser",
+    "what-makes-a-game-fun",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "genre-guide",
+   "path": "scenarios/genre-guide.md",
+   "title": "Genre guide - what each genre needs first",
+   "category": "scenarios",
+   "tags": [
+    "genre",
+    "platformer",
+    "roguelike",
+    "rpg",
+    "strategy",
+    "shooter",
+    "survival",
+    "puzzle",
+    "idle",
+    "city-builder",
+    "party",
+    "mobile"
+   ],
+   "use_cases": [
+    "I am making a game in a known genre; what should I read first?",
+    "what usually goes wrong in this genre?",
+    "combine two genres without breaking both"
+   ],
+   "summary": "A router from genre to topics. For each genre it names the thing that has to be right first, the trap that sinks most attempts, and what to read in order. Use it at the start of a project, or to check advice from this base against the genre you are working in. The entries are design judgement drawn from the linked topics, not measured rankings.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "scenario-chooser",
+    "core-gameplay-loop",
+    "prototyping-and-finding-the-fun",
+    "design-review-checklist"
+   ]
+  },
+  {
+   "id": "scenario-chooser",
+   "path": "scenarios/scenario-chooser.md",
+   "title": "Scenario chooser - what to read for this design problem",
+   "category": "scenarios",
+   "tags": [
+    "chooser",
+    "router",
+    "symptoms",
+    "diagnosis",
+    "design-problems"
+   ],
+   "use_cases": [
+    "my game is boring and I do not know why",
+    "players quit early or do not come back",
+    "map a playtest complaint to the design topic that fixes it",
+    "starting a new game and want to know what to design first"
+   ],
+   "summary": "A router from symptoms (playtest complaints, metrics, design goals) to the topic files that address them. Find the row closest to the problem, read the linked topics in order, and apply them to the game's genre and audience. Playtest feedback usually names a symptom, not a cause; this table maps the common symptoms to their usual causes.",
+   "status": "stable",
+   "last_verified": "2026-12-24",
+   "related": [
+    "genre-guide",
+    "design-review-checklist",
+    "what-makes-a-game-fun",
+    "playtesting-and-metrics"
+   ]
+  }
+ ]
+}

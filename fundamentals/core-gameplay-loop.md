@@ -8,10 +8,10 @@ use_cases:
   - "Our feature list is long but the game has no clear center"
   - "How do I structure short, medium and long-term goals?"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282
-  - https://www.cambridge.org/core/books/game-mechanics/
+  - https://www.peachpit.com/store/adamsgame-mechanics-p1-9780321820273
   - https://www.gdcvault.com/
   - https://www.gamedeveloper.com/
 ---
@@ -127,12 +127,14 @@ disabled. If it is not enjoyable, the problem is the inner loop.
 - [[progression-systems]] - how outer loops reward the inner ones.
 - [[retention-and-session-design]] - designing sessions and return hooks.
 - [[reward-schedules-and-loot]] - tuning the feedback and reward step.
+- [[genre-guide]] - typical loops and known traps per genre.
 - [[prototyping-and-finding-the-fun]] - proving the inner loop before building more.
 
 ## References
 - Steve Swink, *Game Feel* (moment-to-moment interaction and response).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design*
-  (internal economy and loop diagrams): https://www.cambridge.org/core/books/game-mechanics/
+  (New Riders, 2012; internal economy and loop diagrams):
+  https://www.peachpit.com/store/adamsgame-mechanics-p1-9780321820273
 - Jaime Griesemer, "Design in Detail: Changing the Time Between Shots for the
   Sniper Rifle from 0.5 to 0.7 Seconds for Halo 3" and related Halo design
   talks (search https://www.gdcvault.com/) discussing the 30 seconds of fun.

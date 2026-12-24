@@ -9,7 +9,7 @@ use_cases:
   - "how much screen shake, particles and sound should I add"
   - "the game works mechanically but is not satisfying to play moment to moment"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - http://www.game-feel.com/
   - https://www.youtube.com/watch?v=AJdEqssNZ-U
@@ -93,7 +93,7 @@ Real examples: Celeste (forgiveness windows plus tiny corner-correction so you s
 
 ## Gotchas
 - Layering juice before fixing latency: the game then feels "loud but laggy". Measure input-to-photon first (display, vsync, buffered frames all add delay).
-- Shake that never stops or cannot be disabled causes motion sickness; always ship an intensity slider and reduced-motion option (accessibility).
+- Shake that never stops or cannot be disabled causes motion sickness; always ship an intensity slider and reduced-motion option ([[accessibility-design]]).
 - Frame-rate dependent tuning: coyote windows, acceleration and decay written per frame change with refresh rate; use delta time.
 - Juice on everything equals juice on nothing; reserve the biggest effects for the rarest, most important events so they stay meaningful.
 - Screen shake that moves the HUD or the aim reticle hurts accuracy; shake the world camera, not the UI.
@@ -104,6 +104,8 @@ Real examples: Celeste (forgiveness windows plus tiny corner-correction so you s
 - [[core-gameplay-loop]] - the verb you are polishing is repeated thousands of times, so its feel dominates the loop.
 - [[prototyping-and-finding-the-fun]] - add juice early in prototypes to judge the verb fairly.
 - [[combat-and-encounter-design]] - hit feedback and telegraphs are the core of combat readability.
+- [[audio-and-music-design]] - the sound half of every hit, jump and pickup.
+- [[camera-and-controls]] - input mapping and camera motion that feel builds on.
 - [[flow-and-difficulty-curves]] - input forgiveness changes perceived difficulty more than numeric tuning does.
 - [[playtesting-and-metrics]] - feel is tested by watching hands and faces, not by dashboards.
 

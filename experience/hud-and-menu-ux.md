@@ -26,6 +26,7 @@ The HUD answers "what do I need to know right now?" and menus answer "what can I
 - **One layer owns the screen.** While a wheel or menu asks for a choice, the HUD under it is noise and should hide.
 - **One colour, one meaning.** If red means "will attack you", nothing harmless may be red. Back the colour with shape or size for colour-blind players.
 - **Contrast is measurable.** Xbox guideline 102 asks for 4.5:1 for normal text and 3:1 for large text. Measure against what is really behind the text, not against the panel colour in the style guide.
+- **Text has a floor.** Xbox guideline 101 gives a minimum body text height of 26 px on console and 18 px on PC at 1080p (52 and 36 px at 4K). Let players scale up from there.
 - **Every state is visible.** Focused, selected, disabled and primary must be told apart without a mouse, or gamepad players get lost.
 
 ## When to use / scenarios
@@ -63,6 +64,7 @@ Fix shared causes in the theme or widget rather than screen by screen, then take
 ## Related
 - [[game-feel-and-juice]] - feedback that lives in the world lets the HUD show less.
 - [[onboarding-and-tutorials]] - teaching what the HUD means, one element at a time.
+- [[accessibility-design]] - the wider set of options the HUD is one part of.
 - [[playtesting-and-metrics]] - watching players finds what they never look at.
 - [[level-design-and-pacing]] - good landmarks reduce the need for markers.
 

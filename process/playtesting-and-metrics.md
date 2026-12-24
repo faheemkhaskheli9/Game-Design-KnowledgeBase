@@ -8,9 +8,9 @@ use_cases:
   - "What should I measure in my game?"
   - "Playtesters keep suggesting features; what do I do with that?"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
-  - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781138098770
+  - https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
   - https://www.gdcvault.com/
   - https://www.gamedeveloper.com/
 ---
@@ -58,7 +58,8 @@ investigate, not instructions to follow.
 1. Recruit players matching the target audience; not friends and not
    teammates. Five fresh testers often expose the major problems, which is
    why repeat small rounds beat one large study (a common usability heuristic
-   from Jakob Nielsen's research).
+   from Jakob Nielsen's research; it covers finding problems, while measuring
+   numbers needs at least 20).
 2. Brief: "We are testing the game, not you. Please think aloud. I will not be
    able to answer questions during play."
 3. Do not help. Note where they hesitate, misread, or sigh. Resist saying
@@ -135,8 +136,10 @@ gave up. The diagnosis is a readability problem, and more health makes it worse.
 
 ## References
 - Tracy Fullerton, *Game Design Workshop* (chapters on playtesting methods):
-  https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781138098770
+  https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009
 - Jesse Schell, *The Art of Game Design* (playtesting lenses).
+- Nielsen Norman Group, "Why You Only Need to Test with 5 Users":
+  https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
 - GDC Vault: talks on playtesting, user research and telemetry
   (e.g., Halo and Valve analyses): https://www.gdcvault.com/
 - Game Developer articles on analytics and playtesting: https://www.gamedeveloper.com/

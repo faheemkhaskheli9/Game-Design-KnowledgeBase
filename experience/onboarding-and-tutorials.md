@@ -9,7 +9,7 @@ use_cases:
   - "players do not understand the core mechanic after the tutorial"
   - "where in the tutorial are people dropping off"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - https://www.youtube.com/@ExtraCreditz
   - https://www.youtube.com/@GMTK
@@ -42,7 +42,7 @@ Onboarding is everything between first launch and the moment the player can play
 ## How it works / example
 **Super Mario Bros World 1-1.** No text. The first screen is empty ground and a lone Goomba moving toward you: you either jump or die, and dying is cheap and instructive. A row of blocks and a mushroom that moves toward you in a spot where it cannot be avoided teaches that power-ups are good. Pits appear only after you have the jump. This is a safe space, a test, then a twist, with the level itself as the teacher. Mark Brown's Game Maker's Toolkit videos analyse this style.
 
-**Portal test chambers.** Chamber 1 shows a portal in a room with no hazards; the next adds a launch, then a moving platform, then a turret, each only after the previous idea is solid. Each chamber introduces exactly one new idea, tests it, then recombines it. The writing (GLaDOS) fills time while the player acts, never blocking input.
+**Portal test chambers.** The first chambers use buttons, cubes and portals already placed for you, with nothing that can hurt you. Energy pellets arrive in chamber 06 and turrets only in chamber 16, once portals are second nature. New ideas mostly come one at a time, get tested, then get recombined. The writing (GLaDOS) fills time while the player acts, never blocking input.
 
 A funnel table is the practical measurement tool:
 
@@ -83,6 +83,7 @@ Design checklist for each tutorial beat:
 
 ## Related
 - [[hud-and-menu-ux]] - what the HUD must show, and how to keep it readable.
+- [[accessibility-design]] - offer the essential settings before the first input.
 - [[level-design-and-pacing]] - the introduce/develop/twist structure is the backbone of level-based teaching.
 - [[retention-and-session-design]] - the first session is the first retention test.
 - [[playtesting-and-metrics]] - funnel analytics and observation find where onboarding fails.
@@ -90,7 +91,8 @@ Design checklist for each tutorial beat:
 - [[player-motivation-and-player-types]] - explorers and achievers want different amounts of guidance.
 
 ## References
-- Celia Hodent, "The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design" (2017); site https://celiahodent.com/
+- Celia Hodent, "The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design" (2017; 2nd edition 2026, adds VR, AR and AI); site https://celiahodent.com/
 - Jesse Schell, "The Art of Game Design: A Book of Lenses", sections on interest curves and teaching through play; https://www.schellgames.com/art-of-game-design
 - Extra Credits tutorial episodes: https://www.youtube.com/@ExtraCreditz
+- Portal Wiki, Test Chambers (which chamber introduces what): https://theportalwiki.com/wiki/Chamber
 - Mark Brown, Game Maker's Toolkit, level design and tutorial analyses (Super Mario Bros, Portal): https://www.youtube.com/@GMTK

@@ -9,7 +9,7 @@ use_cases:
   - "I am building a turn-based or creature-battler combat system with type matchups"
   - "encounters come too fast or too slow and the pacing feels flat"
 status: draft
-last_verified: 2026-10-14
+last_verified: 2026-12-24
 sources:
   - "https://gamebalanceconcepts.wordpress.com"
   - "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions"
@@ -90,6 +90,8 @@ for a in T:
 - [[randomness-and-luck]] - hit chances, crits and procs shape how much luck enters combat.
 - [[meaningful-choices]] - targeting, positioning and ability use should be real decisions.
 - [[level-design-and-pacing]] - encounters live inside a level's rhythm of tension and rest.
+- [[enemy-and-npc-behaviour]] - how individual enemies decide, coordinate and show intent.
+- [[camera-and-controls]] - an unseen attacker is often a camera problem.
 - [[game-feel-and-juice]] - hit feedback, animation timing and sound make attacks readable and satisfying.
 - [[flow-and-difficulty-curves]] - encounter difficulty should track player skill growth.
 
