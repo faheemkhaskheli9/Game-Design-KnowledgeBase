@@ -131,6 +131,7 @@ failure cost to the aesthetic you want.
 - [[combat-and-encounter-design]] - tuning the individual encounters on the curve.
 - [[game-balance]] - numerical tuning behind the curve.
 - [[accessibility-design]] - assists for players the default curve shuts out.
+- [[saving-checkpoints-and-failure]] - retry cost changes how hard a game feels.
 - [[playtesting-and-metrics]] - finding drop-off spikes in real data.
 
 ## References

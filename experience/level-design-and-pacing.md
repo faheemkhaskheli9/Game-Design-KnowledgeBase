@@ -86,6 +86,7 @@ Open-world density: a common heuristic is to ensure the player always sees somet
 - [[procedural-generation]] - pacing when no designer places the rooms.
 - [[camera-and-controls]] - guidance only works if the camera shows it.
 - [[progression-systems]] - gates tie spatial progress to abilities and power.
+- [[saving-checkpoints-and-failure]] - checkpoints are part of the rhythm.
 - [[narrative-and-player-agency]] - environmental storytelling lives in the same spaces.
 
 ## References

@@ -15,6 +15,7 @@
 - [Multiplayer and social play](experience/multiplayer-and-social-play.md): Multiplayer design shapes how people relate to each other through the game: whether they cooperate or compete, who they are matched with, how bad behaviour is discouraged, and what ties them into a community.
 - [Narrative and player agency](experience/narrative-and-player-agency.md): Game narrative is the story a player experiences through actions as well as words.
 - [Onboarding and tutorials](experience/onboarding-and-tutorials.md): Onboarding is everything between first launch and the moment the player can play the game on their own and wants to continue: first-time user experience (FTUE), tutorials, early levels and the first rewards.
+- [Saving, checkpoints and failure](experience/saving-checkpoints-and-failure.md): Saving answers two separate questions: can the player stop now, and how much is at stake when they fail?
 
 ## fundamentals
 
@@ -26,12 +27,14 @@
 ## mechanics
 
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
+- [Crafting and inventory](mechanics/crafting-and-inventory.md): Crafting turns gathered things into chosen things; inventory limits decide what is worth carrying.
 - [Enemy and NPC behaviour](mechanics/enemy-and-npc-behaviour.md): Game AI exists to give the player an interesting time, not to win.
 - [Feedback loops and snowballing](mechanics/feedback-loops-and-snowballing.md): A feedback loop is a rule where the output of the system feeds back into its input.
 - [Game balance](mechanics/game-balance.md): Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless.
 - [Meaningful choices](mechanics/meaningful-choices.md): A game is largely a stream of decisions.
 - [Procedural generation](mechanics/procedural-generation.md): Procedural generation makes content by rules instead of by hand.
 - [Puzzle design](mechanics/puzzle-design.md): A puzzle is a problem with an answer that the player finds by understanding something.
+- [Quests and objectives](mechanics/quests-and-objectives.md): A quest is a goal with a reason, an obstacle and a change at the end.
 - [Randomness and luck](mechanics/randomness-and-luck.md): Randomness adds variety, surprise and a way for weaker players to win sometimes; it also breaks the link between decision and outcome, and humans misjudge streaks.
 - [Settlement expansion and terrain adaptation](mechanics/settlement-expansion-and-terrain.md): How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit.
 
@@ -40,8 +43,10 @@
 - [Art style cohesion with mixed asset sources](process/art-style-cohesion.md): A game built from several asset packs often reads as a collage.
 - [Design documents and feature specs](process/design-docs-and-specs.md): A design document exists so that people who were not in your head build the same game.
 - [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
+- [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
+- [Scope and production planning](process/scope-and-production-planning.md): Scope is everything the game promises to contain, multiplied by the quality each piece needs.
 
 ## progression
 

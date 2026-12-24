@@ -65,6 +65,7 @@ Fix shared causes in the theme or widget rather than screen by screen, then take
 - [[game-feel-and-juice]] - feedback that lives in the world lets the HUD show less.
 - [[onboarding-and-tutorials]] - teaching what the HUD means, one element at a time.
 - [[accessibility-design]] - the wider set of options the HUD is one part of.
+- [[crafting-and-inventory]] - the menus players open most.
 - [[playtesting-and-metrics]] - watching players finds what they never look at.
 - [[level-design-and-pacing]] - good landmarks reduce the need for markers.
 

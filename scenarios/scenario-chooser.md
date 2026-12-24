@@ -59,6 +59,11 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Art looks mismatched or like an asset pack | [[art-style-cohesion]] |
 | Using generative AI for assets, dialogue or NPCs | [[generative-ai-in-games]], [[art-style-cohesion]], [[narrative-and-player-agency]] |
 | Writing a design doc, or a spec an agent or teammate can build from | [[design-docs-and-specs]], [[design-review-checklist]] |
+| The project keeps growing, or the finish date keeps moving | [[scope-and-production-planning]], [[design-docs-and-specs]], [[prototyping-and-finding-the-fun]] |
+| Nobody finds or wishlists the game; planning a Steam launch or demo | [[launch-and-store-page]], [[scope-and-production-planning]] |
+| Side quests feel like chores, or players do not know what to do next | [[quests-and-objectives]], [[meaningful-choices]], [[narrative-and-player-agency]] |
+| Players quit after dying, or lose progress when they stop | [[saving-checkpoints-and-failure]], [[flow-and-difficulty-curves]] |
+| Crafting is busywork, inventory is always full, players hoard | [[crafting-and-inventory]], [[game-economy-sources-and-sinks]], [[hud-and-menu-ux]] |
 | Know the genre, want its loop and known traps | [[genre-guide]], [[core-gameplay-loop]] |
 | Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]] |
 | Reviewing a design doc or feature before building | [[design-review-checklist]] |

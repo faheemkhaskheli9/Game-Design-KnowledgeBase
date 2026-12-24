@@ -5,7 +5,8 @@ makes games fun, core loops, difficulty and flow, player motivation,
 mechanics and balance, enemy behaviour, puzzles, procedural generation,
 progression and rewards, economies, monetization rules, game feel, camera and
 controls, audio, accessibility, onboarding, level design, narrative, retention,
-playtesting, prototyping, design specs and generative AI.
+playtesting, prototyping, design specs, generative AI, quests, crafting and
+inventory, saving and checkpoints, scope planning and store launch.
 
 ## Consulting it
 

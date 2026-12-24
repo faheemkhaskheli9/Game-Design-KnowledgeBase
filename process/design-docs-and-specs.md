@@ -84,6 +84,7 @@ removing it from a playtest build. Cut whole features instead of shaving quality
 - [[core-gameplay-loop]] - the diagram that belongs on page one.
 - [[playtesting-and-metrics]] - checking the criteria that need people.
 - [[generative-ai-in-games]] - other uses of AI in production, and their limits.
+- [[scope-and-production-planning]] - sizing the whole plan, not one feature.
 
 ## References
 - Stone Librande, "One-Page Designs" (GDC 2010); write-up on Game Developer.

@@ -165,6 +165,7 @@
     "game-feel-and-juice",
     "onboarding-and-tutorials",
     "accessibility-design",
+    "crafting-and-inventory",
     "playtesting-and-metrics",
     "level-design-and-pacing"
    ]
@@ -204,6 +205,7 @@
     "procedural-generation",
     "camera-and-controls",
     "progression-systems",
+    "saving-checkpoints-and-failure",
     "narrative-and-player-agency"
    ]
   },
@@ -273,6 +275,7 @@
    "last_verified": "2026-12-24",
    "related": [
     "meaningful-choices",
+    "quests-and-objectives",
     "generative-ai-in-games",
     "level-design-and-pacing",
     "feedback-loops-and-snowballing",
@@ -313,6 +316,40 @@
     "playtesting-and-metrics",
     "progression-systems",
     "player-motivation-and-player-types"
+   ]
+  },
+  {
+   "id": "saving-checkpoints-and-failure",
+   "path": "experience/saving-checkpoints-and-failure.md",
+   "title": "Saving, checkpoints and failure",
+   "category": "experience",
+   "tags": [
+    "save-system",
+    "checkpoint",
+    "autosave",
+    "death",
+    "respawn",
+    "failure",
+    "quicksave",
+    "corruption",
+    "permadeath"
+   ],
+   "use_cases": [
+    "where should I put checkpoints?",
+    "should players be able to save anywhere?",
+    "players quit after dying; what should death cost?",
+    "save files get corrupted or break after an update"
+   ],
+   "summary": "Saving answers two separate questions: can the player stop now, and how much is at stake when they fail? Problems start when one feature is made to answer both. This topic covers separating them, placing checkpoints, choosing what death costs, and writing save files that survive crashes and updates.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "flow-and-difficulty-curves",
+    "level-design-and-pacing",
+    "randomness-and-luck",
+    "accessibility-design",
+    "combat-and-encounter-design",
+    "quests-and-objectives"
    ]
   },
   {
@@ -378,6 +415,7 @@
     "combat-and-encounter-design",
     "game-balance",
     "accessibility-design",
+    "saving-checkpoints-and-failure",
     "playtesting-and-metrics"
    ]
   },
@@ -479,6 +517,40 @@
     "camera-and-controls",
     "game-feel-and-juice",
     "flow-and-difficulty-curves"
+   ]
+  },
+  {
+   "id": "crafting-and-inventory",
+   "path": "mechanics/crafting-and-inventory.md",
+   "title": "Crafting and inventory",
+   "category": "mechanics",
+   "tags": [
+    "crafting",
+    "inventory",
+    "recipes",
+    "survival",
+    "bag-limit",
+    "encumbrance",
+    "stacking",
+    "hoarding",
+    "resources"
+   ],
+   "use_cases": [
+    "crafting feels like busywork",
+    "should inventory have a limit, and which kind?",
+    "players hoard everything and never use it",
+    "check recipes for exploits and useless items"
+   ],
+   "summary": "Crafting turns gathered things into chosen things; inventory limits decide what is worth carrying. Together they can create planning, discovery and expression, or a stream of menus. This topic covers when crafting earns its place, how to choose an inventory limit, and how to test recipes for loops and dead ends.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-economy-sources-and-sinks",
+    "hud-and-menu-ux",
+    "progression-systems",
+    "meaningful-choices",
+    "settlement-expansion-and-terrain",
+    "core-gameplay-loop"
    ]
   },
   {
@@ -682,6 +754,40 @@
    ]
   },
   {
+   "id": "quests-and-objectives",
+   "path": "mechanics/quests-and-objectives.md",
+   "title": "Quests and objectives",
+   "category": "mechanics",
+   "tags": [
+    "quests",
+    "objectives",
+    "missions",
+    "side-quests",
+    "fetch-quest",
+    "quest-log",
+    "open-world",
+    "rpg",
+    "journal"
+   ],
+   "use_cases": [
+    "my side quests feel like chores",
+    "design quests that are not fetch ten items",
+    "players do not know what to do next",
+    "quests break when done in the wrong order"
+   ],
+   "summary": "A quest is a goal with a reason, an obstacle and a change at the end. Objectives point the player at the fun; they do not replace it. This topic covers building quests from situations rather than task lists, making objectives clear without leading the player by the hand, and keeping quest logic from breaking when players do things out of order.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "narrative-and-player-agency",
+    "meaningful-choices",
+    "level-design-and-pacing",
+    "progression-systems",
+    "retention-and-session-design",
+    "saving-checkpoints-and-failure"
+   ]
+  },
+  {
    "id": "randomness-and-luck",
    "path": "mechanics/randomness-and-luck.md",
    "title": "Randomness and luck",
@@ -802,7 +908,8 @@
     "design-review-checklist",
     "core-gameplay-loop",
     "playtesting-and-metrics",
-    "generative-ai-in-games"
+    "generative-ai-in-games",
+    "scope-and-production-planning"
    ]
   },
   {
@@ -835,6 +942,40 @@
     "narrative-and-player-agency",
     "art-style-cohesion",
     "design-docs-and-specs"
+   ]
+  },
+  {
+   "id": "launch-and-store-page",
+   "path": "process/launch-and-store-page.md",
+   "title": "Launch and store page",
+   "category": "process",
+   "tags": [
+    "launch",
+    "steam",
+    "store-page",
+    "wishlists",
+    "demo",
+    "next-fest",
+    "trailer",
+    "capsule",
+    "marketing",
+    "indie"
+   ],
+   "use_cases": [
+    "how do I launch my game on Steam?",
+    "nobody is wishlisting or finding my game",
+    "when should the store page and demo go live?",
+    "what should the trailer and capsule show?"
+   ],
+   "summary": "A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds. This topic covers the store page, demo, festival, date and first weeks, using Steam as the worked example. Store rules change often: the dated table below was checked in December 2026.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "scope-and-production-planning",
+    "onboarding-and-tutorials",
+    "monetization-design",
+    "generative-ai-in-games",
+    "playtesting-and-metrics"
    ]
   },
   {
@@ -899,8 +1040,41 @@
     "game-feel-and-juice",
     "art-style-cohesion",
     "design-docs-and-specs",
+    "scope-and-production-planning",
     "generative-ai-in-games",
     "design-review-checklist"
+   ]
+  },
+  {
+   "id": "scope-and-production-planning",
+   "path": "process/scope-and-production-planning.md",
+   "title": "Scope and production planning",
+   "category": "process",
+   "tags": [
+    "scope",
+    "feature-creep",
+    "planning",
+    "estimate",
+    "milestones",
+    "cutting",
+    "small-team",
+    "solo-dev"
+   ],
+   "use_cases": [
+    "how big should my first game be?",
+    "my project keeps growing and never gets finished",
+    "what should we cut, and when?",
+    "estimate how long a game will take"
+   ],
+   "summary": "Scope is everything the game promises to contain, multiplied by the quality each piece needs. Most plans fail because the promise grows while time does not. This topic covers sizing a game to a team, estimating honestly, ordering work so that a smaller version is always shippable, and cutting early without breaking the design.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "design-docs-and-specs",
+    "prototyping-and-finding-the-fun",
+    "launch-and-store-page",
+    "procedural-generation",
+    "playtesting-and-metrics"
    ]
   },
   {
@@ -933,6 +1107,7 @@
    "related": [
     "progression-systems",
     "reward-schedules-and-loot",
+    "crafting-and-inventory",
     "retention-and-session-design",
     "feedback-loops-and-snowballing",
     "monetization-design",
@@ -973,6 +1148,7 @@
     "game-economy-sources-and-sinks",
     "retention-and-session-design",
     "game-balance",
+    "launch-and-store-page",
     "design-review-checklist"
    ]
   },
