@@ -62,6 +62,7 @@
 {"q": "everyone picks the same build, should respec be free", "expect": ["rpg-stats-and-character-builds"]},
 {"q": "metroidvania map with ability gates and backtracking", "expect": ["metroidvania-design"]},
 {"q": "regional prices on steam, how much should my game cost", "expect": ["pricing-and-regional-prices"]},
+{"q": "build towns from the same pieces the player can craft", "expect": ["modular-world-buildings"]},
 {"q": "best database index for a SQL query", "expect": []},
 {"q": "kubernetes ingress certificate renewal", "expect": []},
 {"q": "pediatric antibiotic dosage", "expect": []},

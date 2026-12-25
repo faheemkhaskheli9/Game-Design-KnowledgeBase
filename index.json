@@ -1816,6 +1816,7 @@
    "status": "draft",
    "last_verified": "2026-12-24",
    "related": [
+    "modular-world-buildings",
     "procedural-generation",
     "enemy-and-npc-behaviour",
     "companion-followers",
@@ -2364,6 +2365,36 @@
     "scope-and-production-planning",
     "narrative-and-player-agency",
     "pricing-and-regional-prices"
+   ]
+  },
+  {
+   "id": "modular-world-buildings",
+   "path": "process/modular-world-buildings.md",
+   "title": "World buildings from the player's building pieces",
+   "category": "process",
+   "tags": [
+    "modular",
+    "building",
+    "base-building",
+    "crafting",
+    "lod",
+    "hlod",
+    "occlusion",
+    "godot",
+    "cities"
+   ],
+   "use_cases": [
+    "make towns out of the same pieces the player can craft",
+    "modular buildings cost too many draw calls",
+    "players want to build what they see in the world",
+    "town houses are solid blocks nobody can enter"
+   ],
+   "summary": "Write every town house as a list of the same grid pieces a player crafts, then merge each house into one mesh to draw it. The world becomes a catalogue of things the player can build, houses can be entered, and one set of piece models is maintained.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "settlement-expansion-and-terrain",
+    "art-style-cohesion"
    ]
   },
   {

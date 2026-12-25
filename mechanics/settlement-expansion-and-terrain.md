@@ -57,6 +57,7 @@ Ground that was already walkable stays walkable after the clamp, and neighbors o
 - Without a status line saying what is missing, a blocked expansion looks like a bug.
 
 ## Related
+- [[modular-world-buildings]] - build the houses themselves from the player's pieces.
 - [[procedural-generation]] - the general generate-and-test method this applies.
 - [[enemy-and-npc-behaviour]] - scoring options, used here to pick sites.
 - [[companion-followers]] - villagers that follow and work beside the player.

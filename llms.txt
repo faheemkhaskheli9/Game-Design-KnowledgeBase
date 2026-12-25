@@ -86,6 +86,7 @@
 - [Hitch attribution and frame budgets](process/hitch-attribution-and-frame-budgets.md): A hitch is one frame that takes far longer than its neighbours.
 - [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
 - [Localization](process/localization.md): Localization makes a game feel made for players of another language, not only translated for them.
+- [World buildings from the player's building pieces](process/modular-world-buildings.md): Write every town house as a list of the same grid pieces a player crafts, then merge each house into one mesh to draw it.
 - [Player research methods](process/player-research-methods.md): Research methods answer different questions: some show what players do, others why, how many, or how it feels over weeks.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Predictive world streaming](process/predictive-world-streaming.md): A streamed world loads chunks around the player.
