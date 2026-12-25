@@ -19,6 +19,8 @@ sources:
   - https://forums.unrealengine.com/t/trim-sheets-vs-tileable-materials/135221
   - https://docs.godotengine.org/en/4.7/tutorials/3d/occlusion_culling.html
   - https://www.instagram.com/reel/Dg71DbWtb4q/
+  - https://documentation.beamng.com/modding/materials/vehicle/common-detail/
+  - https://raw.githubusercontent.com/godotengine/godot/4.7-stable/scene/resources/material.cpp
 ---
 
 # Realistic look in 3D games
@@ -57,6 +59,13 @@ Two ways to afford the detail:
 - **Trim sheets.** One texture holds strips (edges, mouldings, carved bands) that tile along one axis; each piece's UVs sit on the strip it needs. Plain walls, floors and beams stay on ordinary tiling textures. Two posters on the Unreal forum (2019) would use a plain tiling material for a wooden beam and make a sheet only when carvings or worked detail need one.
 - **Skip what hills hide.** Grass behind a ridge is still drawn unless something culls it. One Three.js author tests every blade against the terrain horizon in a compute pass and reports over 300,000 blades skipped in a hilly scene, and no gain on flat ground. Godot's built-in route is occlusion culling with the terrain as an occluder; it runs on the CPU and tests an object's whole bounding box, so grass must be split into tiles.
 
+Clothes on a shared texture atlas (tested on one Godot 4.7 project, 2026-12-25):
+
+- Hand-painted garments look like toys because colour, folds and material are one flat paint. Give each garment one plain dye, keep the painted folds as shading, and put the material in roughness and a weave.
+- Tile the weave as a detail layer instead of raising the atlas resolution. BeamNG's docs recommend a small tiled detail normal for fabric weave.
+- In Godot's StandardMaterial3D the detail layer can tile on UV2 with its own scale, while its mask always reads UV1. The detail texture's alpha sets how much of the base normal it replaces. In a glTF, UV2 can point at the same accessor as UV1, so no mesh data is added.
+- Triplanar mapping is a poor fit for a weave on skinned meshes: the pattern can slide as the body moves.
+
 ## Trade-offs
 - **Sun shadows are costly.** The same write-up measured them as its largest cost and cut map size, filter quality and distance to pay for the rest.
 - **SDFGI or screen-space only:** SDFGI lights from off-screen objects but is too heavy for low presets. Scale by graphics preset.
@@ -64,6 +73,7 @@ Two ways to afford the detail:
 ## Gotchas
 - Post effects on flat, single-colour materials do not look realistic; they look like a filter.
 - Auditing model files alone misleads when code adds maps at load time. Check what the running game shows.
+- A rim light on every character material turns dark hair grey.
 - SSAO and SSIL disappear at screen edges and behind objects.
 - Emission lights nearby objects only when global illumination is on.
 
