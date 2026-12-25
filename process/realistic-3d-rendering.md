@@ -74,6 +74,10 @@ Cottages from modular building pieces (tested on the same project, 2026-12-25):
 - A stone base belongs on ground-floor walls only, so the wall piece must know its level.
 - A wall piece in a snap grid does not know which side is outdoors. Shutters on both faces are always right and need no extra data.
 - Look for one-off features in a scanned texture (a mossy ridge, a stain). They repeat with every tile and show at once on a large roof.
+- Ship a shallow and a steep roof piece side by side, as [Valheim](https://game8.co/games/Valheim/archives/322481) does with 26 and 45 degrees. Players' saved bases keep their shape and the world's houses get the tall period outline.
+- A half-gable piece cannot roof a building one cell wide. A small chapel with a central door needs its own whole-gable piece.
+- Tiny steps between thatch courses draw as thin black seams in low light. Keep the courses flush and let the loose straw give the relief.
+- An industrial scan can be repainted into a period prop: a ribbed steel drum became a staved barrel by painting wood between the ribs and iron on them, in the colour, normal and roughness/metal maps together.
 
 ## Trade-offs
 - **Sun shadows are costly.** The same write-up measured them as its largest cost and cut map size, filter quality and distance to pay for the rest.
