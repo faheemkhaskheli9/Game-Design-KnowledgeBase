@@ -28,6 +28,7 @@
 ## mechanics
 
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
+- [Companion and follower behaviour](mechanics/companion-followers.md): How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves.
 - [Crafting and inventory](mechanics/crafting-and-inventory.md): Crafting turns gathered things into chosen things; inventory limits decide what is worth carrying.
 - [Enemy and NPC behaviour](mechanics/enemy-and-npc-behaviour.md): Game AI exists to give the player an interesting time, not to win.
 - [Feedback loops and snowballing](mechanics/feedback-loops-and-snowballing.md): A feedback loop is a rule where the output of the system feeds back into its input.
