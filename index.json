@@ -1056,6 +1056,8 @@
    "tags": [
     "companion",
     "follower",
+    "ally",
+    "escort",
     "npc",
     "ai",
     "catch-up",
@@ -1067,7 +1069,7 @@
    "use_cases": [
     "followers get lost or stuck and players have to go back for them",
     "players cannot tell what their companions or workers are doing, or why they stopped",
-    "companions die too easily, or chase work and fights away from the player"
+    "allies get in the way, die too easily during an escort, or chase work and fights away from the player"
    ],
    "summary": "How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves. It solves the most common complaint about companions: that they are a chore to look after.",
    "status": "draft",
