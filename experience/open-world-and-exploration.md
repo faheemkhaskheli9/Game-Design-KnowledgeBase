@@ -127,6 +127,7 @@ to a route.
 - [[camera-and-controls]] - traversal must feel good before the map grows.
 - [[systemic-design]] - rules that make the space between places interesting.
 - [[metroidvania-design]] - a smaller world that unlocks piece by piece.
+- [[predictive-world-streaming]] - keeping the world ready ahead of a fast player.
 
 ## References
 - PC Gamer on open-world fatigue and on question-mark maps; Game Informer on building open worlds.

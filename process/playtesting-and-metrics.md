@@ -136,6 +136,7 @@ gave up. The diagnosis is a readability problem, and more health makes it worse.
 - [[lessons-from-released-games]] - teams that tested too late, and what it cost.
 - [[player-research-methods]] - choosing a method for the question.
 - [[ab-testing-and-experiments]] - when numbers from two versions can be compared.
+- [[hitch-attribution-and-frame-budgets]] - frame-time spikes and which step caused each one.
 - [[qa-and-bug-triage]] - finding faults rather than judging fun.
 
 ## References
