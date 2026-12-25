@@ -67,6 +67,8 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Crafting is busywork, inventory is always full, players hoard | [[crafting-and-inventory]], [[game-economy-sources-and-sinks]], [[hud-and-menu-ux]] |
 | Know the genre, want its loop and known traps | [[genre-guide]], [[core-gameplay-loop]] |
 | Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]] |
+| Want real examples of what worked or failed in other games | [[lessons-from-released-games]], [[genre-guide]] |
+| Players are angry about a patch, or ask for a feature that breaks the vision | [[lessons-from-released-games]], [[game-balance]], [[playtesting-and-metrics]] |
 | Reviewing a design doc or feature before building | [[design-review-checklist]] |
 
 ## How it works / example
@@ -86,6 +88,7 @@ A learning app with streaks reports high day-1 usage but a cliff after a missed 
 
 ## Related
 - [[genre-guide]] - start from a genre instead of a symptom.
+- [[lessons-from-released-games]] - start from a real example.
 - [[design-review-checklist]] - question list for reviewing a design before building it.
 - [[what-makes-a-game-fun]] - the lens most rows start from.
 - [[playtesting-and-metrics]] - how to find out which symptom you actually have.

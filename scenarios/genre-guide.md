@@ -75,6 +75,7 @@ permanence and roguelikes need loss, so decide what survives a run before buildi
 - [[core-gameplay-loop]] - writing the loop the table refers to.
 - [[prototyping-and-finding-the-fun]] - testing the "must be right first" column.
 - [[design-review-checklist]] - reviewing the design once it exists.
+- [[lessons-from-released-games]] - what released games learned the hard way.
 
 ## References
 - Jesse Schell, "The Art of Game Design: A Book of Lenses".

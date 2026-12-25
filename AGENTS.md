@@ -21,6 +21,7 @@ inventory, saving and checkpoints, scope planning and store launch.
    at `scenarios/scenario-chooser.md`, which maps symptoms to topics. To review
    a design or feature, use `scenarios/design-review-checklist.md`. If you know the
    genre, `scenarios/genre-guide.md` lists what to get right first and what to read.
+   For a real precedent, use `scenarios/lessons-from-released-games.md`.
 3. Read the **full** matched file(s), not just the index row. Follow `[[links]]`
    in the `## Related` section when they apply.
 4. Adapt the guidance to the game's genre, audience and platform; principles

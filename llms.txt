@@ -61,6 +61,7 @@
 
 - [Design review checklist](scenarios/design-review-checklist.md): A question list for reviewing a game design, feature or mechanic before building it, in the spirit of Schell's lenses.
 - [Genre guide - what each genre needs first](scenarios/genre-guide.md): A router from genre to topics.
+- [Lessons from released games](scenarios/lessons-from-released-games.md): What developers of released games said worked, failed or surprised them, taken from postmortems and interviews.
 - [Scenario chooser - what to read for this design problem](scenarios/scenario-chooser.md): A router from symptoms (playtest complaints, metrics, design goals) to the topic files that address them.
 
 ## Optional
