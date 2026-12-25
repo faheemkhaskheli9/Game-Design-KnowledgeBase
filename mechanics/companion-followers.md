@@ -62,6 +62,7 @@ project, not measured optima):
   not unlocked that storage yet. Leave it on the ground until they have.
 
 ## Related
+- [[companion-stances]] - when a companion may start a fight and how far it may chase.
 - [[enemy-and-npc-behaviour]] - how NPCs pick and signal actions.
 - [[settlement-expansion-and-terrain]] - villagers that live and build on their own.
 

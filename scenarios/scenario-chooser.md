@@ -58,6 +58,7 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Villages or colonies stop growing, buildings fail on hills | [[settlement-expansion-and-terrain]], [[procedural-generation]] |
 | Art looks mismatched or like an asset pack | [[art-style-cohesion]] |
 | Companions or workers get lost, stuck, or seem to do nothing | [[companion-followers]], [[enemy-and-npc-behaviour]] |
+| Companions start unwanted fights, or stand by while the player is hurt | [[companion-stances]], [[companion-followers]] |
 | Using generative AI for assets, dialogue or NPCs | [[generative-ai-in-games]], [[art-style-cohesion]], [[narrative-and-player-agency]] |
 | Writing a design doc, or a spec an agent or teammate can build from | [[design-docs-and-specs]], [[design-review-checklist]] |
 | The project keeps growing, or the finish date keeps moving | [[scope-and-production-planning]], [[design-docs-and-specs]], [[prototyping-and-finding-the-fun]] |

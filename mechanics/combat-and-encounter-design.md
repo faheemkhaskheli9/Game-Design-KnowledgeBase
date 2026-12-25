@@ -97,6 +97,7 @@ for a in T:
 - [[boss-design]] - structuring the climax fight.
 - [[melee-combat-and-frame-data]] - startup, active and recovery frames behind each attack.
 - [[shooter-design]] - ranged weapons, sightlines and time to kill.
+- [[companion-stances]] - allies need rules for when to start a fight and how far to chase.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts", levels on intransitive relationships and combat math: https://gamebalanceconcepts.wordpress.com

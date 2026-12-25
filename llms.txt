@@ -44,6 +44,7 @@
 - [Boss design](mechanics/boss-design.md): A boss is an exam with a story attached.
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
 - [Companion and follower behaviour](mechanics/companion-followers.md): How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves.
+- [Companion stances and orders](mechanics/companion-stances.md): A stance is a standing rule that tells an allied character when it may start a fight and how far it may go to finish it.
 - [Crafting and inventory](mechanics/crafting-and-inventory.md): Crafting turns gathered things into chosen things; inventory limits decide what is worth carrying.
 - [Deckbuilders and card games](mechanics/deckbuilders-and-card-games.md): Card games turn rules into small, collectable objects, and a deckbuilder makes choosing those objects the main strategy.
 - [Enemy and NPC behaviour](mechanics/enemy-and-npc-behaviour.md): Game AI exists to give the player an interesting time, not to win.
