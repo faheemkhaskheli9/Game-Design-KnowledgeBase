@@ -68,6 +68,7 @@ Fix shared causes in the theme or widget rather than screen by screen, then take
 - [[crafting-and-inventory]] - the menus players open most.
 - [[playtesting-and-metrics]] - watching players finds what they never look at.
 - [[level-design-and-pacing]] - good landmarks reduce the need for markers.
+- [[localization]] - layouts that survive longer translated text.
 
 ## References
 - Microsoft, Xbox Accessibility Guidelines 101 (text display) and 102 (contrast).

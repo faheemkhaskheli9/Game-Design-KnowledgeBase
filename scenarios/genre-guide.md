@@ -43,13 +43,13 @@ genre you are working in. The entries are design judgement drawn from the linked
 | Survival / crafting | The first night | Meters as chores, no mid-game | [[core-gameplay-loop]], [[progression-systems]], [[game-economy-sources-and-sinks]] |
 | Puzzle | One rule with surprising consequences | Obscure instead of clever | [[puzzle-design]], [[onboarding-and-tutorials]], [[flow-and-difficulty-curves]] |
 | Narrative adventure | A character worth following | Choices that visibly do nothing | [[narrative-and-player-agency]], [[level-design-and-pacing]], [[audio-and-music-design]] |
-| Stealth | Reading what guards know | Failure means reload | [[enemy-and-npc-behaviour]], [[level-design-and-pacing]], [[audio-and-music-design]] |
+| Stealth | Reading what guards know | Failure means reload | [[stealth-design]], [[enemy-and-npc-behaviour]], [[level-design-and-pacing]], [[audio-and-music-design]] |
 | Horror | Dread before the threat appears | Repeated scares become routine | [[audio-and-music-design]], [[level-design-and-pacing]], [[camera-and-controls]] |
 | Racing | Steering feel at speed | Obvious rubber-banding | [[game-feel-and-juice]], [[feedback-loops-and-snowballing]], [[camera-and-controls]] |
 | Party / casual multiplayer | Fun while losing | Experts dominate the room | [[feedback-loops-and-snowballing]], [[multiplayer-and-social-play]], [[onboarding-and-tutorials]] |
 | Idle / incremental | A new decision at each plateau | Waiting with a shop attached | [[progression-systems]], [[game-economy-sources-and-sinks]], [[retention-and-session-design]] |
 | Mobile free-to-play | A complete, satisfying short session | Monetizing friction | [[retention-and-session-design]], [[monetization-design]], [[onboarding-and-tutorials]] |
-| Open world | One good thing to do between two places | Map full of identical icons | [[level-design-and-pacing]], [[player-motivation-and-player-types]], [[procedural-generation]] |
+| Open world | One good thing to do between two places | Map full of identical icons | [[open-world-and-exploration]], [[level-design-and-pacing]], [[player-motivation-and-player-types]], [[procedural-generation]] |
 
 Any genre: add [[accessibility-design]] before the UI and input are built, and [[playtesting-and-metrics]] throughout.
 

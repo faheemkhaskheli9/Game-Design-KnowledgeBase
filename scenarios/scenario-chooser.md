@@ -47,7 +47,7 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Cluttered HUD, unreadable or confusing menus | [[hud-and-menu-ux]], [[onboarding-and-tutorials]], [[playtesting-and-metrics]] |
 | Story does not land, players skip it | [[narrative-and-player-agency]], [[level-design-and-pacing]] |
 | Adding PvP, co-op or social features | [[multiplayer-and-social-play]], [[game-balance]], [[player-motivation-and-player-types]] |
-| Monetization or live-ops without dark patterns | [[monetization-design]], [[retention-and-session-design]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
+| Monetization or live-ops without dark patterns | [[monetization-design]], [[retention-and-session-design]], [[live-service-and-seasons]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
 | Selling loot boxes, passes or premium currency; which rules apply | [[monetization-design]], [[reward-schedules-and-loot]] |
 | Some players cannot see, hear, read or press what the game needs | [[accessibility-design]], [[hud-and-menu-ux]], [[camera-and-controls]] |
 | Camera fights the player, motion sickness, awkward controls | [[camera-and-controls]], [[game-feel-and-juice]] |
@@ -64,6 +64,11 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Side quests feel like chores, or players do not know what to do next | [[quests-and-objectives]], [[meaningful-choices]], [[narrative-and-player-agency]] |
 | Players quit after dying, or lose progress when they stop | [[saving-checkpoints-and-failure]], [[flow-and-difficulty-curves]] |
 | Crafting is busywork, inventory is always full, players hoard | [[crafting-and-inventory]], [[game-economy-sources-and-sinks]], [[hud-and-menu-ux]] |
+| Translating the game, choosing languages, or text that does not fit | [[localization]], [[hud-and-menu-ux]], [[launch-and-store-page]] |
+| Deciding on a live service, a season rhythm, or how to shut a game down | [[live-service-and-seasons]], [[retention-and-session-design]], [[monetization-design]] |
+| The open world feels empty, or is a checklist of map icons | [[open-world-and-exploration]], [[level-design-and-pacing]], [[quests-and-objectives]] |
+| Features do not affect each other; players want to solve problems their own way | [[systemic-design]], [[meaningful-choices]], [[puzzle-design]] |
+| Stealth feels unfair, or is trial and error | [[stealth-design]], [[enemy-and-npc-behaviour]], [[saving-checkpoints-and-failure]] |
 | Know the genre, want its loop and known traps | [[genre-guide]], [[core-gameplay-loop]] |
 | Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]] |
 | Want real examples of what worked or failed in other games | [[lessons-from-released-games]], [[genre-guide]] |

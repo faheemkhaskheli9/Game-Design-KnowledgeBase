@@ -88,6 +88,8 @@ Open-world density: a common heuristic is to ensure the player always sees somet
 - [[progression-systems]] - gates tie spatial progress to abilities and power.
 - [[saving-checkpoints-and-failure]] - checkpoints are part of the rhythm.
 - [[narrative-and-player-agency]] - environmental storytelling lives in the same spaces.
+- [[open-world-and-exploration]] - the same ideas at the scale of a whole map.
+- [[stealth-design]] - safe spots and routes past guards.
 
 ## References
 - Mark Brown (Game Maker's Toolkit), "Super Mario 3D World's 4 Step Level Design": https://www.youtube.com/watch?v=dBmIkEvEBtA

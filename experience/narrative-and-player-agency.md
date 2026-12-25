@@ -87,6 +87,7 @@ systemic / emergent     low*    no           RimWorld, Crusader Kings
 - [[feedback-loops-and-snowballing]] - emergent stories often come from systemic feedback loops.
 - [[player-motivation-and-player-types]] - some players are story-driven; others skip it entirely.
 - [[onboarding-and-tutorials]] - exposition and teaching compete for the same attention in the first hour.
+- [[systemic-design]] - stories that come out of play instead of a script.
 
 ## References
 - Clint Hocking, "Ludonarrative Dissonance in Bioshock" (2007): https://clicknothing.com/2007/10/07/ludonarrative-d/

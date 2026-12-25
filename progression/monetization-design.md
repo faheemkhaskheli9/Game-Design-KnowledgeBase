@@ -107,6 +107,7 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - [[game-balance]] - checking whether a paid item is a paid advantage.
 - [[launch-and-store-page]] - launch price, discounts and refunds.
 - [[design-review-checklist]] - the ethics questions to run before building.
+- [[live-service-and-seasons]] - whether ongoing spending can pay for ongoing updates.
 
 ## References
 - PEGI, "PEGI expands age rating criteria with interactive risk categories" and "PEGI Updates Age Ratings of Existing Games with Paid Random Items" (2026).

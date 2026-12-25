@@ -119,6 +119,7 @@ stability is what early buyers are judging.
 - [[monetization-design]] - price model and store fee changes.
 - [[generative-ai-in-games]] - AI disclosure on the store page.
 - [[playtesting-and-metrics]] - testing the demo and reading the funnel.
+- [[localization]] - choosing languages for the store page and the game.
 
 ## References
 - Valve, Steamworks documentation: Coming Soon, Wishlists, Visibility on Steam, Personal Calendar, Next Fest, Discounting, Graphical Asset Rules, Early Access.
