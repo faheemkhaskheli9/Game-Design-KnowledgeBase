@@ -653,7 +653,8 @@
     "player-motivation-and-player-types",
     "camera-and-controls",
     "systemic-design",
-    "metroidvania-design"
+    "metroidvania-design",
+    "predictive-world-streaming"
    ]
   },
   {
@@ -2263,6 +2264,38 @@
    ]
   },
   {
+   "id": "hitch-attribution-and-frame-budgets",
+   "path": "process/hitch-attribution-and-frame-budgets.md",
+   "title": "Hitch attribution and frame budgets",
+   "category": "process",
+   "tags": [
+    "performance",
+    "hitch",
+    "stutter",
+    "frame-time",
+    "frame-budget",
+    "telemetry",
+    "time-slicing",
+    "open-world",
+    "godot"
+   ],
+   "use_cases": [
+    "The game stutters now and then while I walk around the world and I do not know what causes it",
+    "Average FPS looks fine but players complain about hitches",
+    "Decide which loading or spawning work to split up first",
+    "Spawning an enemy or loading a chunk freezes the game for a moment"
+   ],
+   "summary": "A hitch is one frame that takes far longer than its neighbours. Players feel it as a stutter even when the average frame rate is high. Hitch attribution means recording, for every slow frame, which piece of work ran in it, so you fix the step that actually causes stutter instead of the one that looks expensive. Pair it with a per-frame budget for queued work (streaming, spawning, building), so no single frame takes on too much.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "predictive-world-streaming",
+    "playtesting-and-metrics",
+    "open-world-and-exploration",
+    "engine-choice"
+   ]
+  },
+  {
    "id": "launch-and-store-page",
    "path": "process/launch-and-store-page.md",
    "title": "Launch and store page",
@@ -2396,7 +2429,39 @@
     "lessons-from-released-games",
     "player-research-methods",
     "ab-testing-and-experiments",
+    "hitch-attribution-and-frame-budgets",
     "qa-and-bug-triage"
+   ]
+  },
+  {
+   "id": "predictive-world-streaming",
+   "path": "process/predictive-world-streaming.md",
+   "title": "Predictive world streaming",
+   "category": "process",
+   "tags": [
+    "streaming",
+    "open-world",
+    "chunks",
+    "lod",
+    "pop-in",
+    "prefetch",
+    "traversal",
+    "performance",
+    "godot"
+   ],
+   "use_cases": [
+    "The player sees low-detail ground or empty terrain when moving fast",
+    "Terrain and objects pop in right in front of the player",
+    "Decide whether to load chunks ahead of the player's movement",
+    "Fast travel, mounts or flying outrun the world streamer"
+   ],
+   "summary": "A streamed world loads chunks around the player. Basic streaming loads by distance alone, so a fast player can reach a chunk before its detail is ready and sees pop-in or coarse ground. Predictive streaming shifts the load point ahead along the player's movement, scaled by speed, and cancels requests the player has turned away from. Only add it once you have measured that the player outruns the streamer.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "hitch-attribution-and-frame-budgets",
+    "open-world-and-exploration",
+    "playtesting-and-metrics"
    ]
   },
   {

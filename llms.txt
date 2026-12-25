@@ -83,10 +83,12 @@
 - [Choosing a game engine](process/engine-choice.md): The best engine is usually the one in which your team can finish this game.
 - [Game jams](process/game-jams.md): A game jam is a short, public deadline for a small game, usually with a theme.
 - [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
+- [Hitch attribution and frame budgets](process/hitch-attribution-and-frame-budgets.md): A hitch is one frame that takes far longer than its neighbours.
 - [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
 - [Localization](process/localization.md): Localization makes a game feel made for players of another language, not only translated for them.
 - [Player research methods](process/player-research-methods.md): Research methods answer different questions: some show what players do, others why, how many, or how it feels over weeks.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
+- [Predictive world streaming](process/predictive-world-streaming.md): A streamed world loads chunks around the player.
 - [Pricing and regional prices](process/pricing-and-regional-prices.md): Choose the price by looking at recent, similar games, then check that the money left after the store, tax and refunds can pay for the work.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
 - [Publishers, funding and pitching](process/publishers-funding-and-pitching.md): Outside money buys time and expertise, and is paid for with revenue, control or both.

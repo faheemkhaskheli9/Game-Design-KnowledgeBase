@@ -131,3 +131,5 @@ Terms used across the base, each linked to the topic that explains it.
 - **Softlock** - the player can still move but can no longer finish. [[metroidvania-design]]
 - **Regional price** - a price set for one currency or country group. [[pricing-and-regional-prices]]
 - **Discount cooldown** - the wait that a store requires between discounts. [[pricing-and-regional-prices]]
+- **Hitch** - a single frame that takes far longer than its neighbours, felt as a stutter. [[hitch-attribution-and-frame-budgets]]
+- **Predictive streaming** - loading world chunks ahead of where the player is moving, scaled by speed. [[predictive-world-streaming]]
