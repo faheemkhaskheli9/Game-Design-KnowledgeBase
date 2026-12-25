@@ -10,10 +10,19 @@ inventory, saving and checkpoints, scope planning and store launch.
 
 ## Consulting it
 
-0. Fastest route: `python search.py "<the problem in plain words>"` prints the best
-   matching files (`--json` for structured output, stdlib only). `index.json`
-   holds the same data for your own tooling: path, tags, use cases, summary,
-   related ids.
+0. Fastest route, if you can run commands (offline, Python 3.12, no install):
+
+   ```sh
+   python search.py "players quit after ten minutes"    # ranked topic sections; -n 10, --json
+   python search.py --read core-gameplay-loop           # whole topic; add a section name to read one
+   python search.py --export > kb.jsonl                 # one record per section; --trusted: reviewed only
+   ```
+
+   Search matches words, not meaning: try two or three wordings, including the design
+   term ("rubber banding"). Results marked `WEAK` match only part of the question, so
+   read them before relying on them. Exit code 1 means that nothing comes close: say
+   the base does not cover it instead of guessing. `index.json` holds one record per
+   topic for your own tooling: path, tags, use cases, summary, related ids.
 1. Or read `INDEX.md` (one section per category). Match your task against the
    **Tags** and **Use when** columns. `llms.txt` is a shorter one-line-per-topic
    list; `glossary.md` maps terms to the topic that explains each.
@@ -39,14 +48,18 @@ Quick search without reading the index: `grep -ril "<keyword>" --include=*.md .`
 
 ## Which knowledge base answers what
 
-The other two are separate repositories on the owner's machine. If the path does
-not exist where you are running, skip it and say the topic is out of scope here.
+The others are separate public repositories. If one is not on your machine, open or
+clone it from GitHub; if you cannot reach it, say the topic is out of scope here.
 
 | Question | Go to |
 |---|---|
-| Fun, loops, balance, progression, rewards, game feel, onboarding, levels, narrative, playtesting | this base |
-| Server architecture, netcode infra, databases, APIs, scaling | `E:\Projects\Software-Engineering-KnowledgeBase` |
-| AI models for NPCs, procedural content with LLMs, ML | `E:\Projects\AI Knowledge Base` |
+| Fun, loops, genres, balance, progression, rewards, game feel, onboarding, levels, narrative, playtesting, launch, live operation | this base |
+| Server architecture, netcode infrastructure, databases, APIs, scaling, CI/CD, testing | [Software Engineering Knowledge Base](https://github.com/faheemkhaskheli9/Software-Engineering-KnowledgeBase) (start at its `INDEX.md` or `python kb.py search "..."`) |
+| AI models for NPCs, content generation with LLMs, speech, machine learning | [AI Knowledge Base](https://github.com/faheemkhaskheli9/AI-Knowledge-Base) (start at its `INDEX.md`) |
+| Account security, anti-cheat as a security problem, server hardening, secrets, incident response | [Cyber Security Knowledge Base](https://github.com/faheemkhaskheli9/Cyber-Security-Knowledge-Base) (start at its `README.md`) |
+| Health claims, therapeutic games, clinical accuracy and safety | [Medical Knowledge Base](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) (start at its `AGENTS.md`) |
+
+Link to them with plain GitHub URLs, never `[[links]]` (those resolve only inside this repo).
 
 ## Adding or editing a topic
 
@@ -61,11 +74,13 @@ not exist where you are running, skip it and say the topic is out of scope here.
 4. Link a new topic from at least one existing topic's `## Related` and, if it
    answers a symptom, from `scenarios/scenario-chooser.md`.
 5. Run `python build_index.py` (stdlib only) and commit `INDEX.md`, `llms.txt` and
-   `index.json`; run `python check_snippets.py` if you touched code. CI runs both.
-   It fails on invalid frontmatter (`category` must match the folder, `status`
+   `index.json`; run `python test_search.py`, and `python check_snippets.py` if you
+   touched code. CI runs all three.
+   The index build fails on invalid frontmatter (`category` must match the folder, `status`
    one of draft/stable/needs-review, `last_verified` YYYY-MM-DD, non-empty
    `sources`/`use_cases`), missing or thin template sections, and broken
    `[[links]]` or relative Markdown links; it warns on orphans and on topics
    not re-verified within 365 days (or their own `review_days`).
 6. New terms go in `glossary.md` as `- **Term** - definition. [[topic]]`.
 7. LF line endings, UTF-8.
+8. After adding a topic, add a question a user might ask to `search_eval.json`.
