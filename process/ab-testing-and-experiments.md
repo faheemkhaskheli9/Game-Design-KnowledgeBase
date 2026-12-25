@@ -80,7 +80,7 @@ The day-seven result is clear and the day-one result is not at the usual thresho
 - [[player-research-methods]] - finding the why behind the number.
 - [[retention-and-session-design]] - what retention measures.
 - [[probability-and-game-math]] - the statistics underneath.
-- [[live-ops-and-seasons]] - where most tests are run.
+- [[live-service-and-seasons]] - where most tests are run.
 
 ## References
 - Cookie Cats A/B test project (DataCamp): https://datacamp.com/projects/184

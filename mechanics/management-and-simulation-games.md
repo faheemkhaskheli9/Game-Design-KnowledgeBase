@@ -84,7 +84,7 @@ would describe to a friend. If only one is true, fold it into another value.
 - [[feedback-loops-and-snowballing]] - growth loops and spirals.
 - [[game-economy-sources-and-sinks]] - flows, stocks and money.
 - [[settlement-expansion-and-terrain]] - growth on real maps.
-- [[emergent-systems-and-immersive-sims]] - systems that surprise in action games.
+- [[systemic-design]] - systems that surprise in action games.
 - [[hud-and-menu-ux]] - overlays, alerts and dense screens.
 
 ## References

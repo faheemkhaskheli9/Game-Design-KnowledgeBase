@@ -122,7 +122,7 @@ stability is what early buyers are judging.
 - [[generative-ai-in-games]] - AI disclosure on the store page.
 - [[playtesting-and-metrics]] - testing the demo and reading the funnel.
 - [[community-and-post-launch-support]] - what happens after launch day.
-- [[localisation-and-culturalisation]] - which languages the page and game need.
+- [[localization]] - choosing languages for the store page and the game.
 
 ## References
 - Valve, Steamworks documentation: Coming Soon, Wishlists, Visibility on Steam, Personal Calendar, Next Fest, Discounting, Graphical Asset Rules, Early Access.

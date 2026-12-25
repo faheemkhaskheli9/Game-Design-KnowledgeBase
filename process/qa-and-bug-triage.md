@@ -88,7 +88,7 @@ Watch the trend of open critical bugs and not the total. A rising number near re
 - [[playtesting-and-metrics]] - whether it is fun, not whether it works.
 - [[scope-and-production-planning]] - keeping time for fixing.
 - [[launch-and-store-page]] - the release checklist.
-- [[emergent-systems-and-immersive-sims]] - systems that need combination tests.
+- [[systemic-design]] - systems that need combination tests.
 - [[community-and-post-launch-support]] - reports from players.
 
 ## References

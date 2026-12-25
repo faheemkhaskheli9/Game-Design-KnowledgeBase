@@ -24,6 +24,7 @@
 - [Multiplayer and social play](experience/multiplayer-and-social-play.md): Multiplayer design shapes how people relate to each other through the game: whether they cooperate or compete, who they are matched with, how bad behaviour is discouraged, and what ties them into a community.
 - [Narrative and player agency](experience/narrative-and-player-agency.md): Game narrative is the story a player experiences through actions as well as words.
 - [Onboarding and tutorials](experience/onboarding-and-tutorials.md): Onboarding is everything between first launch and the moment the player can play the game on their own and wants to continue: first-time user experience (FTUE), tutorials, early levels and the first rewards.
+- [Open worlds and exploration](experience/open-world-and-exploration.md): Exploration works when the player notices something, chooses to go there, and is glad they did.
 - [Player toxicity and online safety](experience/player-toxicity-and-safety.md): If strangers can reach each other in your game, their behaviour is part of your design.
 - [Saving, checkpoints and failure](experience/saving-checkpoints-and-failure.md): Saving answers two separate questions: can the player stop now, and how much is at stake when they fail?
 - [User-generated content and modding](experience/user-generated-content-and-modding.md): Letting players make things can extend a game's life for years, and creates a second product: tools, sharing, search and moderation.
@@ -42,16 +43,15 @@
 
 - [Boss design](mechanics/boss-design.md): A boss is an exam with a story attached.
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
+- [Companion and follower behaviour](mechanics/companion-followers.md): How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves.
 - [Crafting and inventory](mechanics/crafting-and-inventory.md): Crafting turns gathered things into chosen things; inventory limits decide what is worth carrying.
 - [Deckbuilders and card games](mechanics/deckbuilders-and-card-games.md): Card games turn rules into small, collectable objects, and a deckbuilder makes choosing those objects the main strategy.
-- [Emergent systems and immersive sims](mechanics/emergent-systems-and-immersive-sims.md): Emergent games give players consistent rules and let solutions arise that nobody scripted.
 - [Enemy and NPC behaviour](mechanics/enemy-and-npc-behaviour.md): Game AI exists to give the player an interesting time, not to win.
 - [Feedback loops and snowballing](mechanics/feedback-loops-and-snowballing.md): A feedback loop is a rule where the output of the system feeds back into its input.
 - [Game balance](mechanics/game-balance.md): Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless.
 - [Management and simulation games](mechanics/management-and-simulation-games.md): Management games are about understanding a system and improving it.
 - [Meaningful choices](mechanics/meaningful-choices.md): A game is largely a stream of decisions.
 - [Melee combat, fighting games and frame data](mechanics/melee-combat-and-frame-data.md): Melee combat is a conversation in time: each move commits the attacker for a while, and that commitment is what the other side answers.
-- [Open world design](mechanics/open-world-design.md): An open world lets the player choose where to go, so the design job is to make choosing pleasant: something visible to want, something unplanned on the way, and a reason to look up from the map.
 - [Platforming and movement](mechanics/platforming-and-movement.md): In a platformer, movement is the game, so it has to be enjoyable on an empty screen before any level exists.
 - [Probability and game math](mechanics/probability-and-game-math.md): A handful of calculations answers most balance questions: expected value, spread, the chance of at least one success, and streaks.
 - [Procedural generation](mechanics/procedural-generation.md): Procedural generation makes content by rules instead of by hand.
@@ -63,9 +63,10 @@
 - [Roguelike and roguelite design](mechanics/roguelike-design.md): A roguelike makes you start again and gives you a reason to want to: a new situation, and a wiser player.
 - [Settlement expansion and terrain adaptation](mechanics/settlement-expansion-and-terrain.md): How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit.
 - [Shooter design](mechanics/shooter-design.md): A shooter is about where you stand, what you can see and which tool you hold.
-- [Stealth design](mechanics/stealth-design.md): Stealth is a planning game about information: the player watches, forms a plan, and acts while the guards know less than they do.
+- [Stealth design](mechanics/stealth-design.md): Stealth is a game about information: the player knows more than the guards and uses it.
 - [Strategy and 4X design](mechanics/strategy-and-4x-design.md): Strategy games ask players to plan with limited resources against others who do the same.
 - [Survival game design](mechanics/survival-game-design.md): Survival games create tension from needs: the player must leave safety to stay alive, and each trip is a small gamble.
+- [Systemic design](mechanics/systemic-design.md): A systemic game is built from general rules that apply to everything, so objects affect each other without a designer scripting each case.
 - [Tabletop and board game design](mechanics/tabletop-and-board-game-design.md): In a tabletop game the players are the engine: they run every rule, count every point and wait for each other.
 - [Tower defence design](mechanics/tower-defence-design.md): Tower defence turns strategy into one readable question: can this layout stop what is coming down that path?
 
@@ -79,7 +80,7 @@
 - [Game jams](process/game-jams.md): A game jam is a short, public deadline for a small game, usually with a theme.
 - [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
 - [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
-- [Localisation and culturalisation](process/localisation-and-culturalisation.md): Localisation makes a game work in another language; culturalisation makes it make sense, and avoids harm, in another place.
+- [Localization](process/localization.md): Localization makes a game feel made for players of another language, not only translated for them.
 - [Player research methods](process/player-research-methods.md): Research methods answer different questions: some show what players do, others why, how many, or how it feels over weeks.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
@@ -90,7 +91,7 @@
 ## progression
 
 - [Game economy - sources and sinks](progression/game-economy-sources-and-sinks.md): A game economy is the set of resources, how they enter the game (sources or faucets), how they leave (sinks or drains), and how players convert them.
-- [Live ops, events and seasons](progression/live-ops-and-seasons.md): Live ops is everything that changes in a released game on purpose: events, seasons, offers, balance and news.
+- [Live service and seasons](progression/live-service-and-seasons.md): A live service game keeps changing after release and needs enough players and money to pay for that every month.
 - [Monetization design and current rules](progression/monetization-design.md): Monetization is a design system: what you sell shapes the loop, the economy and how much players trust you.
 - [Progression systems](progression/progression-systems.md): A progression system is the structure through which a player gets better, gets more options, or sees more of the game over time.
 - [Retention and session design](progression/retention-and-session-design.md): Retention is whether players come back; session design is how a single visit is shaped.

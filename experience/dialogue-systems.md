@@ -71,7 +71,7 @@ The general line is always a safe fallback, and writers add special cases withou
 - One text source with stable line IDs, speaker, context note and maximum length.
 - A tool in which writers can play a conversation without the game.
 - Automatic checks: missing lines, dead ends, conditions that can never be true, variables set and never read.
-- Never build sentences from fragments. Other languages have different word order and grammar ([[localisation-and-culturalisation]]).
+- Never build sentences from fragments. Other languages have different word order and grammar ([[localization]]).
 
 ## Trade-offs
 - **Authored vs reactive**: authored scenes have rhythm; reactive lines have relevance. Use both, in different places.
@@ -90,7 +90,7 @@ The general line is always a safe fallback, and writers add special cases withou
 - [[narrative-and-player-agency]] - what choices should mean.
 - [[quests-and-objectives]] - giving and tracking goals in talk.
 - [[enemy-and-npc-behaviour]] - barks that explain what characters think.
-- [[localisation-and-culturalisation]] - text that survives translation.
+- [[localization]] - text that survives translation.
 - [[worldbuilding-and-environmental-storytelling]] - saying it without words.
 
 ## References

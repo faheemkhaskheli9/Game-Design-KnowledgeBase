@@ -118,7 +118,7 @@ quest team has described not failing quests because of main story choices.
 - [[progression-systems]] - what quests unlock.
 - [[retention-and-session-design]] - daily and weekly tasks without pressure.
 - [[saving-checkpoints-and-failure]] - storing quest state safely.
-- [[open-world-design]] - placing things to do between quests.
+- [[open-world-and-exploration]] - places that give a reason to visit without a quest.
 
 ## References
 - Game Developer, "Key takeaways from the quest design of Cyberpunk 2077 and The Witcher 3" (Pawel Sasko, GDC 2023), and "From The Witcher 3 to Cyberpunk: The evolution of CD Projekt's quest design".

@@ -48,12 +48,12 @@ genre you are working in. The entries are design judgement drawn from the linked
 | Racing | Steering feel at speed | Obvious rubber-banding | [[racing-game-design]], [[game-feel-and-juice]], [[feedback-loops-and-snowballing]], [[camera-and-controls]] |
 | Party / casual multiplayer | Fun while losing | Experts dominate the room | [[cooperative-game-design]], [[feedback-loops-and-snowballing]], [[multiplayer-and-social-play]], [[onboarding-and-tutorials]] |
 | Idle / incremental | A new decision at each plateau | Waiting with a shop attached | [[progression-systems]], [[game-economy-sources-and-sinks]], [[retention-and-session-design]] |
-| Mobile free-to-play | A complete, satisfying short session | Monetizing friction | [[mobile-and-touch-design]], [[live-ops-and-seasons]], [[retention-and-session-design]], [[monetization-design]], [[onboarding-and-tutorials]] |
-| Open world | One good thing to do between two places | Map full of identical icons | [[open-world-design]], [[level-design-and-pacing]], [[player-motivation-and-player-types]], [[procedural-generation]] |
+| Mobile free-to-play | A complete, satisfying short session | Monetizing friction | [[mobile-and-touch-design]], [[live-service-and-seasons]], [[retention-and-session-design]], [[monetization-design]], [[onboarding-and-tutorials]] |
+| Open world | One good thing to do between two places | Map full of identical icons | [[open-world-and-exploration]], [[level-design-and-pacing]], [[player-motivation-and-player-types]], [[procedural-generation]] |
 | Fighting | Two characters with a real mind game | Long combos the loser only watches | [[melee-combat-and-frame-data]], [[game-balance]], [[matchmaking-and-ranking]] |
 | Tower defence | Placement that matters on one map | One tower solves every wave | [[tower-defence-design]], [[game-balance]], [[game-economy-sources-and-sinks]] |
 | Rhythm | Input that feels on the beat | Uncalibrated audio delay | [[rhythm-game-design]], [[audio-and-music-design]], [[flow-and-difficulty-curves]] |
-| Immersive sim | A few rules that combine | Systems that never touch each other | [[emergent-systems-and-immersive-sims]], [[level-design-and-pacing]], [[stealth-design]] |
+| Immersive sim | A few rules that combine | Systems that never touch each other | [[systemic-design]], [[level-design-and-pacing]], [[stealth-design]] |
 | VR | Comfortable movement and hands | A flat-screen camera on a headset | [[vr-comfort-and-interaction]], [[camera-and-controls]], [[accessibility-design]] |
 | Board / tabletop | A turn that strangers can run from the rulebook | Only the designer can teach it | [[tabletop-and-board-game-design]], [[probability-and-game-math]], [[meaningful-choices]] |
 | Educational / training | Play that uses the skill being taught | A quiz with points | [[educational-and-serious-games]], [[onboarding-and-tutorials]], [[player-motivation-and-player-types]] |

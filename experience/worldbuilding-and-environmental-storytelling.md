@@ -76,7 +76,7 @@ Place the strongest clue where players look first, usually opposite the door or 
 - [[narrative-and-player-agency]] - structure, choice and the player's role.
 - [[level-design-and-pacing]] - directing attention through space.
 - [[dialogue-systems]] - when the world speaks.
-- [[open-world-design]] - making travel worth looking at.
+- [[open-world-and-exploration]] - making travel worth looking at.
 - [[art-style-cohesion]] - a consistent look for a consistent world.
 
 ## References

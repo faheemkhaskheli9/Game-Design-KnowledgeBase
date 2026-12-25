@@ -89,6 +89,7 @@ systemic / emergent     low*    no           RimWorld, Crusader Kings
 - [[onboarding-and-tutorials]] - exposition and teaching compete for the same attention in the first hour.
 - [[dialogue-systems]] - storing and choosing the lines.
 - [[worldbuilding-and-environmental-storytelling]] - story told by the place.
+- [[systemic-design]] - stories that come out of play instead of a script.
 
 ## References
 - Clint Hocking, "Ludonarrative Dissonance in Bioshock" (2007): https://clicknothing.com/2007/10/07/ludonarrative-d/

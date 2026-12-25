@@ -124,7 +124,7 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - [[launch-and-store-page]] - launch price, discounts and refunds.
 - [[design-review-checklist]] - the ethics questions to run before building.
 - [[children-and-player-wellbeing]] - designing for young players and avoiding dark patterns.
-- [[live-ops-and-seasons]] - the calendar that the shop depends on.
+- [[live-service-and-seasons]] - whether ongoing spending can pay for ongoing updates.
 
 ## References
 - PEGI, "PEGI expands age rating criteria with interactive risk categories" and "PEGI Updates Age Ratings of Existing Games with Paid Random Items" (2026).

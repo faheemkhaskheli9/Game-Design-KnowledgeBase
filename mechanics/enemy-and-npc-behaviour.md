@@ -97,8 +97,9 @@ the mission by themselves.
 - [[audio-and-music-design]] - barks and cues in the mix.
 - [[settlement-expansion-and-terrain]] - scoring and long-term goals for settlers.
 - [[generative-ai-in-games]] - language models as NPC dialogue, and their limits.
-- [[stealth-design]] - guards whose knowledge the player must read.
+- [[stealth-design]] - detection, noise and recovery from the player's side.
 - [[horror-design]] - a threat that hunts without cheating visibly.
+- [[systemic-design]] - enemies that follow the same rules as the world.
 
 ## References
 - Jeff Orkin, "Three States and a Plan: The A.I. of F.E.A.R." (GDC 2006).

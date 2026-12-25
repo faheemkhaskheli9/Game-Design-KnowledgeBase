@@ -72,7 +72,7 @@ The "not" row prevents overlap as the cast grows. Keep one page with all silhoue
 - Approving concept art at full screen when the character will be two centimetres tall.
 - Effects that cover the tell.
 - Enemies with the same outline as the player.
-- Cultural or religious dress used as decoration without research ([[localisation-and-culturalisation]]).
+- Cultural or religious dress used as decoration without research ([[localization]]).
 - Relying on colour alone.
 
 ## Related

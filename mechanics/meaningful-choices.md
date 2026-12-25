@@ -90,7 +90,7 @@ Costs are stored as negatives so that higher is always better. Dagger is flagged
 - [[progression-systems]] - upgrade and unlock screens are the most common place for false choices.
 - [[core-gameplay-loop]] - the loop is where decisions repeat; each lap should offer one worth making.
 - [[playtesting-and-metrics]] - pick rates and win rates reveal which options are dead or dominant.
-- [[emergent-systems-and-immersive-sims]] - problems with answers the designer did not script.
+- [[systemic-design]] - rules that let players invent their own options.
 - [[deckbuilders-and-card-games]] - drafting as a chain of choices.
 
 ## References

@@ -75,7 +75,7 @@ Write the rules in five lines before the first member arrives. Empty rooms feel 
 
 ## Related
 - [[launch-and-store-page]] - the run-up to release.
-- [[live-ops-and-seasons]] - continuing with a schedule.
+- [[live-service-and-seasons]] - continuing with a schedule.
 - [[player-toxicity-and-safety]] - rules and moderation.
 - [[qa-and-bug-triage]] - turning reports into fixes.
 - [[user-generated-content-and-modding]] - players as creators.

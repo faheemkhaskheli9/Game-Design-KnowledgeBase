@@ -76,7 +76,7 @@ trip change? If the middle question has an obvious answer, tune distance, weight
 ## Related
 - [[crafting-and-inventory]] - recipes, weight and storage.
 - [[game-economy-sources-and-sinks]] - scarcity over time.
-- [[open-world-design]] - making the trip itself worthwhile.
+- [[open-world-and-exploration]] - making the trip itself worthwhile.
 - [[horror-design]] - being hunted with few resources.
 - [[progression-systems]] - goals after the basics are solved.
 

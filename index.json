@@ -259,7 +259,7 @@
     "narrative-and-player-agency",
     "quests-and-objectives",
     "enemy-and-npc-behaviour",
-    "localisation-and-culturalisation",
+    "localization",
     "worldbuilding-and-environmental-storytelling"
    ]
   },
@@ -395,7 +395,7 @@
     "crafting-and-inventory",
     "playtesting-and-metrics",
     "level-design-and-pacing",
-    "localisation-and-culturalisation"
+    "localization"
    ]
   },
   {
@@ -435,7 +435,7 @@
     "progression-systems",
     "saving-checkpoints-and-failure",
     "narrative-and-player-agency",
-    "open-world-design",
+    "open-world-and-exploration",
     "stealth-design"
    ]
   },
@@ -580,7 +580,8 @@
     "player-motivation-and-player-types",
     "onboarding-and-tutorials",
     "dialogue-systems",
-    "worldbuilding-and-environmental-storytelling"
+    "worldbuilding-and-environmental-storytelling",
+    "systemic-design"
    ]
   },
   {
@@ -617,6 +618,40 @@
     "progression-systems",
     "player-motivation-and-player-types",
     "educational-and-serious-games"
+   ]
+  },
+  {
+   "id": "open-world-and-exploration",
+   "path": "experience/open-world-and-exploration.md",
+   "title": "Open worlds and exploration",
+   "category": "experience",
+   "tags": [
+    "open-world",
+    "exploration",
+    "map-design",
+    "landmarks",
+    "points-of-interest",
+    "navigation",
+    "curiosity",
+    "traversal"
+   ],
+   "use_cases": [
+    "my open world feels empty",
+    "the map is a checklist of icons",
+    "players do not explore, they only follow the marker",
+    "guide players without a minimap or waypoint"
+   ],
+   "summary": "Exploration works when the player notices something, chooses to go there, and is glad they did. A big map does not create that by itself, and icons can replace it with a to-do list. Design what is seen, how far it is, and what is learned on arrival, then decide how large the world must be.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "worldbuilding-and-environmental-storytelling",
+    "level-design-and-pacing",
+    "quests-and-objectives",
+    "procedural-generation",
+    "player-motivation-and-player-types",
+    "camera-and-controls",
+    "systemic-design"
    ]
   },
   {
@@ -775,7 +810,7 @@
     "narrative-and-player-agency",
     "level-design-and-pacing",
     "dialogue-systems",
-    "open-world-design",
+    "open-world-and-exploration",
     "art-style-cohesion"
    ]
   },
@@ -1014,6 +1049,35 @@
    ]
   },
   {
+   "id": "companion-followers",
+   "path": "mechanics/companion-followers.md",
+   "title": "Companion and follower behaviour",
+   "category": "mechanics",
+   "tags": [
+    "companion",
+    "follower",
+    "npc",
+    "ai",
+    "catch-up",
+    "retreat",
+    "status",
+    "pathfinding",
+    "minecraft"
+   ],
+   "use_cases": [
+    "followers get lost or stuck and players have to go back for them",
+    "players cannot tell what their companions or workers are doing, or why they stopped",
+    "companions die too easily, or chase work and fights away from the player"
+   ],
+   "summary": "How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves. It solves the most common complaint about companions: that they are a chore to look after.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "enemy-and-npc-behaviour",
+    "settlement-expansion-and-terrain"
+   ]
+  },
+  {
    "id": "crafting-and-inventory",
    "path": "mechanics/crafting-and-inventory.md",
    "title": "Crafting and inventory",
@@ -1080,37 +1144,6 @@
    ]
   },
   {
-   "id": "emergent-systems-and-immersive-sims",
-   "path": "mechanics/emergent-systems-and-immersive-sims.md",
-   "title": "Emergent systems and immersive sims",
-   "category": "mechanics",
-   "tags": [
-    "emergence",
-    "immersive-sim",
-    "systemic",
-    "simulation",
-    "physics",
-    "player-expression",
-    "sandbox",
-    "problem-solving"
-   ],
-   "use_cases": [
-    "how do I let players solve problems their own way?",
-    "how do systems interact without breaking the game?",
-    "what makes an immersive sim?"
-   ],
-   "summary": "Emergent games give players consistent rules and let solutions arise that nobody scripted. Immersive sims apply this to believable places with several ways through every problem. This topic covers building objects and rules that combine, levels that ask open questions, and keeping surprise from turning into chaos.",
-   "status": "draft",
-   "last_verified": "2026-12-25",
-   "related": [
-    "stealth-design",
-    "puzzle-design",
-    "meaningful-choices",
-    "level-design-and-pacing",
-    "qa-and-bug-triage"
-   ]
-  },
-  {
    "id": "enemy-and-npc-behaviour",
    "path": "mechanics/enemy-and-npc-behaviour.md",
    "title": "Enemy and NPC behaviour",
@@ -1143,7 +1176,8 @@
     "settlement-expansion-and-terrain",
     "generative-ai-in-games",
     "stealth-design",
-    "horror-design"
+    "horror-design",
+    "systemic-design"
    ]
   },
   {
@@ -1245,7 +1279,7 @@
     "feedback-loops-and-snowballing",
     "game-economy-sources-and-sinks",
     "settlement-expansion-and-terrain",
-    "emergent-systems-and-immersive-sims",
+    "systemic-design",
     "hud-and-menu-ux"
    ]
   },
@@ -1280,7 +1314,7 @@
     "progression-systems",
     "core-gameplay-loop",
     "playtesting-and-metrics",
-    "emergent-systems-and-immersive-sims",
+    "systemic-design",
     "deckbuilders-and-card-games"
    ]
   },
@@ -1315,37 +1349,6 @@
     "game-feel-and-juice",
     "game-balance",
     "matchmaking-and-ranking"
-   ]
-  },
-  {
-   "id": "open-world-design",
-   "path": "mechanics/open-world-design.md",
-   "title": "Open world design",
-   "category": "mechanics",
-   "tags": [
-    "open-world",
-    "exploration",
-    "landmarks",
-    "points-of-interest",
-    "density",
-    "navigation",
-    "breath-of-the-wild",
-    "map"
-   ],
-   "use_cases": [
-    "my open world feels empty",
-    "players follow map icons and do not explore",
-    "how do I guide players without markers?"
-   ],
-   "summary": "An open world lets the player choose where to go, so the design job is to make choosing pleasant: something visible to want, something unplanned on the way, and a reason to look up from the map. This topic covers landmarks, spacing, guidance through terrain, and filling a world without a checklist of identical icons.",
-   "status": "draft",
-   "last_verified": "2026-12-25",
-   "related": [
-    "level-design-and-pacing",
-    "quests-and-objectives",
-    "procedural-generation",
-    "worldbuilding-and-environmental-storytelling",
-    "survival-game-design"
    ]
   },
   {
@@ -1475,7 +1478,8 @@
     "onboarding-and-tutorials",
     "flow-and-difficulty-curves",
     "playtesting-and-metrics",
-    "meaningful-choices"
+    "meaningful-choices",
+    "systemic-design"
    ]
   },
   {
@@ -1510,7 +1514,7 @@
     "progression-systems",
     "retention-and-session-design",
     "saving-checkpoints-and-failure",
-    "open-world-design"
+    "open-world-and-exploration"
    ]
   },
   {
@@ -1669,6 +1673,7 @@
    "related": [
     "procedural-generation",
     "enemy-and-npc-behaviour",
+    "companion-followers",
     "feedback-loops-and-snowballing",
     "game-economy-sources-and-sinks",
     "management-and-simulation-games"
@@ -1712,28 +1717,32 @@
    "category": "mechanics",
    "tags": [
     "stealth",
-    "ai",
     "detection",
-    "vision-cone",
-    "light",
+    "guards",
+    "visibility",
     "sound",
-    "infiltration",
-    "level-design"
+    "hiding",
+    "patrol",
+    "alert-states",
+    "line-of-sight"
    ],
    "use_cases": [
-    "how do I make sneaking fun and fair?",
-    "players get spotted and do not understand why",
-    "every failed stealth attempt ends in a reload"
+    "players say stealth is unfair",
+    "stealth is trial and error, players reload after every mistake",
+    "how should guards see and hear the player?",
+    "add a stealth section to an action game"
    ],
-   "summary": "Stealth is a planning game about information: the player watches, forms a plan, and acts while the guards know less than they do. It works when players can read exactly what guards perceive and can recover when a plan slips. This topic covers detection rules, feedback, recovery from mistakes, and level layout for sneaking.",
+   "summary": "Stealth is a game about information: the player knows more than the guards and uses it. It feels fair when the player can tell what guards see and hear, can plan before moving, and can recover after a mistake. Most \"unfair\" stealth is a failure to show the rules.",
    "status": "draft",
    "last_verified": "2026-12-25",
    "related": [
+    "horror-design",
     "enemy-and-npc-behaviour",
     "level-design-and-pacing",
-    "emergent-systems-and-immersive-sims",
-    "horror-design",
-    "saving-checkpoints-and-failure"
+    "audio-and-music-design",
+    "saving-checkpoints-and-failure",
+    "systemic-design",
+    "flow-and-difficulty-curves"
    ]
   },
   {
@@ -1794,9 +1803,42 @@
    "related": [
     "crafting-and-inventory",
     "game-economy-sources-and-sinks",
-    "open-world-design",
+    "open-world-and-exploration",
     "horror-design",
     "progression-systems"
+   ]
+  },
+  {
+   "id": "systemic-design",
+   "path": "mechanics/systemic-design.md",
+   "title": "Systemic design",
+   "category": "mechanics",
+   "tags": [
+    "systemic",
+    "emergence",
+    "immersive-sim",
+    "interactions",
+    "chemistry-system",
+    "sandbox",
+    "physics",
+    "simulation"
+   ],
+   "use_cases": [
+    "make game systems interact with each other",
+    "players should solve problems in their own way",
+    "the game has many features but they feel separate",
+    "get more variety without making more content"
+   ],
+   "summary": "A systemic game is built from general rules that apply to everything, so objects affect each other without a designer scripting each case. Fire burns grass whether the player, an enemy or lightning started it. This gives players room to invent solutions, at the price of less control and more testing.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "meaningful-choices",
+    "puzzle-design",
+    "enemy-and-npc-behaviour",
+    "stealth-design",
+    "procedural-generation",
+    "game-balance"
    ]
   },
   {
@@ -1888,7 +1930,7 @@
     "player-research-methods",
     "retention-and-session-design",
     "probability-and-game-math",
-    "live-ops-and-seasons"
+    "live-service-and-seasons"
    ]
   },
   {
@@ -1942,7 +1984,7 @@
    "last_verified": "2026-12-25",
    "related": [
     "launch-and-store-page",
-    "live-ops-and-seasons",
+    "live-service-and-seasons",
     "player-toxicity-and-safety",
     "qa-and-bug-triage",
     "user-generated-content-and-modding"
@@ -2109,38 +2151,40 @@
     "generative-ai-in-games",
     "playtesting-and-metrics",
     "community-and-post-launch-support",
-    "localisation-and-culturalisation"
+    "localization"
    ]
   },
   {
-   "id": "localisation-and-culturalisation",
-   "path": "process/localisation-and-culturalisation.md",
-   "title": "Localisation and culturalisation",
+   "id": "localization",
+   "path": "process/localization.md",
+   "title": "Localization",
    "category": "process",
    "tags": [
-    "localisation",
+    "localization",
     "translation",
-    "culturalisation",
+    "internationalization",
+    "i18n",
     "languages",
-    "text",
     "fonts",
-    "igda",
-    "international"
+    "plurals",
+    "lqa",
+    "steam"
    ],
    "use_cases": [
-    "when should I prepare my game for translation?",
-    "which languages should I support?",
-    "could my game offend players in another country?"
+    "translate my game into other languages",
+    "which languages should I support first?",
+    "translated text does not fit in buttons and menus",
+    "prepare the game for translation before it is finished"
    ],
-   "summary": "Localisation makes a game work in another language; culturalisation makes it make sense, and avoids harm, in another place. Both are cheap when prepared early and painful when added at the end. This topic covers technical preparation, giving translators context, choosing languages and reviewing content for culture.",
+   "summary": "Localization makes a game feel made for players of another language, not only translated for them. Most of the cost comes from code and menus that assumed one language. Prepare the game early, choose languages from evidence, give translators context, and test the result inside the game.",
    "status": "draft",
    "last_verified": "2026-12-25",
    "related": [
-    "dialogue-systems",
-    "hud-and-menu-ux",
     "launch-and-store-page",
+    "hud-and-menu-ux",
+    "accessibility-design",
     "scope-and-production-planning",
-    "accessibility-design"
+    "narrative-and-player-agency"
    ]
   },
   {
@@ -2307,7 +2351,7 @@
     "playtesting-and-metrics",
     "scope-and-production-planning",
     "launch-and-store-page",
-    "emergent-systems-and-immersive-sims",
+    "systemic-design",
     "community-and-post-launch-support"
    ]
   },
@@ -2385,34 +2429,38 @@
    ]
   },
   {
-   "id": "live-ops-and-seasons",
-   "path": "progression/live-ops-and-seasons.md",
-   "title": "Live ops, events and seasons",
+   "id": "live-service-and-seasons",
+   "path": "progression/live-service-and-seasons.md",
+   "title": "Live service and seasons",
    "category": "progression",
    "tags": [
-    "live-ops",
-    "seasons",
-    "events",
-    "battle-pass",
-    "calendar",
-    "content-cadence",
     "live-service",
-    "sustainability"
+    "seasons",
+    "battle-pass",
+    "live-ops",
+    "content-cadence",
+    "shutdown",
+    "end-of-life",
+    "sunset"
    ],
    "use_cases": [
-    "how do I plan events for a live game?",
-    "the team burns out keeping up with content",
-    "should my game have seasons?"
+    "should my game be a live service?",
+    "how often should I release seasons or updates?",
+    "players finish new content faster than we can make it",
+    "how do I shut down an online game fairly?"
    ],
-   "summary": "Live ops is everything that changes in a released game on purpose: events, seasons, offers, balance and news. It succeeds through a rhythm that players can rely on and the team can sustain. This topic covers event types, calendars, reuse and measuring results. How to sell is covered in [[monetization-design]].",
+   "summary": "A live service game keeps changing after release and needs enough players and money to pay for that every month. Seasons give the changes a rhythm. Decide early whether the game needs this at all, pick a pace the team can hold, and plan how the game will end.",
    "status": "draft",
    "last_verified": "2026-12-25",
    "related": [
+    "ab-testing-and-experiments",
+    "community-and-post-launch-support",
     "retention-and-session-design",
     "monetization-design",
-    "game-economy-sources-and-sinks",
-    "community-and-post-launch-support",
-    "ab-testing-and-experiments"
+    "multiplayer-and-social-play",
+    "scope-and-production-planning",
+    "playtesting-and-metrics",
+    "lessons-from-released-games"
    ]
   },
   {
@@ -2452,7 +2500,7 @@
     "launch-and-store-page",
     "design-review-checklist",
     "children-and-player-wellbeing",
-    "live-ops-and-seasons"
+    "live-service-and-seasons"
    ]
   },
   {
@@ -2520,7 +2568,7 @@
     "monetization-design",
     "playtesting-and-metrics",
     "player-motivation-and-player-types",
-    "live-ops-and-seasons",
+    "live-service-and-seasons",
     "children-and-player-wellbeing"
    ]
   },

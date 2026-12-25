@@ -9,9 +9,9 @@ playtesting, prototyping, design specs, generative AI, quests, crafting and
 inventory, saving and checkpoints, scope planning and store launch. Genre guides cover
 platformers, melee and fighting games, shooters, bosses, stealth, horror,
 roguelikes, deckbuilders, strategy, tower defence, survival, management, racing,
-rhythm, open worlds, immersive sims, VR, mobile, educational and board games.
-Around the game itself: co-op, matchmaking, player safety, children's wellbeing,
-cheating, esports, modding, live operations, localisation, player research, A/B
+rhythm, open worlds, systemic design, VR, mobile, educational and board games.
+Around the game itself: co-op, companions, matchmaking, player safety, children's
+wellbeing, cheating, esports, modding, live service, localization, player research, A/B
 tests, QA, community, funding, engine choice and game jams.
 
 ## Consulting it
