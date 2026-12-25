@@ -98,6 +98,7 @@ extremes as well as the average.
 - [[settlement-expansion-and-terrain]] - a worked case of site scoring and terrain fitting.
 - [[generative-ai-in-games]] - how model-generated content differs from rule-based.
 - [[playtesting-and-metrics]] - finding out whether players notice the variety.
+- [[roguelike-design]] - the genre that depends most on generated runs.
 
 ## References
 - Kate Compton, "Practical Procedural Generation for Everyone" (GDC 2017), covered by Game Developer.

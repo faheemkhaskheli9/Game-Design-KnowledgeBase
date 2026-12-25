@@ -120,6 +120,9 @@ cut; the team judged that an earlier cut would have left more time for polish.
 - [[procedural-generation]] - when generated content does and does not save time.
 - [[playtesting-and-metrics]] - evidence for what to cut.
 - [[lessons-from-released-games]] - real cuts, and projects that grew too far.
+- [[publishers-funding-and-pitching]] - paying for the plan.
+- [[qa-and-bug-triage]] - time that plans forget.
+- [[engine-choice]] - a decision that is costly to reverse.
 
 ## References
 - Politowski, Petrillo, Ullmann, Guéhéneuc, "Game industry problems: An extensive analysis of the gray literature" (200 postmortems): https://arxiv.org/abs/2009.02440

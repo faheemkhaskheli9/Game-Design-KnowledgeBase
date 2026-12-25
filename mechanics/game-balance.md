@@ -103,6 +103,9 @@ Patch strategy:
 - [[playtesting-and-metrics]] - win rates, pick rates and telemetry feed balance decisions.
 - [[combat-and-encounter-design]] - matchups, counters and enemy roles are the structure of combat balance.
 - [[game-economy-sources-and-sinks]] - the economy is balanced with the same currency and flow thinking.
+- [[matchmaking-and-ranking]] - fair opponents as well as fair rules.
+- [[tower-defence-design]] - costing towers against waves.
+- [[tabletop-and-board-game-design]] - balancing by hand and by playtest.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts" (course), especially on cost curves, intransitive mechanics and dominant strategies: https://gamebalanceconcepts.wordpress.com

@@ -89,6 +89,7 @@ Design checklist for each tutorial beat:
 - [[playtesting-and-metrics]] - funnel analytics and observation find where onboarding fails.
 - [[progression-systems]] - gate new systems through progression, not through menus.
 - [[player-motivation-and-player-types]] - explorers and achievers want different amounts of guidance.
+- [[educational-and-serious-games]] - when the learning has to transfer out of the game.
 
 ## References
 - Celia Hodent, "The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design" (2017; 2nd edition 2026, adds VR, AR and AI); site https://celiahodent.com/

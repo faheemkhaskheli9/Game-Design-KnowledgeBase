@@ -94,6 +94,9 @@ for a in T:
 - [[camera-and-controls]] - an unseen attacker is often a camera problem.
 - [[game-feel-and-juice]] - hit feedback, animation timing and sound make attacks readable and satisfying.
 - [[flow-and-difficulty-curves]] - encounter difficulty should track player skill growth.
+- [[boss-design]] - structuring the climax fight.
+- [[melee-combat-and-frame-data]] - startup, active and recovery frames behind each attack.
+- [[shooter-design]] - ranged weapons, sightlines and time to kill.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts", levels on intransitive relationships and combat math: https://gamebalanceconcepts.wordpress.com

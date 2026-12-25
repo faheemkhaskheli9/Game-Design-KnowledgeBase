@@ -90,6 +90,8 @@ On touch, prefer direct manipulation and few on-screen buttons, keep them near t
 - [[accessibility-design]] - remapping, hold/toggle and motion options.
 - [[combat-and-encounter-design]] - off-screen attacks and target framing.
 - [[onboarding-and-tutorials]] - teaching a control scheme by use.
+- [[mobile-and-touch-design]] - thumbs, gestures and covered screens.
+- [[vr-comfort-and-interaction]] - when the camera is the player's head.
 
 ## References
 - Itay Keren, "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers" (GDC 2015).

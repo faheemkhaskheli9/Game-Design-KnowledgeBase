@@ -32,25 +32,25 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 |---|---|
 | Starting a new game from an idea | [[what-makes-a-game-fun]], [[core-gameplay-loop]], [[prototyping-and-finding-the-fun]] |
 | "It's boring" / players feel nothing | [[core-gameplay-loop]], [[meaningful-choices]], [[game-feel-and-juice]], [[what-makes-a-game-fun]] |
-| Controls feel floaty, hits feel weak | [[game-feel-and-juice]], [[combat-and-encounter-design]] |
+| Controls feel floaty, hits feel weak | [[game-feel-and-juice]], [[combat-and-encounter-design]], [[platforming-and-movement]] |
 | Too hard / too easy / players stuck at one spot | [[flow-and-difficulty-curves]], [[level-design-and-pacing]], [[playtesting-and-metrics]] |
 | Players quit in the first minutes | [[onboarding-and-tutorials]], [[core-gameplay-loop]], [[playtesting-and-metrics]] |
 | Players do not come back the next day | [[retention-and-session-design]], [[progression-systems]], [[player-motivation-and-player-types]] |
 | "Too grindy" | [[progression-systems]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
 | Everyone uses the same build/unit/monster | [[game-balance]], [[meaningful-choices]], [[combat-and-encounter-design]] |
 | The leader always wins, games are decided early | [[feedback-loops-and-snowballing]], [[game-balance]] |
-| "It's unfair" / RNG complaints | [[randomness-and-luck]], [[feedback-loops-and-snowballing]] |
+| "It's unfair" / RNG complaints | [[randomness-and-luck]], [[feedback-loops-and-snowballing]], [[probability-and-game-math]] |
 | Loot or rewards feel worthless | [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]], [[progression-systems]] |
 | Currency inflation, everything is cheap or unaffordable | [[game-economy-sources-and-sinks]] |
-| Fights are repetitive | [[combat-and-encounter-design]], [[level-design-and-pacing]], [[meaningful-choices]] |
+| Fights are repetitive | [[combat-and-encounter-design]], [[level-design-and-pacing]], [[meaningful-choices]], [[melee-combat-and-frame-data]] |
 | Players get lost or skip content | [[level-design-and-pacing]], [[onboarding-and-tutorials]] |
 | Cluttered HUD, unreadable or confusing menus | [[hud-and-menu-ux]], [[onboarding-and-tutorials]], [[playtesting-and-metrics]] |
-| Story does not land, players skip it | [[narrative-and-player-agency]], [[level-design-and-pacing]] |
-| Adding PvP, co-op or social features | [[multiplayer-and-social-play]], [[game-balance]], [[player-motivation-and-player-types]] |
-| Monetization or live-ops without dark patterns | [[monetization-design]], [[retention-and-session-design]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]] |
+| Story does not land, players skip it | [[narrative-and-player-agency]], [[level-design-and-pacing]], [[worldbuilding-and-environmental-storytelling]] |
+| Adding PvP, co-op or social features | [[multiplayer-and-social-play]], [[game-balance]], [[player-motivation-and-player-types]], [[cooperative-game-design]], [[matchmaking-and-ranking]] |
+| Monetization or live-ops without dark patterns | [[monetization-design]], [[retention-and-session-design]], [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]], [[live-ops-and-seasons]] |
 | Selling loot boxes, passes or premium currency; which rules apply | [[monetization-design]], [[reward-schedules-and-loot]] |
 | Some players cannot see, hear, read or press what the game needs | [[accessibility-design]], [[hud-and-menu-ux]], [[camera-and-controls]] |
-| Camera fights the player, motion sickness, awkward controls | [[camera-and-controls]], [[game-feel-and-juice]] |
+| Camera fights the player, motion sickness, awkward controls | [[camera-and-controls]], [[game-feel-and-juice]], [[vr-comfort-and-interaction]] |
 | The game sounds flat, noisy or repetitive | [[audio-and-music-design]], [[game-feel-and-juice]] |
 | Enemies or NPCs seem stupid, robotic or unfair | [[enemy-and-npc-behaviour]], [[combat-and-encounter-design]] |
 | Puzzles are guessed, brute-forced or stall players | [[puzzle-design]], [[onboarding-and-tutorials]], [[playtesting-and-metrics]] |
@@ -64,10 +64,38 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | Side quests feel like chores, or players do not know what to do next | [[quests-and-objectives]], [[meaningful-choices]], [[narrative-and-player-agency]] |
 | Players quit after dying, or lose progress when they stop | [[saving-checkpoints-and-failure]], [[flow-and-difficulty-curves]] |
 | Crafting is busywork, inventory is always full, players hoard | [[crafting-and-inventory]], [[game-economy-sources-and-sinks]], [[hud-and-menu-ux]] |
+| The boss is a damage sponge, or players call it cheap | [[boss-design]], [[combat-and-encounter-design]], [[flow-and-difficulty-curves]] |
+| The game drops inputs, or jumps miss when the player pressed in time | [[platforming-and-movement]], [[game-feel-and-juice]], [[camera-and-controls]] |
+| Stealth ends in a reload, or guards seem to cheat | [[stealth-design]], [[enemy-and-npc-behaviour]] |
+| The horror stops being scary | [[horror-design]], [[audio-and-music-design]] |
+| The open world feels empty, or is a list of icons | [[open-world-design]], [[quests-and-objectives]], [[worldbuilding-and-environmental-storytelling]] |
+| Want players to solve problems in their own way | [[emergent-systems-and-immersive-sims]], [[meaningful-choices]] |
+| Working out dice, crit or drop odds | [[probability-and-game-math]], [[randomness-and-luck]] |
+| In co-op one player does everything | [[cooperative-game-design]], [[multiplayer-and-social-play]] |
+| Matches are one-sided, or queues are too long | [[matchmaking-and-ranking]], [[game-balance]] |
+| Abusive chat, griefing, reports; duties under online safety law | [[player-toxicity-and-safety]], [[multiplayer-and-social-play]] |
+| Cheaters, bots or exploits | [[cheating-and-fair-play]], [[matchmaking-and-ranking]] |
+| Children may play, or a feature may be a dark pattern | [[children-and-player-wellbeing]], [[monetization-design]] |
+| Making matches watchable, or running a tournament | [[esports-and-spectating]], [[character-design-and-readability]] |
+| Supporting mods or a level editor | [[user-generated-content-and-modding]], [[player-toxicity-and-safety]] |
+| Players feel sick in VR | [[vr-comfort-and-interaction]], [[camera-and-controls]] |
+| Touch controls are clumsy, or thumbs hide the action | [[mobile-and-touch-design]], [[hud-and-menu-ux]] |
+| Characters cannot be told apart in play | [[character-design-and-readability]], [[art-style-cohesion]] |
+| Telling the story without cutscenes | [[worldbuilding-and-environmental-storytelling]], [[narrative-and-player-agency]] |
+| The dialogue tree is exploding, or NPCs repeat themselves | [[dialogue-systems]], [[narrative-and-player-agency]] |
+| Planning seasons or events with a small team | [[live-ops-and-seasons]], [[scope-and-production-planning]] |
+| Translating the game | [[localisation-and-culturalisation]], [[hud-and-menu-ux]] |
+| Did the change work? Comparing two versions | [[ab-testing-and-experiments]], [[playtesting-and-metrics]] |
+| Choosing between a survey, interview and playtest | [[player-research-methods]], [[playtesting-and-metrics]] |
+| Finding money, or pitching to a publisher | [[publishers-funding-and-pitching]], [[scope-and-production-planning]] |
+| Too many bugs to fix before release | [[qa-and-bug-triage]], [[scope-and-production-planning]] |
+| Bad reviews, noisy Discord, what to patch first | [[community-and-post-launch-support]], [[qa-and-bug-triage]] |
+| Unity, Unreal, Godot or something else | [[engine-choice]], [[prototyping-and-finding-the-fun]] |
+| Entering a game jam | [[game-jams]], [[prototyping-and-finding-the-fun]] |
 | Know the genre, want its loop and known traps | [[genre-guide]], [[core-gameplay-loop]] |
-| Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]] |
+| Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]], [[educational-and-serious-games]] |
 | Want real examples of what worked or failed in other games | [[lessons-from-released-games]], [[genre-guide]] |
-| Players are angry about a patch, or ask for a feature that breaks the vision | [[lessons-from-released-games]], [[game-balance]], [[playtesting-and-metrics]] |
+| Players are angry about a patch, or ask for a feature that breaks the vision | [[lessons-from-released-games]], [[game-balance]], [[playtesting-and-metrics]], [[community-and-post-launch-support]] |
 | Reviewing a design doc or feature before building | [[design-review-checklist]] |
 
 ## How it works / example

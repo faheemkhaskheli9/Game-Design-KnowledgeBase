@@ -123,6 +123,8 @@ The PRD run should show the same proc rate with a much shorter worst drought. Se
 - [[game-balance]] - balance with expected value and variance, not only averages.
 - [[feedback-loops-and-snowballing]] - luck acts as a negative feedback on skill advantage.
 - [[combat-and-encounter-design]] - hit chances and crits are the most common output randomness.
+- [[probability-and-game-math]] - working out the real odds before tuning them.
+- [[deckbuilders-and-card-games]] - draw luck the player builds and controls.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts", levels on probability and randomness: https://gamebalanceconcepts.wordpress.com

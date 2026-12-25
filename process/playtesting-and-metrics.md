@@ -134,6 +134,9 @@ gave up. The diagnosis is a readability problem, and more health makes it worse.
 - [[game-balance]] - telemetry as input for balance tuning.
 - [[design-review-checklist]] - a review pass to run before and after tests.
 - [[lessons-from-released-games]] - teams that tested too late, and what it cost.
+- [[player-research-methods]] - choosing a method for the question.
+- [[ab-testing-and-experiments]] - when numbers from two versions can be compared.
+- [[qa-and-bug-triage]] - finding faults rather than judging fun.
 
 ## References
 - Tracy Fullerton, *Game Design Workshop* (chapters on playtesting methods):

@@ -104,6 +104,7 @@ for m in moments:
 - [[audio-and-music-design]] - mixes and captions that carry information.
 - [[flow-and-difficulty-curves]] - assists as part of the difficulty design.
 - [[playtesting-and-metrics]] - running sessions that include disabled players.
+- [[vr-comfort-and-interaction]] - comfort options for players who get sick.
 
 ## References
 - Microsoft, Xbox Accessibility Guidelines (101 text display, 104 subtitles and captions).

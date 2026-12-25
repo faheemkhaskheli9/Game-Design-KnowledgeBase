@@ -101,6 +101,8 @@ Design recipe:
 - [[progression-systems]] - XP and power curves create positive loops in the long term.
 - [[multiplayer-and-social-play]] - mixed-skill groups are the main reason to add catch-up.
 - [[settlement-expansion-and-terrain]] - daughter villages are a growth loop that needs a cap.
+- [[strategy-and-4x-design]] - keeping a long game undecided.
+- [[management-and-simulation-games]] - growth that creates the next problem.
 
 ## References
 - Ernest Adams and Joris Dormans, "Game Mechanics: Advanced Game Design" (2012), chapters on feedback and Machinations.

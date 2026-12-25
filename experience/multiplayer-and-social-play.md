@@ -97,6 +97,11 @@ Upsets move ratings more than expected results, which is why the system converge
 - [[game-balance]] - asymmetric roles and competitive balance need ongoing tuning.
 - [[retention-and-session-design]] - social ties are among the strongest retention levers.
 - [[game-economy-sources-and-sinks]] - trading and gifting affect the economy.
+- [[cooperative-game-design]] - making every partner needed.
+- [[matchmaking-and-ranking]] - who plays whom, and how long they wait.
+- [[player-toxicity-and-safety]] - chat, reports and platform duties.
+- [[cheating-and-fair-play]] - what the server must decide.
+- [[esports-and-spectating]] - matches people want to watch.
 
 ## References
 - Elo rating system overview: https://en.wikipedia.org/wiki/Elo_rating_system

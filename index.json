@@ -31,7 +31,8 @@
     "camera-and-controls",
     "audio-and-music-design",
     "flow-and-difficulty-curves",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "vr-comfort-and-interaction"
    ]
   },
   {
@@ -63,7 +64,9 @@
     "accessibility-design",
     "combat-and-encounter-design",
     "level-design-and-pacing",
-    "enemy-and-npc-behaviour"
+    "enemy-and-npc-behaviour",
+    "rhythm-game-design",
+    "horror-design"
    ]
   },
   {
@@ -97,7 +100,198 @@
     "level-design-and-pacing",
     "accessibility-design",
     "combat-and-encounter-design",
-    "onboarding-and-tutorials"
+    "onboarding-and-tutorials",
+    "mobile-and-touch-design",
+    "vr-comfort-and-interaction"
+   ]
+  },
+  {
+   "id": "character-design-and-readability",
+   "path": "experience/character-design-and-readability.md",
+   "title": "Character design and readability",
+   "category": "experience",
+   "tags": [
+    "character-design",
+    "silhouette",
+    "readability",
+    "colour",
+    "visual-hierarchy",
+    "team-fortress",
+    "identity",
+    "animation"
+   ],
+   "use_cases": [
+    "players cannot tell characters or enemies apart",
+    "how do I design a memorable game character?",
+    "how do skins affect gameplay clarity?"
+   ],
+   "summary": "A game character is a tool before it is a picture: players must recognise who it is, what it is doing and what it can do, often in a fraction of a second and at a small size. Personality is built on top of that. This topic covers silhouette, value and colour, motion, and keeping clarity when cosmetics arrive.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "art-style-cohesion",
+    "combat-and-encounter-design",
+    "accessibility-design",
+    "worldbuilding-and-environmental-storytelling",
+    "esports-and-spectating"
+   ]
+  },
+  {
+   "id": "cheating-and-fair-play",
+   "path": "experience/cheating-and-fair-play.md",
+   "title": "Cheating and fair play",
+   "category": "experience",
+   "tags": [
+    "cheating",
+    "anti-cheat",
+    "wallhack",
+    "aimbot",
+    "server-authority",
+    "fog-of-war",
+    "exploits",
+    "fairness",
+    "bots",
+    "trust"
+   ],
+   "use_cases": [
+    "how can game design reduce cheating?",
+    "players accuse each other of cheating",
+    "which information should the server hide from clients?"
+   ],
+   "summary": "Cheating harms a game twice: through what cheaters do, and through what honest players start to believe about each other. Anti-cheat software is one layer. Design decides how much a cheat can gain, what information it can read, and how a match feels afterwards. This topic covers those design choices.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "multiplayer-and-social-play",
+    "shooter-design",
+    "matchmaking-and-ranking",
+    "game-economy-sources-and-sinks",
+    "user-generated-content-and-modding"
+   ]
+  },
+  {
+   "id": "children-and-player-wellbeing",
+   "path": "experience/children-and-player-wellbeing.md",
+   "title": "Children, wellbeing and dark patterns",
+   "category": "experience",
+   "tags": [
+    "children",
+    "wellbeing",
+    "dark-patterns",
+    "ethics",
+    "coppa",
+    "ritec",
+    "consent",
+    "age-appropriate",
+    "fairness"
+   ],
+   "use_cases": [
+    "designing a game that children will play",
+    "is this feature a dark pattern?",
+    "what does COPPA require from my game?"
+   ],
+   "summary": "Games can support people, and they can also work against them. This topic gives a practical test for manipulative design, a positive framework for children's wellbeing from UNICEF, and the basics of the US children's privacy rule. Use it before adding timers, streaks, shops or data collection, and whenever children may play. It is not legal advice.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "monetization-design",
+    "retention-and-session-design",
+    "player-toxicity-and-safety",
+    "player-motivation-and-player-types",
+    "educational-and-serious-games"
+   ]
+  },
+  {
+   "id": "cooperative-game-design",
+   "path": "experience/cooperative-game-design.md",
+   "title": "Cooperative game design",
+   "category": "experience",
+   "tags": [
+    "co-op",
+    "cooperation",
+    "teamwork",
+    "roles",
+    "communication",
+    "overcooked",
+    "it-takes-two",
+    "asymmetric"
+   ],
+   "use_cases": [
+    "how do I make players really cooperate?",
+    "one player does everything in my co-op game",
+    "designing for a couple or family with different skill"
+   ],
+   "summary": "Two people in the same level are not yet cooperating. Cooperation appears when each has something the other needs and they must talk about it. This topic covers interdependence, roles, communication, uneven skill and shared failure. Competitive play and social features are in [[multiplayer-and-social-play]].",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "multiplayer-and-social-play",
+    "puzzle-design",
+    "player-toxicity-and-safety",
+    "boss-design",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "dialogue-systems",
+   "path": "experience/dialogue-systems.md",
+   "title": "Dialogue systems",
+   "category": "experience",
+   "tags": [
+    "dialogue",
+    "barks",
+    "storylets",
+    "branching",
+    "quality-based-narrative",
+    "writing",
+    "localisation",
+    "npc"
+   ],
+   "use_cases": [
+    "how do I structure dialogue without an exploding tree?",
+    "characters should react to what the player did",
+    "NPCs repeat the same line"
+   ],
+   "summary": "A dialogue system decides who says what, when and why. Hand-drawn trees suit a few important conversations; reactive worlds need lines that are chosen by the current state. This topic compares the main structures, shows a small rule matcher, and lists the production habits that keep writing editable and translatable.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "narrative-and-player-agency",
+    "quests-and-objectives",
+    "enemy-and-npc-behaviour",
+    "localisation-and-culturalisation",
+    "worldbuilding-and-environmental-storytelling"
+   ]
+  },
+  {
+   "id": "esports-and-spectating",
+   "path": "experience/esports-and-spectating.md",
+   "title": "Esports and spectating",
+   "category": "experience",
+   "tags": [
+    "esports",
+    "spectator",
+    "broadcast",
+    "tournament",
+    "observer",
+    "competitive",
+    "streaming",
+    "readability"
+   ],
+   "use_cases": [
+    "how do I make my game fun to watch?",
+    "what does an esport need?",
+    "designing a spectator mode"
+   ],
+   "summary": "People watch games that they can follow, that stay uncertain, and that show skill they can recognise. These qualities come from design, long before a tournament is organised. This topic covers readability for viewers, match structure, observer tools and community competition.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "multiplayer-and-social-play",
+    "character-design-and-readability",
+    "matchmaking-and-ranking",
+    "feedback-loops-and-snowballing",
+    "cheating-and-fair-play"
    ]
   },
   {
@@ -134,7 +328,40 @@
     "audio-and-music-design",
     "camera-and-controls",
     "flow-and-difficulty-curves",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "platforming-and-movement",
+    "racing-game-design"
+   ]
+  },
+  {
+   "id": "horror-design",
+   "path": "experience/horror-design.md",
+   "title": "Horror design",
+   "category": "experience",
+   "tags": [
+    "horror",
+    "fear",
+    "tension",
+    "pacing",
+    "alien-isolation",
+    "ai-director",
+    "vulnerability",
+    "dread"
+   ],
+   "use_cases": [
+    "my horror game stops being scary after an hour",
+    "how do I pace tension and relief?",
+    "how should the monster find the player?"
+   ],
+   "summary": "Horror works on expectation: the player imagines what may come, and the game decides how long to leave them imagining. Constant threat wears off, so tension must rise and fall. This topic covers vulnerability, pacing with an unseen threat, a hunter that feels alive, and how to avoid routine.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "audio-and-music-design",
+    "enemy-and-npc-behaviour",
+    "stealth-design",
+    "level-design-and-pacing",
+    "survival-game-design"
    ]
   },
   {
@@ -167,7 +394,8 @@
     "accessibility-design",
     "crafting-and-inventory",
     "playtesting-and-metrics",
-    "level-design-and-pacing"
+    "level-design-and-pacing",
+    "localisation-and-culturalisation"
    ]
   },
   {
@@ -206,7 +434,72 @@
     "camera-and-controls",
     "progression-systems",
     "saving-checkpoints-and-failure",
-    "narrative-and-player-agency"
+    "narrative-and-player-agency",
+    "open-world-design",
+    "stealth-design"
+   ]
+  },
+  {
+   "id": "matchmaking-and-ranking",
+   "path": "experience/matchmaking-and-ranking.md",
+   "title": "Matchmaking and ranking",
+   "category": "experience",
+   "tags": [
+    "matchmaking",
+    "ranked",
+    "elo",
+    "trueskill",
+    "mmr",
+    "queue-time",
+    "smurfing",
+    "rating",
+    "competitive"
+   ],
+   "use_cases": [
+    "how do I match players of similar skill?",
+    "queue times are too long",
+    "players say the ranked system is unfair"
+   ],
+   "summary": "Matchmaking decides how every online match feels before it starts. It balances four things that pull against each other: even skill, short waits, good connection and playing with friends. This topic covers ratings, queue rules, visible ranks and small populations. Basic rating maths is introduced in [[multiplayer-and-social-play]].",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "multiplayer-and-social-play",
+    "esports-and-spectating",
+    "player-toxicity-and-safety",
+    "cheating-and-fair-play",
+    "flow-and-difficulty-curves"
+   ]
+  },
+  {
+   "id": "mobile-and-touch-design",
+   "path": "experience/mobile-and-touch-design.md",
+   "title": "Mobile and touch design",
+   "category": "experience",
+   "tags": [
+    "mobile",
+    "touch",
+    "thumb-zone",
+    "virtual-joystick",
+    "gestures",
+    "session",
+    "portrait",
+    "phone"
+   ],
+   "use_cases": [
+    "how do I design touch controls for a mobile game?",
+    "my virtual joystick feels bad",
+    "porting a console or PC game to phones"
+   ],
+   "summary": "On a phone, the fingers that play also cover the picture, there is nothing to feel under the thumb, and the session can end at any second. Good mobile design accepts these limits and does not imitate a controller. This topic covers reach, input schemes, small screens and play that survives interruption.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "camera-and-controls",
+    "hud-and-menu-ux",
+    "retention-and-session-design",
+    "monetization-design",
+    "accessibility-design"
    ]
   },
   {
@@ -244,7 +537,12 @@
     "feedback-loops-and-snowballing",
     "game-balance",
     "retention-and-session-design",
-    "game-economy-sources-and-sinks"
+    "game-economy-sources-and-sinks",
+    "cooperative-game-design",
+    "matchmaking-and-ranking",
+    "player-toxicity-and-safety",
+    "cheating-and-fair-play",
+    "esports-and-spectating"
    ]
   },
   {
@@ -280,7 +578,9 @@
     "level-design-and-pacing",
     "feedback-loops-and-snowballing",
     "player-motivation-and-player-types",
-    "onboarding-and-tutorials"
+    "onboarding-and-tutorials",
+    "dialogue-systems",
+    "worldbuilding-and-environmental-storytelling"
    ]
   },
   {
@@ -315,7 +615,40 @@
     "retention-and-session-design",
     "playtesting-and-metrics",
     "progression-systems",
-    "player-motivation-and-player-types"
+    "player-motivation-and-player-types",
+    "educational-and-serious-games"
+   ]
+  },
+  {
+   "id": "player-toxicity-and-safety",
+   "path": "experience/player-toxicity-and-safety.md",
+   "title": "Player toxicity and online safety",
+   "category": "experience",
+   "tags": [
+    "toxicity",
+    "moderation",
+    "reporting",
+    "safety",
+    "chat",
+    "harassment",
+    "online-safety-act",
+    "community",
+    "behaviour"
+   ],
+   "use_cases": [
+    "how do I reduce toxic behaviour in my multiplayer game?",
+    "what reporting and moderation do I need for chat?",
+    "does the UK Online Safety Act apply to my game?"
+   ],
+   "summary": "If strangers can reach each other in your game, their behaviour is part of your design. Much of it can be prevented by structure, some must be moderated, and in several countries part of it is a legal duty. This topic covers prevention, tools for players, enforcement and what the UK Online Safety Act asks. It is not legal advice.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "multiplayer-and-social-play",
+    "children-and-player-wellbeing",
+    "user-generated-content-and-modding",
+    "community-and-post-launch-support",
+    "matchmaking-and-ranking"
    ]
   },
   {
@@ -353,6 +686,100 @@
    ]
   },
   {
+   "id": "user-generated-content-and-modding",
+   "path": "experience/user-generated-content-and-modding.md",
+   "title": "User-generated content and modding",
+   "category": "experience",
+   "tags": [
+    "ugc",
+    "modding",
+    "mods",
+    "level-editor",
+    "workshop",
+    "creators",
+    "moderation",
+    "community"
+   ],
+   "use_cases": [
+    "how do I make my game moddable?",
+    "should I ship a level editor?",
+    "how do players find good user-made levels?"
+   ],
+   "summary": "Letting players make things can extend a game's life for years, and creates a second product: tools, sharing, search and moderation. This topic covers how open to be, how to prepare a game for mods, how to surface good work, and the duties that come with other people's content.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "community-and-post-launch-support",
+    "player-toxicity-and-safety",
+    "level-design-and-pacing",
+    "procedural-generation",
+    "cheating-and-fair-play"
+   ]
+  },
+  {
+   "id": "vr-comfort-and-interaction",
+   "path": "experience/vr-comfort-and-interaction.md",
+   "title": "VR comfort and interaction",
+   "category": "experience",
+   "tags": [
+    "vr",
+    "xr",
+    "comfort",
+    "locomotion",
+    "motion-sickness",
+    "vection",
+    "teleport",
+    "vignette",
+    "hands"
+   ],
+   "use_cases": [
+    "players feel sick in my VR game",
+    "teleport or smooth movement in VR?",
+    "how should hands and objects work in VR?"
+   ],
+   "summary": "In virtual reality the player's body is the camera, so choices that are cosmetic on a screen can make people ill. Comfort comes first, and it varies widely between people. This topic covers moving, turning, frame rate, hands and comfort settings. Platform guidance changes, so check the vendor's current pages before you ship.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "camera-and-controls",
+    "accessibility-design",
+    "game-feel-and-juice",
+    "mobile-and-touch-design",
+    "playtesting-and-metrics"
+   ]
+  },
+  {
+   "id": "worldbuilding-and-environmental-storytelling",
+   "path": "experience/worldbuilding-and-environmental-storytelling.md",
+   "title": "Worldbuilding and environmental storytelling",
+   "category": "experience",
+   "tags": [
+    "worldbuilding",
+    "environmental-storytelling",
+    "lore",
+    "setting",
+    "narrative",
+    "place",
+    "props",
+    "exploration"
+   ],
+   "use_cases": [
+    "how do I tell a story without cutscenes?",
+    "my world has lots of lore and nobody reads it",
+    "how much worldbuilding does a game need?"
+   ],
+   "summary": "Places can tell stories: a barricaded door, two plates on a table, a path worn through grass. The player puts the pieces together, and believes the result because they found it. This topic covers building a consistent world from a few rules, staging spaces that raise \"what happened here?\", and keeping lore useful to play.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "narrative-and-player-agency",
+    "level-design-and-pacing",
+    "dialogue-systems",
+    "open-world-design",
+    "art-style-cohesion"
+   ]
+  },
+  {
    "id": "core-gameplay-loop",
    "path": "fundamentals/core-gameplay-loop.md",
    "title": "Core gameplay loop",
@@ -383,6 +810,37 @@
     "reward-schedules-and-loot",
     "genre-guide",
     "prototyping-and-finding-the-fun"
+   ]
+  },
+  {
+   "id": "educational-and-serious-games",
+   "path": "fundamentals/educational-and-serious-games.md",
+   "title": "Educational and serious games",
+   "category": "fundamentals",
+   "tags": [
+    "serious-games",
+    "educational",
+    "learning",
+    "training",
+    "gamification",
+    "transfer",
+    "assessment",
+    "edtech"
+   ],
+   "use_cases": [
+    "how do I make a game that really teaches something?",
+    "players enjoy my educational game but learn nothing",
+    "is gamification enough?"
+   ],
+   "summary": "Serious games have a purpose beyond fun: teaching, training, health or persuasion. They work when the thing to learn is the thing the player does, and fail when a quiz interrupts a game. This topic covers aligning mechanics with goals, what research says, and testing for learning and not only for smiles.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "core-gameplay-loop",
+    "what-makes-a-game-fun",
+    "onboarding-and-tutorials",
+    "player-research-methods",
+    "children-and-player-wellbeing"
    ]
   },
   {
@@ -447,7 +905,9 @@
     "reward-schedules-and-loot",
     "progression-systems",
     "multiplayer-and-social-play",
-    "meaningful-choices"
+    "meaningful-choices",
+    "educational-and-serious-games",
+    "user-generated-content-and-modding"
    ]
   },
   {
@@ -480,6 +940,37 @@
     "player-motivation-and-player-types",
     "meaningful-choices",
     "prototyping-and-finding-the-fun"
+   ]
+  },
+  {
+   "id": "boss-design",
+   "path": "mechanics/boss-design.md",
+   "title": "Boss design",
+   "category": "mechanics",
+   "tags": [
+    "boss",
+    "encounter",
+    "phases",
+    "telegraph",
+    "difficulty",
+    "climax",
+    "action",
+    "mastery"
+   ],
+   "use_cases": [
+    "how do I design a boss fight that feels earned?",
+    "my boss is just a big enemy with a lot of health",
+    "players call a boss cheap or give up on it"
+   ],
+   "summary": "A boss is an exam with a story attached. It asks the player to use what the last stretch of the game taught, under more pressure, and lets them feel how much they have improved. This topic covers what a boss should test, how to structure its phases, and how to tell a hard boss from an unfair one.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "combat-and-encounter-design",
+    "melee-combat-and-frame-data",
+    "flow-and-difficulty-curves",
+    "saving-checkpoints-and-failure",
+    "enemy-and-npc-behaviour"
    ]
   },
   {
@@ -516,7 +1007,10 @@
     "enemy-and-npc-behaviour",
     "camera-and-controls",
     "game-feel-and-juice",
-    "flow-and-difficulty-curves"
+    "flow-and-difficulty-curves",
+    "boss-design",
+    "melee-combat-and-frame-data",
+    "shooter-design"
    ]
   },
   {
@@ -550,7 +1044,70 @@
     "progression-systems",
     "meaningful-choices",
     "settlement-expansion-and-terrain",
-    "core-gameplay-loop"
+    "core-gameplay-loop",
+    "survival-game-design"
+   ]
+  },
+  {
+   "id": "deckbuilders-and-card-games",
+   "path": "mechanics/deckbuilders-and-card-games.md",
+   "title": "Deckbuilders and card games",
+   "category": "mechanics",
+   "tags": [
+    "deckbuilder",
+    "card-game",
+    "draft",
+    "synergy",
+    "mana",
+    "draw",
+    "balance",
+    "slay-the-spire"
+   ],
+   "use_cases": [
+    "how do I design cards for a roguelike deckbuilder?",
+    "one combo wins every run",
+    "how likely is it to draw a card in the opening hand?"
+   ],
+   "summary": "Card games turn rules into small, collectable objects, and a deckbuilder makes choosing those objects the main strategy. Depth comes from cards changing value with the rest of the deck. This topic covers card roles, cost curves, draw odds, synergy without a single winning recipe, and balancing hundreds of cards with run data.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "roguelike-design",
+    "probability-and-game-math",
+    "randomness-and-luck",
+    "game-balance",
+    "tabletop-and-board-game-design"
+   ]
+  },
+  {
+   "id": "emergent-systems-and-immersive-sims",
+   "path": "mechanics/emergent-systems-and-immersive-sims.md",
+   "title": "Emergent systems and immersive sims",
+   "category": "mechanics",
+   "tags": [
+    "emergence",
+    "immersive-sim",
+    "systemic",
+    "simulation",
+    "physics",
+    "player-expression",
+    "sandbox",
+    "problem-solving"
+   ],
+   "use_cases": [
+    "how do I let players solve problems their own way?",
+    "how do systems interact without breaking the game?",
+    "what makes an immersive sim?"
+   ],
+   "summary": "Emergent games give players consistent rules and let solutions arise that nobody scripted. Immersive sims apply this to believable places with several ways through every problem. This topic covers building objects and rules that combine, levels that ask open questions, and keeping surprise from turning into chaos.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "stealth-design",
+    "puzzle-design",
+    "meaningful-choices",
+    "level-design-and-pacing",
+    "qa-and-bug-triage"
    ]
   },
   {
@@ -584,7 +1141,9 @@
     "flow-and-difficulty-curves",
     "audio-and-music-design",
     "settlement-expansion-and-terrain",
-    "generative-ai-in-games"
+    "generative-ai-in-games",
+    "stealth-design",
+    "horror-design"
    ]
   },
   {
@@ -618,7 +1177,9 @@
     "game-economy-sources-and-sinks",
     "progression-systems",
     "multiplayer-and-social-play",
-    "settlement-expansion-and-terrain"
+    "settlement-expansion-and-terrain",
+    "strategy-and-4x-design",
+    "management-and-simulation-games"
    ]
   },
   {
@@ -651,7 +1212,41 @@
     "feedback-loops-and-snowballing",
     "playtesting-and-metrics",
     "combat-and-encounter-design",
-    "game-economy-sources-and-sinks"
+    "game-economy-sources-and-sinks",
+    "matchmaking-and-ranking",
+    "tower-defence-design",
+    "tabletop-and-board-game-design"
+   ]
+  },
+  {
+   "id": "management-and-simulation-games",
+   "path": "mechanics/management-and-simulation-games.md",
+   "title": "Management and simulation games",
+   "category": "mechanics",
+   "tags": [
+    "management",
+    "tycoon",
+    "simulation",
+    "city-builder",
+    "colony-sim",
+    "systems",
+    "automation",
+    "bottleneck"
+   ],
+   "use_cases": [
+    "my city builder has nothing left to do once it is stable",
+    "how much detail should a simulation have?",
+    "players do not understand why their business is failing"
+   ],
+   "summary": "Management games are about understanding a system and improving it. The pleasure is seeing a cause, changing it, and watching the result. This topic covers how much to simulate, how to make causes visible, and how growth can keep creating new problems. It covers tycoon, city, colony and factory games.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "feedback-loops-and-snowballing",
+    "game-economy-sources-and-sinks",
+    "settlement-expansion-and-terrain",
+    "emergent-systems-and-immersive-sims",
+    "hud-and-menu-ux"
    ]
   },
   {
@@ -684,7 +1279,136 @@
     "puzzle-design",
     "progression-systems",
     "core-gameplay-loop",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "emergent-systems-and-immersive-sims",
+    "deckbuilders-and-card-games"
+   ]
+  },
+  {
+   "id": "melee-combat-and-frame-data",
+   "path": "mechanics/melee-combat-and-frame-data.md",
+   "title": "Melee combat, fighting games and frame data",
+   "category": "mechanics",
+   "tags": [
+    "melee",
+    "fighting-game",
+    "frame-data",
+    "combo",
+    "cancel",
+    "hitstop",
+    "parry",
+    "yomi",
+    "footsies",
+    "action"
+   ],
+   "use_cases": [
+    "how do I balance startup, active and recovery frames?",
+    "my melee combat is button mashing",
+    "how do fighting games create mind games?"
+   ],
+   "summary": "Melee combat is a conversation in time: each move commits the attacker for a while, and that commitment is what the other side answers. Frame data puts numbers on it, for fighting games and for action games against AI alike. This topic covers move phases, advantage, cancels, impact, and the prediction game that makes versus fighting deep.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "combat-and-encounter-design",
+    "boss-design",
+    "game-feel-and-juice",
+    "game-balance",
+    "matchmaking-and-ranking"
+   ]
+  },
+  {
+   "id": "open-world-design",
+   "path": "mechanics/open-world-design.md",
+   "title": "Open world design",
+   "category": "mechanics",
+   "tags": [
+    "open-world",
+    "exploration",
+    "landmarks",
+    "points-of-interest",
+    "density",
+    "navigation",
+    "breath-of-the-wild",
+    "map"
+   ],
+   "use_cases": [
+    "my open world feels empty",
+    "players follow map icons and do not explore",
+    "how do I guide players without markers?"
+   ],
+   "summary": "An open world lets the player choose where to go, so the design job is to make choosing pleasant: something visible to want, something unplanned on the way, and a reason to look up from the map. This topic covers landmarks, spacing, guidance through terrain, and filling a world without a checklist of identical icons.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "level-design-and-pacing",
+    "quests-and-objectives",
+    "procedural-generation",
+    "worldbuilding-and-environmental-storytelling",
+    "survival-game-design"
+   ]
+  },
+  {
+   "id": "platforming-and-movement",
+   "path": "mechanics/platforming-and-movement.md",
+   "title": "Platforming and movement",
+   "category": "mechanics",
+   "tags": [
+    "platformer",
+    "jump",
+    "coyote-time",
+    "input-buffer",
+    "movement",
+    "forgiveness",
+    "controls",
+    "physics"
+   ],
+   "use_cases": [
+    "how do I make a jump that feels good?",
+    "players say they pressed jump but nothing happened",
+    "how far apart should platforms be?"
+   ],
+   "summary": "In a platformer, movement is the game, so it has to be enjoyable on an empty screen before any level exists. This topic covers the shape of a jump, the hidden forgiveness that makes strict challenges feel fair, and how to derive level measurements from the movement values. Use it when controls feel unresponsive or gaps are placed by guesswork.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "game-feel-and-juice",
+    "camera-and-controls",
+    "level-design-and-pacing",
+    "flow-and-difficulty-curves",
+    "accessibility-design"
+   ]
+  },
+  {
+   "id": "probability-and-game-math",
+   "path": "mechanics/probability-and-game-math.md",
+   "title": "Probability and game math",
+   "category": "mechanics",
+   "tags": [
+    "probability",
+    "dice",
+    "expected-value",
+    "distribution",
+    "simulation",
+    "monte-carlo",
+    "critical-hit",
+    "prd",
+    "math"
+   ],
+   "use_cases": [
+    "how do I calculate expected damage or drop chances?",
+    "what is the difference between one die and several dice?",
+    "how do I check balance numbers with a simulation?"
+   ],
+   "summary": "A handful of calculations answers most balance questions: expected value, spread, the chance of at least one success, and streaks. When the formula is hard, simulate. This topic is the toolbox; how randomness feels to players is covered in [[randomness-and-luck]].",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "randomness-and-luck",
+    "game-balance",
+    "reward-schedules-and-loot",
+    "deckbuilders-and-card-games",
+    "ab-testing-and-experiments"
    ]
   },
   {
@@ -717,7 +1441,8 @@
     "level-design-and-pacing",
     "settlement-expansion-and-terrain",
     "generative-ai-in-games",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "roguelike-design"
    ]
   },
   {
@@ -784,7 +1509,39 @@
     "level-design-and-pacing",
     "progression-systems",
     "retention-and-session-design",
-    "saving-checkpoints-and-failure"
+    "saving-checkpoints-and-failure",
+    "open-world-design"
+   ]
+  },
+  {
+   "id": "racing-game-design",
+   "path": "mechanics/racing-game-design.md",
+   "title": "Racing game design",
+   "category": "mechanics",
+   "tags": [
+    "racing",
+    "rubber-banding",
+    "handling",
+    "track-design",
+    "ai-drivers",
+    "driving",
+    "arcade",
+    "simulation"
+   ],
+   "use_cases": [
+    "how do I keep races close without obvious rubber-banding?",
+    "arcade or simulation handling?",
+    "my tracks are boring to drive"
+   ],
+   "summary": "Racing games are about judging speed: how late to brake, how much grip is left, when to risk a pass. A race also needs other cars nearby, which is where rubber-banding comes in. This topic covers handling, track rhythm and opponents that keep the race close without making it feel false.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "game-feel-and-juice",
+    "feedback-loops-and-snowballing",
+    "camera-and-controls",
+    "enemy-and-npc-behaviour",
+    "level-design-and-pacing"
    ]
   },
   {
@@ -819,7 +1576,70 @@
     "reward-schedules-and-loot",
     "game-balance",
     "feedback-loops-and-snowballing",
-    "combat-and-encounter-design"
+    "combat-and-encounter-design",
+    "probability-and-game-math",
+    "deckbuilders-and-card-games"
+   ]
+  },
+  {
+   "id": "rhythm-game-design",
+   "path": "mechanics/rhythm-game-design.md",
+   "title": "Rhythm game design",
+   "category": "mechanics",
+   "tags": [
+    "rhythm",
+    "music",
+    "timing",
+    "latency",
+    "calibration",
+    "judgement-windows",
+    "beat",
+    "audio-sync"
+   ],
+   "use_cases": [
+    "players say the beat is off",
+    "how wide should timing windows be?",
+    "how do I sync gameplay to music?"
+   ],
+   "summary": "A rhythm game judges the player against music, so timing has to be trusted completely. Being a few hundredths of a second out is enough to make a good player think that the game is broken. This topic covers the clock, calibration, judgement windows and charts that feel like playing the song.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "audio-and-music-design",
+    "game-feel-and-juice",
+    "flow-and-difficulty-curves",
+    "camera-and-controls"
+   ]
+  },
+  {
+   "id": "roguelike-design",
+   "path": "mechanics/roguelike-design.md",
+   "title": "Roguelike and roguelite design",
+   "category": "mechanics",
+   "tags": [
+    "roguelike",
+    "roguelite",
+    "permadeath",
+    "runs",
+    "meta-progression",
+    "procedural",
+    "hades",
+    "replayability"
+   ],
+   "use_cases": [
+    "how do I structure runs in a roguelite?",
+    "players win through upgrades and not through skill",
+    "losing a run feels like wasted time"
+   ],
+   "summary": "A roguelike makes you start again and gives you a reason to want to: a new situation, and a wiser player. This topic covers the structure of a run, what may carry over between runs, and how to keep a loss worth having. It applies to dungeon crawlers and to any genre borrowing the run format.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "procedural-generation",
+    "randomness-and-luck",
+    "deckbuilders-and-card-games",
+    "progression-systems",
+    "saving-checkpoints-and-failure"
    ]
   },
   {
@@ -850,7 +1670,225 @@
     "procedural-generation",
     "enemy-and-npc-behaviour",
     "feedback-loops-and-snowballing",
-    "game-economy-sources-and-sinks"
+    "game-economy-sources-and-sinks",
+    "management-and-simulation-games"
+   ]
+  },
+  {
+   "id": "shooter-design",
+   "path": "mechanics/shooter-design.md",
+   "title": "Shooter design",
+   "category": "mechanics",
+   "tags": [
+    "shooter",
+    "fps",
+    "weapons",
+    "gunplay",
+    "time-to-kill",
+    "maps",
+    "balance",
+    "halo"
+   ],
+   "use_cases": [
+    "how do I make weapons feel different from each other?",
+    "one gun dominates my shooter",
+    "firefights are repetitive"
+   ],
+   "summary": "A shooter is about where you stand, what you can see and which tool you hold. Weapons are roles over distance and time, and maps decide which roles matter. This topic covers weapon identity, time to kill, tuning with small changes, and building encounters or maps that make players use more than one gun.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "game-balance",
+    "combat-and-encounter-design",
+    "camera-and-controls",
+    "cheating-and-fair-play",
+    "matchmaking-and-ranking"
+   ]
+  },
+  {
+   "id": "stealth-design",
+   "path": "mechanics/stealth-design.md",
+   "title": "Stealth design",
+   "category": "mechanics",
+   "tags": [
+    "stealth",
+    "ai",
+    "detection",
+    "vision-cone",
+    "light",
+    "sound",
+    "infiltration",
+    "level-design"
+   ],
+   "use_cases": [
+    "how do I make sneaking fun and fair?",
+    "players get spotted and do not understand why",
+    "every failed stealth attempt ends in a reload"
+   ],
+   "summary": "Stealth is a planning game about information: the player watches, forms a plan, and acts while the guards know less than they do. It works when players can read exactly what guards perceive and can recover when a plan slips. This topic covers detection rules, feedback, recovery from mistakes, and level layout for sneaking.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "enemy-and-npc-behaviour",
+    "level-design-and-pacing",
+    "emergent-systems-and-immersive-sims",
+    "horror-design",
+    "saving-checkpoints-and-failure"
+   ]
+  },
+  {
+   "id": "strategy-and-4x-design",
+   "path": "mechanics/strategy-and-4x-design.md",
+   "title": "Strategy and 4X design",
+   "category": "mechanics",
+   "tags": [
+    "strategy",
+    "4x",
+    "rts",
+    "turn-based",
+    "tactics",
+    "civilization",
+    "old-world",
+    "late-game",
+    "ai"
+   ],
+   "use_cases": [
+    "my 4X late game is a chore",
+    "how do I stop players from finding one optimal strategy?",
+    "how many units or actions should a player manage per turn?"
+   ],
+   "summary": "Strategy games ask players to plan with limited resources against others who do the same. They fail in familiar ways: one best opening, a winner decided long before the end, or a late game that is all upkeep. This topic covers where decisions come from in real-time, turn-based and 4X games, and how to keep them interesting to the final turn.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "feedback-loops-and-snowballing",
+    "meaningful-choices",
+    "game-balance",
+    "management-and-simulation-games",
+    "enemy-and-npc-behaviour"
+   ]
+  },
+  {
+   "id": "survival-game-design",
+   "path": "mechanics/survival-game-design.md",
+   "title": "Survival game design",
+   "category": "mechanics",
+   "tags": [
+    "survival",
+    "hunger",
+    "meters",
+    "crafting",
+    "exploration",
+    "subnautica",
+    "the-long-dark",
+    "scarcity"
+   ],
+   "use_cases": [
+    "hunger and thirst meters feel like chores",
+    "survival game has no mid-game",
+    "how do I make scarcity interesting?"
+   ],
+   "summary": "Survival games create tension from needs: the player must leave safety to stay alive, and each trip is a small gamble. The usual problem is meters that nag without creating decisions, and a game that ends in spirit once food is solved. This topic covers needs that shape plans, chains of trouble, and what to offer after the first shelter.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "crafting-and-inventory",
+    "game-economy-sources-and-sinks",
+    "open-world-design",
+    "horror-design",
+    "progression-systems"
+   ]
+  },
+  {
+   "id": "tabletop-and-board-game-design",
+   "path": "mechanics/tabletop-and-board-game-design.md",
+   "title": "Tabletop and board game design",
+   "category": "mechanics",
+   "tags": [
+    "board-game",
+    "tabletop",
+    "card-game",
+    "playtest",
+    "rulebook",
+    "prototype",
+    "blind-test",
+    "crowdfunding"
+   ],
+   "use_cases": [
+    "how do I design and test a board game?",
+    "when is my board game ready for crowdfunding?",
+    "players misread the rules"
+   ],
+   "summary": "In a tabletop game the players are the engine: they run every rule, count every point and wait for each other. That sets hard limits on complexity and makes the rulebook part of the product. This topic covers turn structure, components, the three stages of playtesting, and what digital designers can borrow from paper.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "prototyping-and-finding-the-fun",
+    "playtesting-and-metrics",
+    "deckbuilders-and-card-games",
+    "probability-and-game-math",
+    "feedback-loops-and-snowballing"
+   ]
+  },
+  {
+   "id": "tower-defence-design",
+   "path": "mechanics/tower-defence-design.md",
+   "title": "Tower defence design",
+   "category": "mechanics",
+   "tags": [
+    "tower-defence",
+    "waves",
+    "lanes",
+    "placement",
+    "plants-vs-zombies",
+    "kingdom-rush",
+    "strategy"
+   ],
+   "use_cases": [
+    "how do I balance towers and waves?",
+    "players build and then just wait",
+    "which enemies force players to vary their towers?"
+   ],
+   "summary": "Tower defence turns strategy into one readable question: can this layout stop what is coming down that path? It is easy to learn and quick to build, and its usual failure is that the player decides early and then watches. This topic covers paths, tower roles, wave composition, the economy, and keeping hands busy during a wave.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "strategy-and-4x-design",
+    "game-balance",
+    "level-design-and-pacing",
+    "hud-and-menu-ux",
+    "combat-and-encounter-design"
+   ]
+  },
+  {
+   "id": "ab-testing-and-experiments",
+   "path": "process/ab-testing-and-experiments.md",
+   "title": "A/B testing and experiments",
+   "category": "process",
+   "tags": [
+    "ab-testing",
+    "experiment",
+    "statistics",
+    "retention",
+    "cookie-cats",
+    "significance",
+    "analytics",
+    "power"
+   ],
+   "use_cases": [
+    "did this change really improve retention?",
+    "how many players do I need for an A/B test?",
+    "which experiments are fair to players?"
+   ],
+   "summary": "An A/B test shows two versions to random groups at the same time, so that the difference between them can be blamed on the change. It answers narrow questions very well and cannot tell you what to make. This topic covers planning a test, reading it honestly with a public example, and staying fair to players.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "playtesting-and-metrics",
+    "player-research-methods",
+    "retention-and-session-design",
+    "probability-and-game-math",
+    "live-ops-and-seasons"
    ]
   },
   {
@@ -875,7 +1913,39 @@
    "last_verified": "2026-12-24",
    "related": [
     "generative-ai-in-games",
-    "prototyping-and-finding-the-fun"
+    "prototyping-and-finding-the-fun",
+    "character-design-and-readability"
+   ]
+  },
+  {
+   "id": "community-and-post-launch-support",
+   "path": "process/community-and-post-launch-support.md",
+   "title": "Community and post-launch support",
+   "category": "process",
+   "tags": [
+    "community",
+    "discord",
+    "patch-notes",
+    "feedback",
+    "early-access",
+    "support",
+    "reviews",
+    "communication"
+   ],
+   "use_cases": [
+    "how do I build a community around my game?",
+    "how should I respond to angry players or bad reviews?",
+    "what happens after launch?"
+   ],
+   "summary": "A community is a group of people who talk to each other about your game, not an audience for announcements. It gives feedback, help for newcomers and word of mouth, and it needs time and care. This topic covers starting small, speaking regularly, handling anger and deciding how long to support a game.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "launch-and-store-page",
+    "live-ops-and-seasons",
+    "player-toxicity-and-safety",
+    "qa-and-bug-triage",
+    "user-generated-content-and-modding"
    ]
   },
   {
@@ -910,6 +1980,68 @@
     "playtesting-and-metrics",
     "generative-ai-in-games",
     "scope-and-production-planning"
+   ]
+  },
+  {
+   "id": "engine-choice",
+   "path": "process/engine-choice.md",
+   "title": "Choosing a game engine",
+   "category": "process",
+   "tags": [
+    "engine",
+    "unity",
+    "unreal",
+    "godot",
+    "licensing",
+    "royalty",
+    "technology",
+    "tools"
+   ],
+   "use_cases": [
+    "Unity, Unreal or Godot?",
+    "what do game engines cost?",
+    "should I write my own engine?"
+   ],
+   "summary": "The best engine is usually the one in which your team can finish this game. Features matter less than people think, and licence terms matter more than they expect. This topic gives a way to decide, the licence facts as read on 25 December 2026, and the cost of changing later. Check the official pages before you commit.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "prototyping-and-finding-the-fun",
+    "scope-and-production-planning",
+    "publishers-funding-and-pitching",
+    "launch-and-store-page",
+    "game-jams"
+   ]
+  },
+  {
+   "id": "game-jams",
+   "path": "process/game-jams.md",
+   "title": "Game jams",
+   "category": "process",
+   "tags": [
+    "game-jam",
+    "prototype",
+    "scope",
+    "ludum-dare",
+    "teamwork",
+    "learning",
+    "weekend",
+    "portfolio"
+   ],
+   "use_cases": [
+    "how do I finish a game in a weekend?",
+    "what should I do in my first game jam?",
+    "can a jam game become a real game?"
+   ],
+   "summary": "A game jam is a short, public deadline for a small game, usually with a theme. It trains the skill that most beginners lack, which is finishing. This topic covers scoping, a schedule that ends early, teamwork, and what to do with the result.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "prototyping-and-finding-the-fun",
+    "scope-and-production-planning",
+    "game-feel-and-juice",
+    "engine-choice",
+    "core-gameplay-loop"
    ]
   },
   {
@@ -975,7 +2107,71 @@
     "onboarding-and-tutorials",
     "monetization-design",
     "generative-ai-in-games",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "community-and-post-launch-support",
+    "localisation-and-culturalisation"
+   ]
+  },
+  {
+   "id": "localisation-and-culturalisation",
+   "path": "process/localisation-and-culturalisation.md",
+   "title": "Localisation and culturalisation",
+   "category": "process",
+   "tags": [
+    "localisation",
+    "translation",
+    "culturalisation",
+    "languages",
+    "text",
+    "fonts",
+    "igda",
+    "international"
+   ],
+   "use_cases": [
+    "when should I prepare my game for translation?",
+    "which languages should I support?",
+    "could my game offend players in another country?"
+   ],
+   "summary": "Localisation makes a game work in another language; culturalisation makes it make sense, and avoids harm, in another place. Both are cheap when prepared early and painful when added at the end. This topic covers technical preparation, giving translators context, choosing languages and reviewing content for culture.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "dialogue-systems",
+    "hud-and-menu-ux",
+    "launch-and-store-page",
+    "scope-and-production-planning",
+    "accessibility-design"
+   ]
+  },
+  {
+   "id": "player-research-methods",
+   "path": "process/player-research-methods.md",
+   "title": "Player research methods",
+   "category": "process",
+   "tags": [
+    "user-research",
+    "interviews",
+    "survey",
+    "usability",
+    "think-aloud",
+    "biometrics",
+    "diary-study",
+    "observation"
+   ],
+   "use_cases": [
+    "which research method answers my question?",
+    "how do I ask players questions without leading them?",
+    "what can I learn from five testers?"
+   ],
+   "summary": "Research methods answer different questions: some show what players do, others why, how many, or how it feels over weeks. Choosing by habit wastes sessions. This topic matches questions to methods, with practical rules for interviews, surveys and observation. For running a first playtest, start at [[playtesting-and-metrics]].",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "playtesting-and-metrics",
+    "ab-testing-and-experiments",
+    "player-motivation-and-player-types",
+    "onboarding-and-tutorials",
+    "prototyping-and-finding-the-fun"
    ]
   },
   {
@@ -1007,7 +2203,10 @@
     "onboarding-and-tutorials",
     "game-balance",
     "design-review-checklist",
-    "lessons-from-released-games"
+    "lessons-from-released-games",
+    "player-research-methods",
+    "ab-testing-and-experiments",
+    "qa-and-bug-triage"
    ]
   },
   {
@@ -1043,7 +2242,73 @@
     "design-docs-and-specs",
     "scope-and-production-planning",
     "generative-ai-in-games",
-    "design-review-checklist"
+    "design-review-checklist",
+    "game-jams",
+    "engine-choice",
+    "tabletop-and-board-game-design"
+   ]
+  },
+  {
+   "id": "publishers-funding-and-pitching",
+   "path": "process/publishers-funding-and-pitching.md",
+   "title": "Publishers, funding and pitching",
+   "category": "process",
+   "tags": [
+    "publisher",
+    "funding",
+    "pitch",
+    "contract",
+    "recoup",
+    "revenue-share",
+    "vertical-slice",
+    "indie",
+    "budget"
+   ],
+   "use_cases": [
+    "how do I pitch my game to a publisher?",
+    "what is a fair publishing deal?",
+    "how does recoup work?"
+   ],
+   "summary": "Outside money buys time and expertise, and is paid for with revenue, control or both. This topic covers deciding whether you need a publisher, what to show, how recoup changes what you earn, and which contract points need attention. It is general information and not legal advice: have a lawyer who knows games read anything before you sign.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "scope-and-production-planning",
+    "launch-and-store-page",
+    "prototyping-and-finding-the-fun",
+    "design-docs-and-specs",
+    "monetization-design"
+   ]
+  },
+  {
+   "id": "qa-and-bug-triage",
+   "path": "process/qa-and-bug-triage.md",
+   "title": "QA and bug triage",
+   "category": "process",
+   "tags": [
+    "qa",
+    "testing",
+    "bugs",
+    "triage",
+    "severity",
+    "priority",
+    "regression",
+    "release"
+   ],
+   "use_cases": [
+    "how do I decide which bugs to fix first?",
+    "how do I write a good bug report?",
+    "how should a small team test its game?"
+   ],
+   "summary": "Quality assurance finds out what state the game is really in, early enough to do something about it. It is different from playtesting, which asks if the game is good. This topic covers bug reports that can be acted on, triage by severity and priority, and a test plan that a small team can keep up.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "playtesting-and-metrics",
+    "scope-and-production-planning",
+    "launch-and-store-page",
+    "emergent-systems-and-immersive-sims",
+    "community-and-post-launch-support"
    ]
   },
   {
@@ -1076,7 +2341,10 @@
     "launch-and-store-page",
     "procedural-generation",
     "playtesting-and-metrics",
-    "lessons-from-released-games"
+    "lessons-from-released-games",
+    "publishers-funding-and-pitching",
+    "qa-and-bug-triage",
+    "engine-choice"
    ]
   },
   {
@@ -1117,6 +2385,37 @@
    ]
   },
   {
+   "id": "live-ops-and-seasons",
+   "path": "progression/live-ops-and-seasons.md",
+   "title": "Live ops, events and seasons",
+   "category": "progression",
+   "tags": [
+    "live-ops",
+    "seasons",
+    "events",
+    "battle-pass",
+    "calendar",
+    "content-cadence",
+    "live-service",
+    "sustainability"
+   ],
+   "use_cases": [
+    "how do I plan events for a live game?",
+    "the team burns out keeping up with content",
+    "should my game have seasons?"
+   ],
+   "summary": "Live ops is everything that changes in a released game on purpose: events, seasons, offers, balance and news. It succeeds through a rhythm that players can rely on and the team can sustain. This topic covers event types, calendars, reuse and measuring results. How to sell is covered in [[monetization-design]].",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "retention-and-session-design",
+    "monetization-design",
+    "game-economy-sources-and-sinks",
+    "community-and-post-launch-support",
+    "ab-testing-and-experiments"
+   ]
+  },
+  {
    "id": "monetization-design",
    "path": "progression/monetization-design.md",
    "title": "Monetization design and current rules",
@@ -1151,7 +2450,9 @@
     "retention-and-session-design",
     "game-balance",
     "launch-and-store-page",
-    "design-review-checklist"
+    "design-review-checklist",
+    "children-and-player-wellbeing",
+    "live-ops-and-seasons"
    ]
   },
   {
@@ -1218,7 +2519,9 @@
     "reward-schedules-and-loot",
     "monetization-design",
     "playtesting-and-metrics",
-    "player-motivation-and-player-types"
+    "player-motivation-and-player-types",
+    "live-ops-and-seasons",
+    "children-and-player-wellbeing"
    ]
   },
   {

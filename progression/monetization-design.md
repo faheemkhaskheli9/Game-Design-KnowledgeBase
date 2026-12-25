@@ -91,7 +91,8 @@ building them into a revenue plan)
 
 **Children's data (United States).** The amended COPPA rule has applied in full since 22 April 2026. If a game is aimed at under-13s,
 sharing a child's data with third parties, for example for targeted ads, needs its own parental consent, separate from
-consent to play. That affects the ad model as much as the shop.
+consent to play. That affects the ad model as much as the shop; see
+[[children-and-player-wellbeing]].
 
 **Redesign example.** A free action game plans a gem currency sold in packs of 500, a 450-gem weapon crate and a pass whose
 rewards vanish after 30 days.
@@ -122,6 +123,8 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - [[game-balance]] - checking whether a paid item is a paid advantage.
 - [[launch-and-store-page]] - launch price, discounts and refunds.
 - [[design-review-checklist]] - the ethics questions to run before building.
+- [[children-and-player-wellbeing]] - designing for young players and avoiding dark patterns.
+- [[live-ops-and-seasons]] - the calendar that the shop depends on.
 
 ## References
 - PEGI, "PEGI expands age rating criteria with interactive risk categories" and "PEGI Updates Age Ratings of Existing Games with Paid Random Items" (2026).

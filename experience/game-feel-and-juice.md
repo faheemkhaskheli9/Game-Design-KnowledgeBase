@@ -108,6 +108,8 @@ Real examples: Celeste (forgiveness windows plus tiny corner-correction so you s
 - [[camera-and-controls]] - input mapping and camera motion that feel builds on.
 - [[flow-and-difficulty-curves]] - input forgiveness changes perceived difficulty more than numeric tuning does.
 - [[playtesting-and-metrics]] - feel is tested by watching hands and faces, not by dashboards.
+- [[platforming-and-movement]] - jump arcs, buffering and forgiveness in detail.
+- [[racing-game-design]] - handling feel at speed.
 
 ## References
 - Steve Swink, "Game Feel: A Game Designer's Guide to Virtual Sensation" (2008); companion site http://www.game-feel.com/
