@@ -71,6 +71,7 @@ Worked case (a semi-realistic 3D action RPG, 2026):
   humans and animals are scarce, so plan budget or a generator pipeline.
 
 ## Related
+- [[realistic-3d-rendering]] - the seven techniques behind a realistic look.
 - [[prototyping-and-finding-the-fun]] - placeholder art is fine while prototyping; cohesion matters once the look is judged.
 
 ## References

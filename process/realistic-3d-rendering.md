@@ -1,0 +1,67 @@
+---
+title: Realistic look in 3D games
+category: process
+tags: [rendering, realism, pbr, normal-map, roughness, soft-shadows, ambient-occlusion, volumetric-fog, bloom, tone-mapping, agx, aces, godot]
+use_cases:
+  - "make the game look realistic"
+  - "the 3D scene looks flat, plastic or like a prototype"
+  - "which rendering features matter most for a realistic outdoor scene"
+  - "choose between AgX and ACES tone mapping"
+status: draft
+last_verified: 2026-12-25
+sources:
+  - https://docs.godotengine.org/en/4.7/tutorials/3d/environment_and_post_processing.html
+  - https://docs.godotengine.org/en/4.7/tutorials/3d/standard_material_3d.html
+  - https://docs.godotengine.org/en/4.7/tutorials/3d/lights_and_shadows.html
+  - https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-2
+  - https://codingquests.io/blog/how-to-make-godot-3d-look-better
+  - https://www.instagram.com/reel/DhVpJ4YObnr/
+---
+
+# Realistic look in 3D games
+
+## Summary
+"Make it realistic" is not one switch. It is a short list of separate techniques, and a scene looks fake when any of them is missing. Use this topic to audit a scene against that list and fix the weakest item first. Materials and light come before post-processing.
+
+## Key concepts
+- **Normal map:** surface detail without geometry. Godot expects the OpenGL (Y+) form.
+- **Roughness map:** decides what shines. Two materials with the same roughness read as the same material.
+- **Soft shadows:** sharp at the contact, softer further away. The sun is about 0.5 degrees wide seen from Earth.
+- **Ambient occlusion:** darkens corners. Screen-space AO only sees what is on screen; the Godot docs prefer baked AO maps where possible.
+- **Volumetric light:** thin fog that catches light shafts.
+- **Emissive bloom:** glow only from values brighter than white.
+- **Tone mapping:** squeezes bright light into the screen's range.
+
+## When to use / scenarios
+- A scene has good models but looks flat or plastic.
+- Before buying new assets: many cheap-looking models only lack surface maps.
+- NOT for a deliberately stylized game; see [[art-style-cohesion]].
+
+## How it works / example
+Audit in this order, comparing the same camera view before and after each step:
+
+1. **Materials.** Every visible surface has normal and roughness maps. Base colour holds no painted light or shadow, stays above roughly 30-50 sRGB for dark materials and below 240 for bright ones. Metal is either on or off.
+2. **Sun and sky.** A low warm sun with cool sky fill gives shape. One 2026 Godot write-up uses a sun about 30 degrees up.
+3. **Indirect light.** SDFGI, reflection probes or baked light, so shade is not one flat colour.
+4. **Shadows.** Sun angular size near 0.5; raise normal bias before plain bias.
+5. **AO, fog, bloom.** Keep each subtle. If a player notices it, it is too strong.
+6. **Tone map and grade last.** Set exposure and white, then a light colour grade.
+
+AgX or ACES: the Godot 4.7 docs say ACES desaturates bright values for a more realistic look, and AgX keeps hues better but is the slowest option. The docs do not name a winner. Compare both on the real scene.
+
+## Trade-offs
+- **Sun shadows are costly.** The same write-up measured them as its largest cost and cut map size, filter quality and distance to pay for the rest.
+- **SDFGI or screen-space only:** SDFGI lights from off-screen objects but is too heavy for low presets. Scale by graphics preset.
+
+## Gotchas
+- Post effects on flat, single-colour materials do not look realistic; they look like a filter.
+- Auditing model files alone misleads when code adds maps at load time. Check what the running game shows.
+- SSAO and SSIL disappear at screen edges and behind objects.
+- Emission lights nearby objects only when global illumination is on.
+
+## Related
+- [[art-style-cohesion]] - realistic light does not hide mixed asset styles.
+- [[game-feel-and-juice]] - bloom and shake as feedback, a different job from realism.
+
+## References
+- Godot 4.7 documentation, Adobe's PBR Guide part 2, and "How to Make Godot 3D Look Better" (2026-10-22); links under `sources`. The last is one author's test on a high-end card, not official advice.
