@@ -553,7 +553,8 @@
     "enemy-and-npc-behaviour",
     "camera-and-controls",
     "game-feel-and-juice",
-    "flow-and-difficulty-curves"
+    "flow-and-difficulty-curves",
+    "companion-stances"
    ]
   },
   {
@@ -581,8 +582,39 @@
    "status": "draft",
    "last_verified": "2026-12-24",
    "related": [
+    "companion-stances",
     "enemy-and-npc-behaviour",
     "settlement-expansion-and-terrain"
+   ]
+  },
+  {
+   "id": "companion-stances",
+   "path": "mechanics/companion-stances.md",
+   "title": "Companion stances and orders",
+   "category": "mechanics",
+   "tags": [
+    "companions",
+    "followers",
+    "pets",
+    "stances",
+    "orders",
+    "ally-ai",
+    "combat",
+    "rts"
+   ],
+   "use_cases": [
+    "my followers run off after every monster and get lost or killed",
+    "players want their companions to attack first, or to never attack",
+    "what stances or orders should a pet, summon or follower have?",
+    "I want an ally to guard one spot"
+   ],
+   "summary": "A stance is a standing rule that tells an allied character when it may start a fight and how far it may go to finish it. It solves the two common complaints about companions: they pull fights the player did not want, or they stand by while the player is hurt.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "companion-followers",
+    "combat-and-encounter-design",
+    "meaningful-choices"
    ]
   },
   {

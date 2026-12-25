@@ -94,6 +94,7 @@ for a in T:
 - [[camera-and-controls]] - an unseen attacker is often a camera problem.
 - [[game-feel-and-juice]] - hit feedback, animation timing and sound make attacks readable and satisfying.
 - [[flow-and-difficulty-curves]] - encounter difficulty should track player skill growth.
+- [[companion-stances]] - allies need rules for when to start a fight and how far to chase.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts", levels on intransitive relationships and combat math: https://gamebalanceconcepts.wordpress.com
