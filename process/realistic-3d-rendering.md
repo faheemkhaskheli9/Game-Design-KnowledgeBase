@@ -21,6 +21,7 @@ sources:
   - https://www.instagram.com/reel/Dg71DbWtb4q/
   - https://documentation.beamng.com/modding/materials/vehicle/common-detail/
   - https://raw.githubusercontent.com/godotengine/godot/4.7-stable/scene/resources/material.cpp
+  - https://80.lv/articles/realistic-environment-look-with-ue4-speedtree
 ---
 
 # Realistic look in 3D games
@@ -65,6 +66,14 @@ Clothes on a shared texture atlas (tested on one Godot 4.7 project, 2026-12-25):
 - Tile the weave as a detail layer instead of raising the atlas resolution. BeamNG's docs recommend a small tiled detail normal for fabric weave.
 - In Godot's StandardMaterial3D the detail layer can tile on UV2 with its own scale, while its mask always reads UV1. The detail texture's alpha sets how much of the base normal it replaces. In a glTF, UV2 can point at the same accessor as UV1, so no mesh data is added.
 - Triplanar mapping is a poor fit for a weave on skinned meshes: the pattern can slide as the body moves.
+
+Cottages from modular building pieces (tested on the same project, 2026-12-25):
+
+- Thatch drawn as boxes reads as planks. Use one thick layer with its grain running down the slope, loose straw tips over it, and hanging straws at the eave and gable edge. The ragged outline does more than the texture. Artists on 80.lv likewise model or card the straw and control its density.
+- One triangle per straw tip keeps it affordable: the small cottage went from about 8,500 to 24,000 triangles, with a far version that keeps a thin fringe.
+- A stone base belongs on ground-floor walls only, so the wall piece must know its level.
+- A wall piece in a snap grid does not know which side is outdoors. Shutters on both faces are always right and need no extra data.
+- Look for one-off features in a scanned texture (a mossy ridge, a stain). They repeat with every tile and show at once on a large roof.
 
 ## Trade-offs
 - **Sun shadows are costly.** The same write-up measured them as its largest cost and cut map size, filter quality and distance to pay for the rest.
