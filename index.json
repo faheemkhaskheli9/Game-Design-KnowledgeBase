@@ -1006,7 +1006,8 @@
     "retention-and-session-design",
     "onboarding-and-tutorials",
     "game-balance",
-    "design-review-checklist"
+    "design-review-checklist",
+    "lessons-from-released-games"
    ]
   },
   {
@@ -1074,7 +1075,8 @@
     "prototyping-and-finding-the-fun",
     "launch-and-store-page",
     "procedural-generation",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "lessons-from-released-games"
    ]
   },
   {
@@ -1312,7 +1314,41 @@
     "scenario-chooser",
     "core-gameplay-loop",
     "prototyping-and-finding-the-fun",
-    "design-review-checklist"
+    "design-review-checklist",
+    "lessons-from-released-games"
+   ]
+  },
+  {
+   "id": "lessons-from-released-games",
+   "path": "scenarios/lessons-from-released-games.md",
+   "title": "Lessons from released games",
+   "category": "scenarios",
+   "tags": [
+    "postmortem",
+    "case-study",
+    "lessons",
+    "examples",
+    "feedback",
+    "early-access",
+    "scope",
+    "playtesting"
+   ],
+   "use_cases": [
+    "what went wrong in other games, and what can I learn from it?",
+    "real examples of design decisions that worked or failed",
+    "players are angry about a balance patch or a change",
+    "players ask for a feature that does not fit the game",
+    "should I release in early access?"
+   ],
+   "summary": "What developers of released games said worked, failed or surprised them, taken from postmortems and interviews. Each entry gives what happened, the lesson, and the topic that explains the principle. Use it to find a real example close to your own decision before you commit to it.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "playtesting-and-metrics",
+    "scope-and-production-planning",
+    "game-balance",
+    "scenario-chooser",
+    "genre-guide"
    ]
   },
   {
@@ -1338,6 +1374,7 @@
    "last_verified": "2026-12-24",
    "related": [
     "genre-guide",
+    "lessons-from-released-games",
     "design-review-checklist",
     "what-makes-a-game-fun",
     "playtesting-and-metrics"

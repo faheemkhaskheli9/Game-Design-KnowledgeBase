@@ -68,3 +68,7 @@ Terms used across the base, each linked to the topic that explains it.
 - **Save scumming** - reloading until a random result goes well. [[saving-checkpoints-and-failure]]
 - **Encumbrance** - a weight limit that slows or stops a character carrying too much. [[crafting-and-inventory]]
 - **Money loop** - buying, converting and selling for endless profit. [[crafting-and-inventory]]
+- **Postmortem** - a team's written review of what went right and wrong in a finished project. [[lessons-from-released-games]]
+- **Design pillar** - a rule about what the game is, used to accept or reject ideas. [[lessons-from-released-games]]
+- **Early access** - selling an unfinished game and building the rest with player feedback. [[lessons-from-released-games]]
+- **Survivorship bias** - learning only from the cases that lasted long enough to be seen. [[lessons-from-released-games]]

@@ -119,6 +119,7 @@ cut; the team judged that an earlier cut would have left more time for polish.
 - [[launch-and-store-page]] - work that has to be in the plan from the start.
 - [[procedural-generation]] - when generated content does and does not save time.
 - [[playtesting-and-metrics]] - evidence for what to cut.
+- [[lessons-from-released-games]] - real cuts, and projects that grew too far.
 
 ## References
 - Politowski, Petrillo, Ullmann, Guéhéneuc, "Game industry problems: An extensive analysis of the gray literature" (200 postmortems): https://arxiv.org/abs/2009.02440
