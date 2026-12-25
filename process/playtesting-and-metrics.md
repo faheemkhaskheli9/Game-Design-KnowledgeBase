@@ -133,6 +133,7 @@ gave up. The diagnosis is a readability problem, and more health makes it worse.
 - [[onboarding-and-tutorials]] - the funnel step that most often leaks players.
 - [[game-balance]] - telemetry as input for balance tuning.
 - [[design-review-checklist]] - a review pass to run before and after tests.
+- [[lessons-from-released-games]] - teams that tested too late, and what it cost.
 
 ## References
 - Tracy Fullerton, *Game Design Workshop* (chapters on playtesting methods):

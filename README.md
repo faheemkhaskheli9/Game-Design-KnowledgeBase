@@ -15,6 +15,7 @@ generative AI, playtesting, scope planning and launch.
 - `scenarios/scenario-chooser.md` - start here with a symptom ("players quit early").
 - `scenarios/genre-guide.md` - start here with a genre.
 - `scenarios/design-review-checklist.md` - review a design or feature.
+- `scenarios/lessons-from-released-games.md` - real examples of what worked and failed.
 - `glossary.md` - terms, each linked to the topic that explains it.
 - `AGENTS.md` - how agents consult and extend the base.
 
