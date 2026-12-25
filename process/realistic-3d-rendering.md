@@ -16,6 +16,9 @@ sources:
   - https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-2
   - https://codingquests.io/blog/how-to-make-godot-3d-look-better
   - https://www.instagram.com/reel/DhVpJ4YObnr/
+  - https://forums.unrealengine.com/t/trim-sheets-vs-tileable-materials/135221
+  - https://docs.godotengine.org/en/4.7/tutorials/3d/occlusion_culling.html
+  - https://www.instagram.com/reel/Dg71DbWtb4q/
 ---
 
 # Realistic look in 3D games
@@ -48,6 +51,11 @@ Audit in this order, comparing the same camera view before and after each step:
 6. **Tone map and grade last.** Set exposure and white, then a light colour grade.
 
 AgX or ACES: the Godot 4.7 docs say ACES desaturates bright values for a more realistic look, and AgX keeps hues better but is the slowest option. The docs do not name a winner. Compare both on the real scene.
+
+Two ways to afford the detail:
+
+- **Trim sheets.** One texture holds strips (edges, mouldings, carved bands) that tile along one axis; each piece's UVs sit on the strip it needs. Plain walls, floors and beams stay on ordinary tiling textures. Two posters on the Unreal forum (2019) would use a plain tiling material for a wooden beam and make a sheet only when carvings or worked detail need one.
+- **Skip what hills hide.** Grass behind a ridge is still drawn unless something culls it. One Three.js author tests every blade against the terrain horizon in a compute pass and reports over 300,000 blades skipped in a hilly scene, and no gain on flat ground. Godot's built-in route is occlusion culling with the terrain as an occluder; it runs on the CPU and tests an object's whole bounding box, so grass must be split into tiles.
 
 ## Trade-offs
 - **Sun shadows are costly.** The same write-up measured them as its largest cost and cut map size, filter quality and distance to pay for the rest.
