@@ -86,6 +86,7 @@ would describe to a friend. If only one is true, fold it into another value.
 - [[settlement-expansion-and-terrain]] - growth on real maps.
 - [[systemic-design]] - systems that surprise in action games.
 - [[hud-and-menu-ux]] - overlays, alerts and dense screens.
+- [[cozy-and-life-sim-games]] - farms, shops and villages without pressure.
 
 ## References
 - "What developers need to know about making a management simulator" (Game Developer): https://gamedeveloper.com/design/what-developers-need-to-know-about-making-a-management-simulator

@@ -125,6 +125,7 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - [[design-review-checklist]] - the ethics questions to run before building.
 - [[children-and-player-wellbeing]] - designing for young players and avoiding dark patterns.
 - [[live-service-and-seasons]] - whether ongoing spending can pay for ongoing updates.
+- [[pricing-and-regional-prices]] - what a paid game should cost.
 
 ## References
 - PEGI, "PEGI expands age rating criteria with interactive risk categories" and "PEGI Updates Age Ratings of Existing Games with Paid Random Items" (2026).

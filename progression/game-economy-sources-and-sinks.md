@@ -90,6 +90,7 @@ With a proportional sink, average wealth converges toward income divided by spen
 - [[feedback-loops-and-snowballing]] - rich-get-richer dynamics in an economy are a feedback loop.
 - [[monetization-design]] - what the premium currency may buy, and how to show its price.
 - [[game-balance]] - economy tuning is balance work at the systemic level.
+- [[idle-and-incremental-games]] - an economy that is the whole game.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts" (economy and resource sessions): https://gamebalanceconcepts.wordpress.com/

@@ -129,6 +129,7 @@ sight ("weak to fire" beside a fire bomb). Players hoard when they cannot tell w
 - [[settlement-expansion-and-terrain]] - materials and buildings at village scale.
 - [[core-gameplay-loop]] - where gathering and making fit.
 - [[survival-game-design]] - what crafting is for when the world wants the player dead.
+- [[cozy-and-life-sim-games]] - gathering and making as a calm activity.
 
 ## References
 - April Grow, Melanie Dickinson, Johnathan Pagnutti, Noah Wardrip-Fruin, Michael Mateas, "Crafting in Games", Digital Humanities Quarterly 11.4 (2017), covering 64 systems in 47 games.

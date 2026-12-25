@@ -9,7 +9,8 @@ progression, rewards and loot, economies, monetization and its rules, retention
 onboarding, level design, narrative, multiplayer, prototyping, design specs,
 generative AI, playtesting, scope planning and launch. Genre guides cover
 platformers, melee and fighting games, shooters, bosses, stealth, horror,
-roguelikes, deckbuilders, strategy, tower defence, survival, management, racing,
+roguelikes, metroidvanias, RPG builds, cozy and idle games, deckbuilders, strategy,
+tower defence, survival, management, racing,
 rhythm, open worlds, immersive sims, VR, mobile, educational and board games.
 Around the game itself: co-op, matchmaking, player safety, children's wellbeing,
 cheating, esports, modding, live operations, localisation, player research, A/B

@@ -94,6 +94,11 @@ A router from symptoms (playtest complaints, metrics, design goals) to the topic
 | The open world feels empty, or is a checklist of map icons | [[open-world-and-exploration]], [[level-design-and-pacing]], [[quests-and-objectives]] |
 | Features do not affect each other; players want to solve problems their own way | [[systemic-design]], [[meaningful-choices]], [[puzzle-design]] |
 | Stealth feels unfair, or is trial and error | [[stealth-design]], [[enemy-and-npc-behaviour]], [[saving-checkpoints-and-failure]] |
+| Cozy or farming game feels like chores, or has nothing to do | [[cozy-and-life-sim-games]], [[management-and-simulation-games]], [[retention-and-session-design]] |
+| Idle game stalls, or prestige and offline progress feel wrong | [[idle-and-incremental-games]], [[progression-systems]], [[game-economy-sources-and-sinks]] |
+| Everyone uses the same build, or fears spending a skill point | [[rpg-stats-and-character-builds]], [[game-balance]], [[meaningful-choices]] |
+| Players get lost, hate backtracking, or get stuck without an ability | [[metroidvania-design]], [[level-design-and-pacing]] |
+| How much should the game cost, and what about other countries | [[pricing-and-regional-prices]], [[launch-and-store-page]] |
 | Know the genre, want its loop and known traps | [[genre-guide]], [[core-gameplay-loop]] |
 | Gamifying a non-game app (learning, fitness, finance) | [[player-motivation-and-player-types]], [[progression-systems]], [[reward-schedules-and-loot]], [[educational-and-serious-games]] |
 | Want real examples of what worked or failed in other games | [[lessons-from-released-games]], [[genre-guide]] |

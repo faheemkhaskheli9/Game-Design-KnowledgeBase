@@ -106,6 +106,7 @@ Patch strategy:
 - [[matchmaking-and-ranking]] - fair opponents as well as fair rules.
 - [[tower-defence-design]] - costing towers against waves.
 - [[tabletop-and-board-game-design]] - balancing by hand and by playtest.
+- [[rpg-stats-and-character-builds]] - formulas and dominant builds.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts" (course), especially on cost curves, intransitive mechanics and dominant strategies: https://gamebalanceconcepts.wordpress.com

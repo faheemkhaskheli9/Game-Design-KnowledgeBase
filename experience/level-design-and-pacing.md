@@ -90,6 +90,7 @@ Open-world density: a common heuristic is to ensure the player always sees somet
 - [[narrative-and-player-agency]] - environmental storytelling lives in the same spaces.
 - [[open-world-and-exploration]] - the same ideas at the scale of a whole map.
 - [[stealth-design]] - safe spots and routes past guards.
+- [[metroidvania-design]] - one connected world with ability gates.
 
 ## References
 - Mark Brown (Game Maker's Toolkit), "Super Mario 3D World's 4 Step Level Design": https://www.youtube.com/watch?v=dBmIkEvEBtA
