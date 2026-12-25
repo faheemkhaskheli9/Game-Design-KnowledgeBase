@@ -138,6 +138,7 @@ what is an accident.
 - [[accessibility-design]] - subtitles and font size serve both goals.
 - [[scope-and-production-planning]] - each language is a cost that repeats with every patch.
 - [[narrative-and-player-agency]] - branching text multiplies the words to translate.
+- [[pricing-and-regional-prices]] - prices for the same regions.
 
 ## References
 - Steamworks documentation, "Localization" and "Supported languages" (platform facts change; check them before release).

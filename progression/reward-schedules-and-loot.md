@@ -93,6 +93,7 @@ Variable-ratio rewards sold for money are loot boxes. Zendle and Cairns (2018, P
 - [[retention-and-session-design]] - reward timing shapes sessions and return habits.
 - [[monetization-design]] - selling content fairly, and current loot box rules.
 - [[player-motivation-and-player-types]] - collectors and achievers respond differently to loot.
+- [[rpg-stats-and-character-builds]] - what the loot is for.
 
 ## References
 - Reinforcement schedules overview: https://en.wikipedia.org/wiki/Reinforcement

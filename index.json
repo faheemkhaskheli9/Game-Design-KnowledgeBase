@@ -436,7 +436,8 @@
     "saving-checkpoints-and-failure",
     "narrative-and-player-agency",
     "open-world-and-exploration",
-    "stealth-design"
+    "stealth-design",
+    "metroidvania-design"
    ]
   },
   {
@@ -651,7 +652,8 @@
     "procedural-generation",
     "player-motivation-and-player-types",
     "camera-and-controls",
-    "systemic-design"
+    "systemic-design",
+    "metroidvania-design"
    ]
   },
   {
@@ -1112,6 +1114,41 @@
    ]
   },
   {
+   "id": "cozy-and-life-sim-games",
+   "path": "mechanics/cozy-and-life-sim-games.md",
+   "title": "Cozy and life-sim games",
+   "category": "mechanics",
+   "tags": [
+    "cozy",
+    "life-sim",
+    "farming",
+    "relaxing",
+    "low-pressure",
+    "decoration",
+    "villagers",
+    "routine",
+    "safety"
+   ],
+   "use_cases": [
+    "make a cozy game that is relaxing but not boring",
+    "design a farming or life sim game",
+    "my cozy game feels like a list of chores",
+    "should a relaxing game have timers, energy or failure?"
+   ],
+   "summary": "A cozy game gives the player a feeling of safety, abundance and softness. That feeling is easy to break: one timer, one pushy pop-up or one lost item can do it. Cozy does not mean empty. Players still need goals, choices and visible results, but they set the pace.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "management-and-simulation-games",
+    "crafting-and-inventory",
+    "player-motivation-and-player-types",
+    "retention-and-session-design",
+    "quests-and-objectives",
+    "monetization-design",
+    "art-style-cohesion"
+   ]
+  },
+  {
    "id": "crafting-and-inventory",
    "path": "mechanics/crafting-and-inventory.md",
    "title": "Crafting and inventory",
@@ -1143,7 +1180,8 @@
     "meaningful-choices",
     "settlement-expansion-and-terrain",
     "core-gameplay-loop",
-    "survival-game-design"
+    "survival-game-design",
+    "cozy-and-life-sim-games"
    ]
   },
   {
@@ -1283,7 +1321,42 @@
     "game-economy-sources-and-sinks",
     "matchmaking-and-ranking",
     "tower-defence-design",
-    "tabletop-and-board-game-design"
+    "tabletop-and-board-game-design",
+    "rpg-stats-and-character-builds"
+   ]
+  },
+  {
+   "id": "idle-and-incremental-games",
+   "path": "mechanics/idle-and-incremental-games.md",
+   "title": "Idle and incremental games",
+   "category": "mechanics",
+   "tags": [
+    "idle",
+    "incremental",
+    "clicker",
+    "prestige",
+    "offline-progress",
+    "exponential",
+    "generators",
+    "big-numbers"
+   ],
+   "use_cases": [
+    "design an idle or clicker game",
+    "how fast should costs grow in an incremental game?",
+    "when and how should prestige reset the player?",
+    "how should offline progress work?"
+   ],
+   "summary": "An idle game is about choosing what to grow next while the numbers climb on their own. Costs grow faster than income, so progress slows, and a new layer or a reset (prestige) speeds it up again. The design work is to put a fresh decision at each slow point, not only a longer wait.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "progression-systems",
+    "game-economy-sources-and-sinks",
+    "retention-and-session-design",
+    "mobile-and-touch-design",
+    "probability-and-game-math",
+    "feedback-loops-and-snowballing",
+    "monetization-design"
    ]
   },
   {
@@ -1314,7 +1387,8 @@
     "game-economy-sources-and-sinks",
     "settlement-expansion-and-terrain",
     "systemic-design",
-    "hud-and-menu-ux"
+    "hud-and-menu-ux",
+    "cozy-and-life-sim-games"
    ]
   },
   {
@@ -1349,7 +1423,8 @@
     "core-gameplay-loop",
     "playtesting-and-metrics",
     "systemic-design",
-    "deckbuilders-and-card-games"
+    "deckbuilders-and-card-games",
+    "rpg-stats-and-character-builds"
    ]
   },
   {
@@ -1386,6 +1461,40 @@
    ]
   },
   {
+   "id": "metroidvania-design",
+   "path": "mechanics/metroidvania-design.md",
+   "title": "Metroidvania design",
+   "category": "mechanics",
+   "tags": [
+    "metroidvania",
+    "ability-gating",
+    "backtracking",
+    "interconnected-map",
+    "exploration",
+    "softlock",
+    "shortcuts",
+    "lock-and-key"
+   ],
+   "use_cases": [
+    "design a metroidvania map",
+    "players get lost or hate backtracking",
+    "how do I gate areas with abilities?",
+    "check that the player cannot get stuck without a needed ability"
+   ],
+   "summary": "A metroidvania is one connected world that opens up as the player gains abilities. The joy is remembering a blocked path and coming back with the answer. It works when locks are memorable, abilities are useful everywhere, and the way back is short or has changed.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "level-design-and-pacing",
+    "platforming-and-movement",
+    "open-world-and-exploration",
+    "boss-design",
+    "puzzle-design",
+    "saving-checkpoints-and-failure",
+    "scope-and-production-planning"
+   ]
+  },
+  {
    "id": "platforming-and-movement",
    "path": "mechanics/platforming-and-movement.md",
    "title": "Platforming and movement",
@@ -1413,7 +1522,8 @@
     "camera-and-controls",
     "level-design-and-pacing",
     "flow-and-difficulty-curves",
-    "accessibility-design"
+    "accessibility-design",
+    "metroidvania-design"
    ]
   },
   {
@@ -2185,7 +2295,8 @@
     "generative-ai-in-games",
     "playtesting-and-metrics",
     "community-and-post-launch-support",
-    "localization"
+    "localization",
+    "pricing-and-regional-prices"
    ]
   },
   {
@@ -2218,7 +2329,8 @@
     "hud-and-menu-ux",
     "accessibility-design",
     "scope-and-production-planning",
-    "narrative-and-player-agency"
+    "narrative-and-player-agency",
+    "pricing-and-regional-prices"
    ]
   },
   {
@@ -2285,6 +2397,40 @@
     "player-research-methods",
     "ab-testing-and-experiments",
     "qa-and-bug-triage"
+   ]
+  },
+  {
+   "id": "pricing-and-regional-prices",
+   "path": "process/pricing-and-regional-prices.md",
+   "title": "Pricing and regional prices",
+   "category": "process",
+   "tags": [
+    "pricing",
+    "price",
+    "regional-pricing",
+    "currency",
+    "discount",
+    "steam",
+    "revenue",
+    "launch-price",
+    "sales"
+   ],
+   "use_cases": [
+    "how much should my game cost?",
+    "set regional prices on Steam",
+    "can I raise or lower the price after launch?",
+    "how many copies must I sell to break even?"
+   ],
+   "summary": "Choose the price by looking at recent, similar games, then check that the money left after the store, tax and refunds can pay for the work. Set each region on purpose, because a straight currency conversion is too expensive in many countries. Plan the discounts together with the launch price, since store rules limit later changes.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "launch-and-store-page",
+    "monetization-design",
+    "scope-and-production-planning",
+    "publishers-funding-and-pitching",
+    "localization",
+    "community-and-post-launch-support"
    ]
   },
   {
@@ -2459,7 +2605,8 @@
     "retention-and-session-design",
     "feedback-loops-and-snowballing",
     "monetization-design",
-    "game-balance"
+    "game-balance",
+    "idle-and-incremental-games"
    ]
   },
   {
@@ -2534,7 +2681,8 @@
     "launch-and-store-page",
     "design-review-checklist",
     "children-and-player-wellbeing",
-    "live-service-and-seasons"
+    "live-service-and-seasons",
+    "pricing-and-regional-prices"
    ]
   },
   {
@@ -2567,7 +2715,9 @@
     "game-economy-sources-and-sinks",
     "reward-schedules-and-loot",
     "retention-and-session-design",
-    "game-balance"
+    "game-balance",
+    "rpg-stats-and-character-builds",
+    "idle-and-incremental-games"
    ]
   },
   {
@@ -2603,7 +2753,8 @@
     "playtesting-and-metrics",
     "player-motivation-and-player-types",
     "live-service-and-seasons",
-    "children-and-player-wellbeing"
+    "children-and-player-wellbeing",
+    "idle-and-incremental-games"
    ]
   },
   {
@@ -2638,7 +2789,44 @@
     "game-economy-sources-and-sinks",
     "retention-and-session-design",
     "monetization-design",
-    "player-motivation-and-player-types"
+    "player-motivation-and-player-types",
+    "rpg-stats-and-character-builds"
+   ]
+  },
+  {
+   "id": "rpg-stats-and-character-builds",
+   "path": "progression/rpg-stats-and-character-builds.md",
+   "title": "RPG stats and character builds",
+   "category": "progression",
+   "tags": [
+    "rpg",
+    "stats",
+    "attributes",
+    "builds",
+    "skill-tree",
+    "respec",
+    "armor",
+    "damage-formula",
+    "soft-cap",
+    "classes"
+   ],
+   "use_cases": [
+    "design character stats and damage formulas for an RPG",
+    "everyone picks the same build",
+    "should players be able to respec?",
+    "design a skill tree with real choices"
+   ],
+   "summary": "A build is a set of choices that changes how a character plays. Good stats are few, clear and different from each other, and the formula behind them stays predictable at every level. Players experiment only when a wrong choice can be undone at a fair price.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "progression-systems",
+    "meaningful-choices",
+    "game-balance",
+    "reward-schedules-and-loot",
+    "combat-and-encounter-design",
+    "probability-and-game-math",
+    "onboarding-and-tutorials"
    ]
   },
   {

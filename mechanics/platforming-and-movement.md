@@ -82,6 +82,7 @@ should cut the rise, so that one button gives short and long hops.
 - [[level-design-and-pacing]] - arranging the challenges once the metrics are fixed.
 - [[flow-and-difficulty-curves]] - ordering jumps from safe to demanding.
 - [[accessibility-design]] - assists that go beyond hidden forgiveness.
+- [[metroidvania-design]] - abilities that open the map.
 
 ## References
 - Maddy Thorson, "Celeste & Forgiveness": https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html

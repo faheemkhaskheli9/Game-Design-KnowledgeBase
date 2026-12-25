@@ -84,6 +84,8 @@ Run it and read the shape: linear reaches level 60 in about 6 hours, while polyn
 - [[reward-schedules-and-loot]] - the reward cadence layered over the progression ladder.
 - [[retention-and-session-design]] - how progression pacing translates into session and return behavior.
 - [[game-balance]] - curves and scaling live or die by balance testing.
+- [[rpg-stats-and-character-builds]] - attributes, skill trees, respec and damage formulas.
+- [[idle-and-incremental-games]] - exponential costs and prestige resets.
 
 ## References
 - Ian Schreiber, "Game Balance Concepts" (progression and XP curve sessions): https://gamebalanceconcepts.wordpress.com/

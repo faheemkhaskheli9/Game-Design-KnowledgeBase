@@ -92,6 +92,7 @@ Costs are stored as negatives so that higher is always better. Dagger is flagged
 - [[playtesting-and-metrics]] - pick rates and win rates reveal which options are dead or dominant.
 - [[systemic-design]] - rules that let players invent their own options.
 - [[deckbuilders-and-card-games]] - drafting as a chain of choices.
+- [[rpg-stats-and-character-builds]] - build choices that change play.
 
 ## References
 - Sid Meier, "Interesting Decisions", GDC 2012: https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions

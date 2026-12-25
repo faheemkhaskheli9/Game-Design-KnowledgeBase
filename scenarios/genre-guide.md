@@ -31,13 +31,14 @@ genre you are working in. The entries are design judgement drawn from the linked
 | Genre | Must be right first | Common trap | Read, in order |
 |---|---|---|---|
 | Platformer | Movement on an empty screen | Difficulty from unseen hazards | [[platforming-and-movement]], [[game-feel-and-juice]], [[camera-and-controls]], [[level-design-and-pacing]] |
+| Metroidvania | Abilities that are fun to move and fight with | Locks nobody remembers, long empty walks back | [[metroidvania-design]], [[platforming-and-movement]], [[level-design-and-pacing]], [[boss-design]] |
 | Action / hack and slash | One fight against one enemy | Enemies as health bars | [[melee-combat-and-frame-data]], [[boss-design]], [[combat-and-encounter-design]], [[enemy-and-npc-behaviour]], [[game-feel-and-juice]] |
 | Shooter, competitive | Weapon feel and fair maps | Balancing only for experts | [[shooter-design]], [[matchmaking-and-ranking]], [[game-balance]], [[multiplayer-and-social-play]], [[game-feel-and-juice]] |
 | Roguelike / roguelite | A run that is fun without unlocks | Meta-upgrades replace skill | [[roguelike-design]], [[randomness-and-luck]], [[procedural-generation]], [[meaningful-choices]], [[progression-systems]] |
 | Deckbuilder / card | Interesting turns with starter cards | One combination beats everything | [[deckbuilders-and-card-games]], [[meaningful-choices]], [[game-balance]], [[randomness-and-luck]] |
-| RPG | A build choice that changes play | Numbers grow, decisions do not | [[progression-systems]], [[combat-and-encounter-design]], [[narrative-and-player-agency]] |
+| RPG | A build choice that changes play | Numbers grow, decisions do not | [[rpg-stats-and-character-builds]], [[progression-systems]], [[combat-and-encounter-design]], [[narrative-and-player-agency]] |
 | Creature battler | Type matchups with real switches | Favourite team solves everything | [[combat-and-encounter-design]], [[game-balance]], [[progression-systems]] |
-| Looter / ARPG | Killing things before any loot drops | Loot as inventory work | [[reward-schedules-and-loot]], [[game-economy-sources-and-sinks]], [[game-feel-and-juice]] |
+| Looter / ARPG | Killing things before any loot drops | Loot as inventory work | [[reward-schedules-and-loot]], [[rpg-stats-and-character-builds]], [[game-economy-sources-and-sinks]], [[game-feel-and-juice]] |
 | Strategy / 4X | A tense first twenty turns | Decided early, played for hours | [[strategy-and-4x-design]], [[feedback-loops-and-snowballing]], [[meaningful-choices]], [[game-balance]] |
 | City or colony builder | A visible problem that growth creates | Stable city, nothing left to do | [[management-and-simulation-games]], [[feedback-loops-and-snowballing]], [[game-economy-sources-and-sinks]], [[settlement-expansion-and-terrain]] |
 | Survival / crafting | The first night | Meters as chores, no mid-game | [[survival-game-design]], [[core-gameplay-loop]], [[progression-systems]], [[game-economy-sources-and-sinks]] |
@@ -47,7 +48,8 @@ genre you are working in. The entries are design judgement drawn from the linked
 | Horror | Dread before the threat appears | Repeated scares become routine | [[horror-design]], [[audio-and-music-design]], [[level-design-and-pacing]], [[camera-and-controls]] |
 | Racing | Steering feel at speed | Obvious rubber-banding | [[racing-game-design]], [[game-feel-and-juice]], [[feedback-loops-and-snowballing]], [[camera-and-controls]] |
 | Party / casual multiplayer | Fun while losing | Experts dominate the room | [[cooperative-game-design]], [[feedback-loops-and-snowballing]], [[multiplayer-and-social-play]], [[onboarding-and-tutorials]] |
-| Idle / incremental | A new decision at each plateau | Waiting with a shop attached | [[progression-systems]], [[game-economy-sources-and-sinks]], [[retention-and-session-design]] |
+| Idle / incremental | A new decision at each plateau | Waiting with a shop attached | [[idle-and-incremental-games]], [[progression-systems]], [[game-economy-sources-and-sinks]], [[retention-and-session-design]] |
+| Cozy / life sim | A calm activity that is nice to repeat | Chores and timers under soft art | [[cozy-and-life-sim-games]], [[crafting-and-inventory]], [[quests-and-objectives]] |
 | Mobile free-to-play | A complete, satisfying short session | Monetizing friction | [[mobile-and-touch-design]], [[live-service-and-seasons]], [[retention-and-session-design]], [[monetization-design]], [[onboarding-and-tutorials]] |
 | Open world | One good thing to do between two places | Map full of identical icons | [[open-world-and-exploration]], [[level-design-and-pacing]], [[player-motivation-and-player-types]], [[procedural-generation]] |
 | Fighting | Two characters with a real mind game | Long combos the loser only watches | [[melee-combat-and-frame-data]], [[game-balance]], [[matchmaking-and-ranking]] |
