@@ -25,7 +25,7 @@
    ],
    "summary": "Accessibility is removing demands that stop people from playing and that the game does not need. A demand that is the point of the game (timing in a rhythm game) can stay, with options around it; a demand that is an accident (tiny text, fixed controls) should go. Most high-value fixes are cheap if planned before UI, input and audio are built, and expensive after.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "related": [
     "hud-and-menu-ux",
     "camera-and-controls",
@@ -969,7 +969,7 @@
    ],
    "summary": "A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds. This topic covers the store page, demo, festival, date and first weeks, using Steam as the worked example. Store rules change often: the dated table below was checked in December 2026.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "related": [
     "scope-and-production-planning",
     "onboarding-and-tutorials",
@@ -1144,7 +1144,7 @@
    ],
    "summary": "Monetization is a design system: what you sell shapes the loop, the economy and how much players trust you. This topic covers choosing a model, deciding what money may buy, and the rules on paid randomness, premium currency and return pressure as of December 2026. The rules move fast and this is design guidance, not legal advice: re-check the table before release.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "related": [
     "reward-schedules-and-loot",
     "game-economy-sources-and-sinks",

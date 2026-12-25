@@ -8,7 +8,7 @@ use_cases:
   - "subtitles, remapping, colour-blind modes and text size"
   - "do accessibility laws or store tags apply to my game?"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-25
 review_days: 180
 sources:
   - https://learn.microsoft.com/en-us/gaming/accessibility/guidelines
@@ -83,7 +83,8 @@ for m in moments:
 - The Accessible Games Initiative tags (run by the ESA) are 24 shared labels in auditory, gameplay, input and visual groups.
   Platforms and publishers show them on product pages. Each has criteria; claim only what passes.
 - The European Accessibility Act has applied since 28 June 2025. By industry-group and law-firm readings, games as such are
-  not directly covered, but player chat and online purchase flows can be. Get advice if you ship either in the EU.
+  not directly covered, but player chat and online purchase flows can be. Micro-enterprises are exempt for
+  services. Get advice if you ship either in the EU.
 
 ## Trade-offs
 - **Design intent vs reach**: keep the essential challenge and state it; make everything around it adjustable. *Celeste* recommends its default and still offers assists.

@@ -8,7 +8,7 @@ use_cases:
   - "check what age rating or law a monetization feature triggers"
   - "players call the game pay to win"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-25
 review_days: 90
 sources:
   - https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
@@ -22,6 +22,10 @@ sources:
   - https://www.classification.gov.au/about-us/media-and-news/news/new-classifications-for-gambling-content-video-games
   - https://www.raadvanstate.nl/actueel/nieuws/@130206/dwangsom-onterecht-opgelegd-loot-boxes/
   - https://support.google.com/googleplay/android-developer/answer/16954621
+  - https://www.esrb.org/ratings-guide/in-game-purchases
+  - https://store.epicgames.com/distribution/revenue-programs/revenue-share
+  - https://www.apple.com/uk/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/
+  - https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule
 ---
 
 # Monetization design and current rules
@@ -64,19 +68,30 @@ pressure as of December 2026. The rules move fast and this is design guidance, n
 | Where | Status | What it means for design |
 |---|---|---|
 | PEGI (Europe) | In force for games submitted from June 2026. Since October 2026 PEGI is also re-rating some existing digital-only games | Paid random items: PEGI 16, or 18 for social casino games; existing games rated 3, 7 or 12 that have them move to 16. Time- or quantity-limited offers: PEGI 12, or 7 if spending is off by default. Daily quests and streaks: PEGI 7, or 12 if players lose something by not returning. NFT trading, or chat with no block, mute or moderation: PEGI 18 |
+| ESRB (North America) | In March 2026 the ESRB said it would not follow PEGI's change | Paid random items do not raise the age category by themselves; they add the notice "In-Game Purchases (Includes Random Items)". One game can carry very different ratings on two continents |
 | EU consumer authorities | Key principles, March 2025; not binding, but they show how existing law is read. In 2026 the authorities opened coordinated action against nine game companies | Show the real-money price; do not hide cost behind several currencies; do not force buying unwanted currency; respect withdrawal rights; protect children |
 | EU Digital Fairness Act | **Proposal only**, COM(2026) 1100, 11 November 2026 | For minors: no paid random items (Art. 15), no pay-to-win or pay-to-progress (Art. 16), paid currency off by default (Art. 14). For everyone: odds shown and a way to switch paid random items off. Adults can switch off addictive features (Art. 17). May change in Parliament and Council |
 | EU KIDS Act | **Proposal only**, COM(2026) 681, 17 September 2026 | Would keep minors away from loot boxes and similar items, and add age recommendations and parental controls for online games. May change |
 | Belgium | Regulator position since 2018; enforcement has proved difficult | Paid loot boxes are treated as gambling. A January 2024 regulator workshop did not favour a general ban, so check the current position before release |
 | Netherlands | Council of State, 9 March 2022 | The penalty against EA over FIFA packs was overturned: the packs were part of a wider game of skill |
-| Brazil | Law 15.211/2025, Art. 20, in force since 17 March 2026 | Loot boxes prohibited in games aimed at, or likely to be used by, minors. Decree 12.880/2026 requires age checks, unless loot boxes are absent or restricted by default |
+| Brazil | Law 15.211/2025, Art. 20, in force since 17 March 2026 | Loot boxes prohibited in games aimed at, or likely to be used by, minors. Decree 12.880/2026 requires age checks, unless loot boxes are absent or restricted by default. Law-firm readings expect formal enforcement by the data authority from January 2027 |
 | Australia | Since 22 September 2024 | Paid chance-based purchases: at least M. Simulated gambling: R 18+ |
 | United States | FTC settlement with the Genshin Impact publisher, January 2025 ($20 million) | One company's order, but a clear signal: disclose odds and exchange rates; no loot box sales to under-16s without parental consent; if loot boxes sell for virtual currency, also offer a direct real-money price |
 
-**App stores.** Commission and external-payment rules are changing too. Since 30 June 2026 Google Play charges lower fees
-in the US, EEA and UK (10% on the first $1 million and on subscriptions, about 20% on new installs, plus 5% if Play billing is
-used); the rest of the world follows by 30 September 2027. The US Supreme Court has taken Apple v. Epic, on external-link
-fees; argument is set for 11 January 2027. Read the current store terms before building a web shop into the revenue plan.
+**Store fees and payment rules, December 2026** (the most volatile part of this page: read the store's current terms before
+building them into a revenue plan)
+
+| Store | Standard terms | Watch |
+|---|---|---|
+| Steam | 30% to $10 million of a game's revenue, 25% from there to $50 million, 20% above; in place since October 2018 | Counted per game, so most games only ever see 30% |
+| Epic Games Store | 0% on the first $1 million a product earns each year, then 12%. Six months of exclusivity can be traded for 0% | The yearly allowance resets on 1 January |
+| Google Play | Since 30 June 2026 in the US, EEA and UK: 10% on the first $1 million and on subscriptions, about 20% on new installs, plus 5% if Play billing is used | Australia followed on 30 September 2026; Korea and Japan are due by 31 December 2026 and the rest by 30 September 2027 |
+| Apple, EU | From 1 October 2026 a 5% Core Technology Commission on sales outside the App Store replaces the per-install fee. Press reports put App Store sales with Apple's own payment at 26%, or 15% for small businesses | The rates depend on which terms you signed |
+| Apple, US | Links to outside payment are allowed and carry no commission for now | The Supreme Court hears Apple v. Epic on 11 January 2027; a commission may return |
+
+**Children's data (United States).** The amended COPPA rule has applied in full since 22 April 2026. If a game is aimed at under-13s,
+sharing a child's data with third parties, for example for targeted ads, needs its own parental consent, separate from
+consent to play. That affects the ad model as much as the shop.
 
 **Redesign example.** A free action game plans a gem currency sold in packs of 500, a 450-gem weapon crate and a pass whose
 rewards vanish after 30 days.
@@ -119,4 +134,10 @@ The game loses some peak spending pressure, keeps a lower age rating within reac
 - Raad van State, case 202005769/1, 9 March 2022 (in Dutch).
 - Google Play Console Help, service fee changes (2026).
 - US Supreme Court, Apple Inc. v. Epic Games, Inc., No. 25-1311, January 2027 calendar: https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalJanuary2027.pdf
+- ESRB on PEGI's change: https://wccftech.com/the-esrb-wont-follow-pegi-in-new-ratings-rules-over-loot-boxes-it-could-be-confusing/
+- Steam revenue tiers: https://techcrunch.com/?p=1753729 . Google Play schedule: https://android-developers.googleblog.com/2026/03/a-new-era-for-choice-and-openness.html
+- Apple in the EU and US: https://thenextweb.com/news/apple-eu-app-store-fees-dma-core-technology-commission and https://thenextweb.com/news/supreme-court-apple-epic-contempt-app-store-commission
+- Brazil enforcement timing: https://www.mayerbrown.com/en/insights/publications/2026/04/enforcement-of-brazils-eca-digital-introduces-new-obligations-for-companies
+- COPPA deadline: https://www.hunton.com/privacy-and-cybersecurity-law-blog/coppa-rule-amendment-compliance-deadline-approaches
+- Not rechecked on 25 December 2026: the KIDS Act, Belgium, Netherlands and Australia rows, last checked 24 December.
 - How this was checked: official pages read through search extracts, not opened in full.
