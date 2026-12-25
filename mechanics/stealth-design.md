@@ -93,6 +93,9 @@ rows, the rules are too hidden or too complex.
 **After detection.** Guards go to where they last saw the player, search there, then calm down. Show the last known
 position, let them talk about what they are doing, and keep the search short enough that hiding is not boring.
 
+**Two quick checks.** Is there a hiding place near every risky crossing? And ask a tester to say the plan aloud before
+moving: if they cannot, the guards or the room are not readable yet.
+
 ## Trade-offs
 - Clear indicators make stealth fair, but reduce tension and realism. Horror games may show less.
 - Smart guards impress and frustrate. Predictable guards allow plans.
@@ -109,6 +112,7 @@ position, let them talk about what they are doing, and keep the search short eno
 - The meter relies on colour or sound alone. Add shape or vibration too.
 
 ## Related
+- [[horror-design]] - hiding from something that you cannot fight.
 - [[enemy-and-npc-behaviour]] - alert states and signals from the guard's side.
 - [[level-design-and-pacing]] - safe spots, routes and sight lines.
 - [[audio-and-music-design]] - footsteps and music that report danger.

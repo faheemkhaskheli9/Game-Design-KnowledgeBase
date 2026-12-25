@@ -62,6 +62,7 @@ Ground that was already walkable stays walkable after the clamp, and neighbors o
 - [[companion-followers]] - villagers that follow and work beside the player.
 - [[feedback-loops-and-snowballing]] - daughter villages compound growth, so cap them with land or population.
 - [[game-economy-sources-and-sinks]] - founding supplies are a sink for a full village's surplus.
+- [[management-and-simulation-games]] - the loop around the growing settlement.
 
 ## References
 - Salge et al., "Generative Design in Minecraft (GDMC), Settlement Generation Competition", 2018.

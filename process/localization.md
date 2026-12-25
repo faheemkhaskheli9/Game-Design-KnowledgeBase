@@ -12,6 +12,7 @@ last_verified: 2026-12-25
 review_days: 90
 sources:
   - https://partner.steamgames.com/doc/store/localization
+  - https://igda.org/resources-archive/best-practices-for-game-localization/
   - https://partner.steamgames.com/doc/store/localization/languages
   - https://www.w3.org/International/articles/article-text-size/index.en
   - https://cldr.unicode.org/index/cldr-spec/plural-rules
@@ -111,6 +112,10 @@ CLDR rules instead of this short function.
 hold, and a picture. "Open" may be an action or a state, and many languages need two different words. Send a glossary
 of names and game terms first.
 
+**Review the culture as well as the words.** List symbols, gestures, maps, flags, religious references, real history,
+names and body depictions. Ask people from those cultures early, and pay them. Decide what is essential to the work and
+what is an accident.
+
 ## Trade-offs
 - More languages reach more players, but every later patch must be translated and tested in all of them.
 - Machine translation is quick and cheap for a rough draft. It misses tone, jokes and context, so a native speaker must check it before release.
@@ -136,6 +141,7 @@ of names and game terms first.
 
 ## References
 - Steamworks documentation, "Localization" and "Supported languages" (platform facts change; check them before release).
+- IGDA, "Best Practices for Game Localization".
 - W3C, "Text size in translation", for the growth table, which quotes IBM guideline figures.
 - Unicode CLDR, "Plural rules".
 - Game Developer articles on preparing an indie game, hidden costs in Unity, and common translation failures.

@@ -120,6 +120,8 @@ discoverable surprises are safer than mandatory checklists.
 - [[progression-systems]] - how competence is made visible over time.
 - [[multiplayer-and-social-play]] - building relatedness without toxicity.
 - [[meaningful-choices]] - the main lever for autonomy.
+- [[educational-and-serious-games]] - motivation when the goal is outside the game.
+- [[user-generated-content-and-modding]] - players who want to make things.
 
 ## References
 - Ryan, Rigby, Przybylski, "The Motivational Pull of Video Games: A

@@ -87,6 +87,16 @@ Output: the shrine is 130 seconds from anything and sees nothing, so a player th
 only the village, because the cave next to it is hidden on purpose. That is fine, as a surprise should be rare and close
 to a route.
 
+**Placement sheet for one region**
+
+| Layer | Example | Question |
+|---|---|---|
+| Horizon | Broken tower | Visible from the entry of the region? |
+| Middle | Smoke, bridge, strange tree | Seen on the way to the tower? |
+| Near | Footprints, a cave behind a waterfall | Found by people who wander? |
+| Identity | Red soil, wind, one unique creature | Could a player name this region from a screenshot? |
+| Payoff | View, tool, story, shortcut | Is it better than "20 coins"? |
+
 **Use the map screen with care**
 - Let the player place their own pins. A mark they made is a plan; a mark you made is a chore.
 - Show icons after a place is found or heard about, not before.
@@ -109,6 +119,7 @@ to a route.
 - Testing only with the team, who already know where everything is.
 
 ## Related
+- [[worldbuilding-and-environmental-storytelling]] - giving each region a history to find.
 - [[level-design-and-pacing]] - guiding the eye and pacing inside each place.
 - [[quests-and-objectives]] - side quests that are more than errands.
 - [[procedural-generation]] - filling space with a generator, and its limits.

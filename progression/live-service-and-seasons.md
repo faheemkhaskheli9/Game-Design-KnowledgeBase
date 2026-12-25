@@ -17,6 +17,7 @@ sources:
   - https://www.pcgamer.com/knockout-city-sunset-gdc-talk
   - https://create.roblox.com/docs/production/game-design/liveops-essentials
   - https://www.pocketgamer.biz/live-ops-should-not-be-killing-your-team-heres-how-to-create-a-successful-live-event
+  - https://www.slideshare.net/slideshow/lean-live-ops-free-your-devs-annotated-edition-joe-raeburn/72853966
   - https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1921
   - https://allthings.how/eu-commission-rejects-stop-killing-games-demand-backs-voluntary-code-instead/
 ---
@@ -79,6 +80,19 @@ season, depending on how well they replay. Improve replay before adding staff.
 4. Keep part of every season for fixes and old problems, not only new content.
 5. Stay at least one update ahead, so that a sick week does not become a missed season.
 
+**A four-week rotation.** Joe Raeburn's "lean live ops" talk describes cycling events on a four-week loop, so that they
+can be improved each time round. An example:
+
+| Week | Event frame | New work | Player who benefits |
+|---|---|---|---|
+| 1 | Collection hunt | Theme and rewards | Explorers |
+| 2 | Community goal | Target number | Casual, social |
+| 3 | Time trial ladder | Map choice | Competitive |
+| 4 | Rest week, double rewards | None | Returning players, and the team |
+
+**Judge an event** against similar weeks: participation, completion, activity one and two weeks later, support tickets
+and economy balance. A peak followed by a deeper dip has only moved play around.
+
 **Season checklist**
 - A new player can start in the middle of it and understand the goal.
 - A normal week of play finishes the main rewards. No daily duty.
@@ -109,6 +123,8 @@ something playable if possible.
 - A matchmaking game with few players dies faster, because waits grow as people leave. Merge queues or add bots early.
 
 ## Related
+- [[ab-testing-and-experiments]] - testing an event before trusting it.
+- [[community-and-post-launch-support]] - telling players what comes next.
 - [[retention-and-session-design]] - why players come back, and streaks and daily goals without pressure.
 - [[monetization-design]] - passes, stores and the rules on selling to players.
 - [[multiplayer-and-social-play]] - queues and groups that must survive low player counts.
@@ -119,5 +135,6 @@ something playable if possible.
 ## References
 - TechRadar on *Highguard*; GamesRadar on *Spectre Divide*; PC Gamer on *Deep Rock Galactic* seasons and on the *Knockout City* GDC talk.
 - Roblox Creator documentation, "LiveOps essentials"; PocketGamer.biz on live events and team health.
+- Joe Raeburn, "Lean Live Ops: Free Your Devs" (slides).
 - CalMatters Digital Democracy page for California AB 1921; press reports on the European Commission's answer.
 - These pages were checked through search extracts, not read in full. The table's lessons are this page's reading, not quotes.

@@ -104,6 +104,12 @@ is scenery and make it look like scenery.
 **Leave room in the level.** Rules need space to meet. Put several useful things near each problem, offer more than one
 way in, and do not lock the clever solution because it was not the planned one.
 
+**Room test: three verbs.** For each obstacle, list solutions using force, stealth, talk, movement and environment. At
+least three should work. If all need the same tool, the room has one solution with three skins.
+
+**Contain the risk.** Define what may never break (main characters, exits, save points), and leave a spare route or a
+respawning tool, so that a creative failure is not a dead end.
+
 ## Trade-offs
 - Variety grows from few rules, but so do bugs. Test rules with automatic pair checks, not only by hand.
 - Freedom weakens story control. Protect only the few objects that the story really needs.

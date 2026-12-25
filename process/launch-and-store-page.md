@@ -8,13 +8,14 @@ use_cases:
   - "when should the store page and demo go live?"
   - "what should the trailer and capsule show?"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-25
 review_days: 90
 sources:
   - https://partner.steamgames.com/doc/store/coming_soon
   - https://partner.steamgames.com/doc/marketing/visibility
   - https://partner.steamgames.com/doc/marketing/visibility/personalcalendar
   - https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest
+  - https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027
   - https://partner.steamgames.com/doc/marketing/discounts
   - https://partner.steamgames.com/doc/store/assets/rules
   - https://store.steampowered.com/steam_refunds/
@@ -51,7 +52,8 @@ change often: the dated table below was checked in December 2026.
 | Valve reviews the store page, typically 3 to 5 business days; submit at least 7 days ahead | Never plan a page launch for tomorrow |
 | Personal Calendar needs a visible page and a specific date; moving the date by more than 24 hours in the last two weeks removes the game | Set the date about 60 days ahead and keep it |
 | A game may appear in one Next Fest only, before release, with a public demo | Go when the demo is good, usually in the last fest before release |
-| Next fests: 22 February to 1 March 2027, then 14 to 21 June 2027 (June registration closes 25 April) | Work backwards from these |
+| Next fests: the February 2027 edition was **cancelled** by Valve, with no replacement. The next one is 14 to 21 June 2027 (registration closes 25 April), then one in October 2027 with dates to be announced | Work backwards from June; if you planned on February, use another demo event or move release |
+| Seasonal sales: Winter Sale runs to 4 January 2027, Summer Sale 24 June to 8 July 2027 | Avoid releasing into a sale unless you have a reason |
 | Launch discount: 7 to 14 days, at most 40 percent; other discounts wait 30 days after release | Decide the launch price and discount together |
 | Capsules may show only artwork, the game name and official subtitle; no scores, awards or discount text | Make the art say the genre |
 | At least one trailer marked as gameplay, which is shown first | Cut the gameplay trailer first |
@@ -119,11 +121,13 @@ stability is what early buyers are judging.
 - [[monetization-design]] - price model and store fee changes.
 - [[generative-ai-in-games]] - AI disclosure on the store page.
 - [[playtesting-and-metrics]] - testing the demo and reading the funnel.
+- [[community-and-post-launch-support]] - what happens after launch day.
 - [[localization]] - choosing languages for the store page and the game.
 
 ## References
 - Valve, Steamworks documentation: Coming Soon, Wishlists, Visibility on Steam, Personal Calendar, Next Fest, Discounting, Graphical Asset Rules, Early Access.
-- Next Fest dates: https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027
+- Next Fest dates: https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027 ; the February 2027 cancellation: https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/
+- Steam sale dates, first half of 2027: https://www.pcgamer.com/games/steam-reveals-all-the-sale-dates-and-themed-events-for-the-first-half-of-2027/
 - Steam Refunds policy.
 - Chris Zukowski, How To Market A Game: "How the Steam Personal Calendar affects your launch" (June 2026) and "How many wishlists should I have when I launch my game?" (2022).
 - Checked through search extracts of these pages; confirm on the live page before you schedule.

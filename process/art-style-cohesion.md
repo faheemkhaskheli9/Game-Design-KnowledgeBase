@@ -71,6 +71,7 @@ Worked case (a semi-realistic 3D action RPG, 2026):
 ## Related
 - [[generative-ai-in-games]] - generated assets need the same art bible check, plus disclosure.
 - [[prototyping-and-finding-the-fun]] - placeholder art is fine while prototyping; cohesion matters once the look is judged.
+- [[character-design-and-readability]] - telling characters apart at a glance.
 
 ## References
 - Wayline, "When to Use Asset Packs Instead of Kitbashing".

@@ -87,6 +87,8 @@ systemic / emergent     low*    no           RimWorld, Crusader Kings
 - [[feedback-loops-and-snowballing]] - emergent stories often come from systemic feedback loops.
 - [[player-motivation-and-player-types]] - some players are story-driven; others skip it entirely.
 - [[onboarding-and-tutorials]] - exposition and teaching compete for the same attention in the first hour.
+- [[dialogue-systems]] - storing and choosing the lines.
+- [[worldbuilding-and-environmental-storytelling]] - story told by the place.
 - [[systemic-design]] - stories that come out of play instead of a script.
 
 ## References

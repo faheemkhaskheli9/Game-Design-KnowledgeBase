@@ -98,6 +98,7 @@ the mission by themselves.
 - [[settlement-expansion-and-terrain]] - scoring and long-term goals for settlers.
 - [[generative-ai-in-games]] - language models as NPC dialogue, and their limits.
 - [[stealth-design]] - detection, noise and recovery from the player's side.
+- [[horror-design]] - a threat that hunts without cheating visibly.
 - [[systemic-design]] - enemies that follow the same rules as the world.
 
 ## References

@@ -1,11 +1,11 @@
 ---
 title: Companion and follower behaviour
 category: mechanics
-tags: [companion, follower, npc, ai, catch-up, retreat, status, pathfinding, minecraft]
+tags: [companion, follower, ally, escort, npc, ai, catch-up, retreat, status, pathfinding, minecraft]
 use_cases:
   - "followers get lost or stuck and players have to go back for them"
   - "players cannot tell what their companions or workers are doing, or why they stopped"
-  - "companions die too easily, or chase work and fights away from the player"
+  - "allies get in the way, die too easily during an escort, or chase work and fights away from the player"
 status: draft
 last_verified: 2026-12-24
 sources:

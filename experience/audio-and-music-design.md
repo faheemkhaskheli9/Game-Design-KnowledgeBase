@@ -87,6 +87,8 @@ fast and fall slowly, so the music does not flicker when the player hovers at a 
 - [[combat-and-encounter-design]] - audio telegraphs for attacks.
 - [[level-design-and-pacing]] - music and silence shape the intensity curve.
 - [[enemy-and-npc-behaviour]] - barks that tell players what enemies are doing.
+- [[rhythm-game-design]] - when the music is the level and latency decides fairness.
+- [[horror-design]] - sound as the main source of dread.
 
 ## References
 - Karen Collins, "Game Sound" (MIT Press, 2008), the usual source for layering and resequencing terms.

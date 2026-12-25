@@ -9,49 +9,84 @@
 - [Accessibility design](experience/accessibility-design.md): Accessibility is removing demands that stop people from playing and that the game does not need.
 - [Audio and music design](experience/audio-and-music-design.md): Game audio does three jobs: it confirms what the player did, tells them what they cannot see, and sets the mood.
 - [Camera and controls](experience/camera-and-controls.md): The camera decides what the player knows and the controls decide what they can do about it.
+- [Character design and readability](experience/character-design-and-readability.md): A game character is a tool before it is a picture: players must recognise who it is, what it is doing and what it can do, often in a fraction of a second and at a small size.
+- [Cheating and fair play](experience/cheating-and-fair-play.md): Cheating harms a game twice: through what cheaters do, and through what honest players start to believe about each other.
+- [Children, wellbeing and dark patterns](experience/children-and-player-wellbeing.md): Games can support people, and they can also work against them.
+- [Cooperative game design](experience/cooperative-game-design.md): Two people in the same level are not yet cooperating.
+- [Dialogue systems](experience/dialogue-systems.md): A dialogue system decides who says what, when and why.
+- [Esports and spectating](experience/esports-and-spectating.md): People watch games that they can follow, that stay uncertain, and that show skill they can recognise.
 - [Game feel and juice](experience/game-feel-and-juice.md): Game feel is the tactile, moment-to-moment quality of controlling something in a game: how fast it answers, how it accelerates, how it collides, how it sounds and looks when you act.
+- [Horror design](experience/horror-design.md): Horror works on expectation: the player imagines what may come, and the game decides how long to leave them imagining.
 - [HUD and menu UX](experience/hud-and-menu-ux.md): The HUD answers "what do I need to know right now?" and menus answer "what can I do about it?".
 - [Level design and pacing](experience/level-design-and-pacing.md): Level design arranges space, challenges and information so the player is taught, tested, surprised and given rest in a deliberate rhythm.
+- [Matchmaking and ranking](experience/matchmaking-and-ranking.md): Matchmaking decides how every online match feels before it starts.
+- [Mobile and touch design](experience/mobile-and-touch-design.md): On a phone, the fingers that play also cover the picture, there is nothing to feel under the thumb, and the session can end at any second.
 - [Multiplayer and social play](experience/multiplayer-and-social-play.md): Multiplayer design shapes how people relate to each other through the game: whether they cooperate or compete, who they are matched with, how bad behaviour is discouraged, and what ties them into a community.
 - [Narrative and player agency](experience/narrative-and-player-agency.md): Game narrative is the story a player experiences through actions as well as words.
 - [Onboarding and tutorials](experience/onboarding-and-tutorials.md): Onboarding is everything between first launch and the moment the player can play the game on their own and wants to continue: first-time user experience (FTUE), tutorials, early levels and the first rewards.
 - [Open worlds and exploration](experience/open-world-and-exploration.md): Exploration works when the player notices something, chooses to go there, and is glad they did.
+- [Player toxicity and online safety](experience/player-toxicity-and-safety.md): If strangers can reach each other in your game, their behaviour is part of your design.
 - [Saving, checkpoints and failure](experience/saving-checkpoints-and-failure.md): Saving answers two separate questions: can the player stop now, and how much is at stake when they fail?
+- [User-generated content and modding](experience/user-generated-content-and-modding.md): Letting players make things can extend a game's life for years, and creates a second product: tools, sharing, search and moderation.
+- [VR comfort and interaction](experience/vr-comfort-and-interaction.md): In virtual reality the player's body is the camera, so choices that are cosmetic on a screen can make people ill.
+- [Worldbuilding and environmental storytelling](experience/worldbuilding-and-environmental-storytelling.md): Places can tell stories: a barricaded door, two plates on a table, a path worn through grass.
 
 ## fundamentals
 
 - [Core gameplay loop](fundamentals/core-gameplay-loop.md): The core loop is the repeating cycle of actions a player performs, the feedback they get, and the reason to go around again.
+- [Educational and serious games](fundamentals/educational-and-serious-games.md): Serious games have a purpose beyond fun: teaching, training, health or persuasion.
 - [Flow and difficulty curves](fundamentals/flow-and-difficulty-curves.md): Flow is the state of absorbed engagement that occurs when a challenge matches the player's skill and the goals are clear.
 - [Player motivation and player types](fundamentals/player-motivation-and-player-types.md): Players come to games for different reasons, and the reasons predict which mechanics will please them.
 - [What makes a game fun](fundamentals/what-makes-a-game-fun.md): "Fun" is not one thing.
 
 ## mechanics
 
+- [Boss design](mechanics/boss-design.md): A boss is an exam with a story attached.
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
 - [Companion and follower behaviour](mechanics/companion-followers.md): How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves.
 - [Companion stances and orders](mechanics/companion-stances.md): A stance is a standing rule that tells an allied character when it may start a fight and how far it may go to finish it.
 - [Crafting and inventory](mechanics/crafting-and-inventory.md): Crafting turns gathered things into chosen things; inventory limits decide what is worth carrying.
+- [Deckbuilders and card games](mechanics/deckbuilders-and-card-games.md): Card games turn rules into small, collectable objects, and a deckbuilder makes choosing those objects the main strategy.
 - [Enemy and NPC behaviour](mechanics/enemy-and-npc-behaviour.md): Game AI exists to give the player an interesting time, not to win.
 - [Feedback loops and snowballing](mechanics/feedback-loops-and-snowballing.md): A feedback loop is a rule where the output of the system feeds back into its input.
 - [Game balance](mechanics/game-balance.md): Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless.
+- [Management and simulation games](mechanics/management-and-simulation-games.md): Management games are about understanding a system and improving it.
 - [Meaningful choices](mechanics/meaningful-choices.md): A game is largely a stream of decisions.
+- [Melee combat, fighting games and frame data](mechanics/melee-combat-and-frame-data.md): Melee combat is a conversation in time: each move commits the attacker for a while, and that commitment is what the other side answers.
+- [Platforming and movement](mechanics/platforming-and-movement.md): In a platformer, movement is the game, so it has to be enjoyable on an empty screen before any level exists.
+- [Probability and game math](mechanics/probability-and-game-math.md): A handful of calculations answers most balance questions: expected value, spread, the chance of at least one success, and streaks.
 - [Procedural generation](mechanics/procedural-generation.md): Procedural generation makes content by rules instead of by hand.
 - [Puzzle design](mechanics/puzzle-design.md): A puzzle is a problem with an answer that the player finds by understanding something.
 - [Quests and objectives](mechanics/quests-and-objectives.md): A quest is a goal with a reason, an obstacle and a change at the end.
+- [Racing game design](mechanics/racing-game-design.md): Racing games are about judging speed: how late to brake, how much grip is left, when to risk a pass.
 - [Randomness and luck](mechanics/randomness-and-luck.md): Randomness adds variety, surprise and a way for weaker players to win sometimes; it also breaks the link between decision and outcome, and humans misjudge streaks.
+- [Rhythm game design](mechanics/rhythm-game-design.md): A rhythm game judges the player against music, so timing has to be trusted completely.
+- [Roguelike and roguelite design](mechanics/roguelike-design.md): A roguelike makes you start again and gives you a reason to want to: a new situation, and a wiser player.
 - [Settlement expansion and terrain adaptation](mechanics/settlement-expansion-and-terrain.md): How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit.
+- [Shooter design](mechanics/shooter-design.md): A shooter is about where you stand, what you can see and which tool you hold.
 - [Stealth design](mechanics/stealth-design.md): Stealth is a game about information: the player knows more than the guards and uses it.
+- [Strategy and 4X design](mechanics/strategy-and-4x-design.md): Strategy games ask players to plan with limited resources against others who do the same.
+- [Survival game design](mechanics/survival-game-design.md): Survival games create tension from needs: the player must leave safety to stay alive, and each trip is a small gamble.
 - [Systemic design](mechanics/systemic-design.md): A systemic game is built from general rules that apply to everything, so objects affect each other without a designer scripting each case.
+- [Tabletop and board game design](mechanics/tabletop-and-board-game-design.md): In a tabletop game the players are the engine: they run every rule, count every point and wait for each other.
+- [Tower defence design](mechanics/tower-defence-design.md): Tower defence turns strategy into one readable question: can this layout stop what is coming down that path?
 
 ## process
 
+- [A/B testing and experiments](process/ab-testing-and-experiments.md): An A/B test shows two versions to random groups at the same time, so that the difference between them can be blamed on the change.
 - [Art style cohesion with mixed asset sources](process/art-style-cohesion.md): A game built from several asset packs often reads as a collage.
+- [Community and post-launch support](process/community-and-post-launch-support.md): A community is a group of people who talk to each other about your game, not an audience for announcements.
 - [Design documents and feature specs](process/design-docs-and-specs.md): A design document exists so that people who were not in your head build the same game.
+- [Choosing a game engine](process/engine-choice.md): The best engine is usually the one in which your team can finish this game.
+- [Game jams](process/game-jams.md): A game jam is a short, public deadline for a small game, usually with a theme.
 - [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
 - [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
 - [Localization](process/localization.md): Localization makes a game feel made for players of another language, not only translated for them.
+- [Player research methods](process/player-research-methods.md): Research methods answer different questions: some show what players do, others why, how many, or how it feels over weeks.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
+- [Publishers, funding and pitching](process/publishers-funding-and-pitching.md): Outside money buys time and expertise, and is paid for with revenue, control or both.
+- [QA and bug triage](process/qa-and-bug-triage.md): Quality assurance finds out what state the game is really in, early enough to do something about it.
 - [Scope and production planning](process/scope-and-production-planning.md): Scope is everything the game promises to contain, multiplied by the quality each piece needs.
 
 ## progression

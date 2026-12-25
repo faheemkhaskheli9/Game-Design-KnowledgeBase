@@ -134,6 +134,9 @@ first playable with one level and placeholder art (weeks) -> vertical slice
 - [[scope-and-production-planning]] - what to do once the core is proven.
 - [[generative-ai-in-games]] - fast placeholders, and what they do not prove.
 - [[design-review-checklist]] - a review pass before escalating fidelity.
+- [[game-jams]] - a deadline that forces a prototype.
+- [[engine-choice]] - what to build the real thing in.
+- [[tabletop-and-board-game-design]] - paper as the fastest prototype.
 
 ## References
 - Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating
