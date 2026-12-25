@@ -167,7 +167,8 @@
     "accessibility-design",
     "crafting-and-inventory",
     "playtesting-and-metrics",
-    "level-design-and-pacing"
+    "level-design-and-pacing",
+    "localization"
    ]
   },
   {
@@ -206,7 +207,9 @@
     "camera-and-controls",
     "progression-systems",
     "saving-checkpoints-and-failure",
-    "narrative-and-player-agency"
+    "narrative-and-player-agency",
+    "open-world-and-exploration",
+    "stealth-design"
    ]
   },
   {
@@ -280,7 +283,8 @@
     "level-design-and-pacing",
     "feedback-loops-and-snowballing",
     "player-motivation-and-player-types",
-    "onboarding-and-tutorials"
+    "onboarding-and-tutorials",
+    "systemic-design"
    ]
   },
   {
@@ -316,6 +320,39 @@
     "playtesting-and-metrics",
     "progression-systems",
     "player-motivation-and-player-types"
+   ]
+  },
+  {
+   "id": "open-world-and-exploration",
+   "path": "experience/open-world-and-exploration.md",
+   "title": "Open worlds and exploration",
+   "category": "experience",
+   "tags": [
+    "open-world",
+    "exploration",
+    "map-design",
+    "landmarks",
+    "points-of-interest",
+    "navigation",
+    "curiosity",
+    "traversal"
+   ],
+   "use_cases": [
+    "my open world feels empty",
+    "the map is a checklist of icons",
+    "players do not explore, they only follow the marker",
+    "guide players without a minimap or waypoint"
+   ],
+   "summary": "Exploration works when the player notices something, chooses to go there, and is glad they did. A big map does not create that by itself, and icons can replace it with a to-do list. Design what is seen, how far it is, and what is learned on arrival, then decide how large the world must be.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "level-design-and-pacing",
+    "quests-and-objectives",
+    "procedural-generation",
+    "player-motivation-and-player-types",
+    "camera-and-controls",
+    "systemic-design"
    ]
   },
   {
@@ -613,7 +650,9 @@
     "flow-and-difficulty-curves",
     "audio-and-music-design",
     "settlement-expansion-and-terrain",
-    "generative-ai-in-games"
+    "generative-ai-in-games",
+    "stealth-design",
+    "systemic-design"
    ]
   },
   {
@@ -713,7 +752,8 @@
     "puzzle-design",
     "progression-systems",
     "core-gameplay-loop",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "systemic-design"
    ]
   },
   {
@@ -779,7 +819,8 @@
     "onboarding-and-tutorials",
     "flow-and-difficulty-curves",
     "playtesting-and-metrics",
-    "meaningful-choices"
+    "meaningful-choices",
+    "systemic-design"
    ]
   },
   {
@@ -813,7 +854,8 @@
     "level-design-and-pacing",
     "progression-systems",
     "retention-and-session-design",
-    "saving-checkpoints-and-failure"
+    "saving-checkpoints-and-failure",
+    "open-world-and-exploration"
    ]
   },
   {
@@ -881,6 +923,73 @@
     "companion-followers",
     "feedback-loops-and-snowballing",
     "game-economy-sources-and-sinks"
+   ]
+  },
+  {
+   "id": "stealth-design",
+   "path": "mechanics/stealth-design.md",
+   "title": "Stealth design",
+   "category": "mechanics",
+   "tags": [
+    "stealth",
+    "detection",
+    "guards",
+    "visibility",
+    "sound",
+    "hiding",
+    "patrol",
+    "alert-states",
+    "line-of-sight"
+   ],
+   "use_cases": [
+    "players say stealth is unfair",
+    "stealth is trial and error, players reload after every mistake",
+    "how should guards see and hear the player?",
+    "add a stealth section to an action game"
+   ],
+   "summary": "Stealth is a game about information: the player knows more than the guards and uses it. It feels fair when the player can tell what guards see and hear, can plan before moving, and can recover after a mistake. Most \"unfair\" stealth is a failure to show the rules.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "enemy-and-npc-behaviour",
+    "level-design-and-pacing",
+    "audio-and-music-design",
+    "saving-checkpoints-and-failure",
+    "systemic-design",
+    "flow-and-difficulty-curves"
+   ]
+  },
+  {
+   "id": "systemic-design",
+   "path": "mechanics/systemic-design.md",
+   "title": "Systemic design",
+   "category": "mechanics",
+   "tags": [
+    "systemic",
+    "emergence",
+    "immersive-sim",
+    "interactions",
+    "chemistry-system",
+    "sandbox",
+    "physics",
+    "simulation"
+   ],
+   "use_cases": [
+    "make game systems interact with each other",
+    "players should solve problems in their own way",
+    "the game has many features but they feel separate",
+    "get more variety without making more content"
+   ],
+   "summary": "A systemic game is built from general rules that apply to everything, so objects affect each other without a designer scripting each case. Fire burns grass whether the player, an enemy or lightning started it. This gives players room to invent solutions, at the price of less control and more testing.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "meaningful-choices",
+    "puzzle-design",
+    "enemy-and-npc-behaviour",
+    "stealth-design",
+    "procedural-generation",
+    "game-balance"
    ]
   },
   {
@@ -1005,7 +1114,41 @@
     "onboarding-and-tutorials",
     "monetization-design",
     "generative-ai-in-games",
-    "playtesting-and-metrics"
+    "playtesting-and-metrics",
+    "localization"
+   ]
+  },
+  {
+   "id": "localization",
+   "path": "process/localization.md",
+   "title": "Localization",
+   "category": "process",
+   "tags": [
+    "localization",
+    "translation",
+    "internationalization",
+    "i18n",
+    "languages",
+    "fonts",
+    "plurals",
+    "lqa",
+    "steam"
+   ],
+   "use_cases": [
+    "translate my game into other languages",
+    "which languages should I support first?",
+    "translated text does not fit in buttons and menus",
+    "prepare the game for translation before it is finished"
+   ],
+   "summary": "Localization makes a game feel made for players of another language, not only translated for them. Most of the cost comes from code and menus that assumed one language. Prepare the game early, choose languages from evidence, give translators context, and test the result inside the game.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "launch-and-store-page",
+    "hud-and-menu-ux",
+    "accessibility-design",
+    "scope-and-production-planning",
+    "narrative-and-player-agency"
    ]
   },
   {
@@ -1147,6 +1290,39 @@
    ]
   },
   {
+   "id": "live-service-and-seasons",
+   "path": "progression/live-service-and-seasons.md",
+   "title": "Live service and seasons",
+   "category": "progression",
+   "tags": [
+    "live-service",
+    "seasons",
+    "battle-pass",
+    "live-ops",
+    "content-cadence",
+    "shutdown",
+    "end-of-life",
+    "sunset"
+   ],
+   "use_cases": [
+    "should my game be a live service?",
+    "how often should I release seasons or updates?",
+    "players finish new content faster than we can make it",
+    "how do I shut down an online game fairly?"
+   ],
+   "summary": "A live service game keeps changing after release and needs enough players and money to pay for that every month. Seasons give the changes a rhythm. Decide early whether the game needs this at all, pick a pace the team can hold, and plan how the game will end.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "retention-and-session-design",
+    "monetization-design",
+    "multiplayer-and-social-play",
+    "scope-and-production-planning",
+    "playtesting-and-metrics",
+    "lessons-from-released-games"
+   ]
+  },
+  {
    "id": "monetization-design",
    "path": "progression/monetization-design.md",
    "title": "Monetization design and current rules",
@@ -1181,7 +1357,8 @@
     "retention-and-session-design",
     "game-balance",
     "launch-and-store-page",
-    "design-review-checklist"
+    "design-review-checklist",
+    "live-service-and-seasons"
    ]
   },
   {
@@ -1248,7 +1425,8 @@
     "reward-schedules-and-loot",
     "monetization-design",
     "playtesting-and-metrics",
-    "player-motivation-and-player-types"
+    "player-motivation-and-player-types",
+    "live-service-and-seasons"
    ]
   },
   {

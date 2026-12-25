@@ -6,7 +6,8 @@ mechanics and balance, enemy behaviour, puzzles, procedural generation,
 progression and rewards, economies, monetization rules, game feel, camera and
 controls, audio, accessibility, onboarding, level design, narrative, retention,
 playtesting, prototyping, design specs, generative AI, quests, crafting and
-inventory, saving and checkpoints, scope planning and store launch.
+inventory, saving and checkpoints, scope planning, store launch, localization, live
+service, open worlds, systemic design and stealth.
 
 ## Consulting it
 

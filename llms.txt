@@ -15,6 +15,7 @@
 - [Multiplayer and social play](experience/multiplayer-and-social-play.md): Multiplayer design shapes how people relate to each other through the game: whether they cooperate or compete, who they are matched with, how bad behaviour is discouraged, and what ties them into a community.
 - [Narrative and player agency](experience/narrative-and-player-agency.md): Game narrative is the story a player experiences through actions as well as words.
 - [Onboarding and tutorials](experience/onboarding-and-tutorials.md): Onboarding is everything between first launch and the moment the player can play the game on their own and wants to continue: first-time user experience (FTUE), tutorials, early levels and the first rewards.
+- [Open worlds and exploration](experience/open-world-and-exploration.md): Exploration works when the player notices something, chooses to go there, and is glad they did.
 - [Saving, checkpoints and failure](experience/saving-checkpoints-and-failure.md): Saving answers two separate questions: can the player stop now, and how much is at stake when they fail?
 
 ## fundamentals
@@ -38,6 +39,8 @@
 - [Quests and objectives](mechanics/quests-and-objectives.md): A quest is a goal with a reason, an obstacle and a change at the end.
 - [Randomness and luck](mechanics/randomness-and-luck.md): Randomness adds variety, surprise and a way for weaker players to win sometimes; it also breaks the link between decision and outcome, and humans misjudge streaks.
 - [Settlement expansion and terrain adaptation](mechanics/settlement-expansion-and-terrain.md): How a simulated village decides it is full, picks a site for a daughter village and shapes the land to fit.
+- [Stealth design](mechanics/stealth-design.md): Stealth is a game about information: the player knows more than the guards and uses it.
+- [Systemic design](mechanics/systemic-design.md): A systemic game is built from general rules that apply to everything, so objects affect each other without a designer scripting each case.
 
 ## process
 
@@ -45,6 +48,7 @@
 - [Design documents and feature specs](process/design-docs-and-specs.md): A design document exists so that people who were not in your head build the same game.
 - [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
 - [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
+- [Localization](process/localization.md): Localization makes a game feel made for players of another language, not only translated for them.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
 - [Scope and production planning](process/scope-and-production-planning.md): Scope is everything the game promises to contain, multiplied by the quality each piece needs.
@@ -52,6 +56,7 @@
 ## progression
 
 - [Game economy - sources and sinks](progression/game-economy-sources-and-sinks.md): A game economy is the set of resources, how they enter the game (sources or faucets), how they leave (sinks or drains), and how players convert them.
+- [Live service and seasons](progression/live-service-and-seasons.md): A live service game keeps changing after release and needs enough players and money to pay for that every month.
 - [Monetization design and current rules](progression/monetization-design.md): Monetization is a design system: what you sell shapes the loop, the economy and how much players trust you.
 - [Progression systems](progression/progression-systems.md): A progression system is the structure through which a player gets better, gets more options, or sees more of the game over time.
 - [Retention and session design](progression/retention-and-session-design.md): Retention is whether players come back; session design is how a single visit is shaped.

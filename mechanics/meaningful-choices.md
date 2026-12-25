@@ -90,6 +90,7 @@ Costs are stored as negatives so that higher is always better. Dagger is flagged
 - [[progression-systems]] - upgrade and unlock screens are the most common place for false choices.
 - [[core-gameplay-loop]] - the loop is where decisions repeat; each lap should offer one worth making.
 - [[playtesting-and-metrics]] - pick rates and win rates reveal which options are dead or dominant.
+- [[systemic-design]] - rules that let players invent their own options.
 
 ## References
 - Sid Meier, "Interesting Decisions", GDC 2012: https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions

@@ -104,6 +104,7 @@ Let the player ask, and never interrupt someone who is thinking.
 - [[flow-and-difficulty-curves]] - spacing hard rooms and rests.
 - [[playtesting-and-metrics]] - finding where people really stop.
 - [[meaningful-choices]] - the counterpart: problems with no single answer.
+- [[systemic-design]] - problems with solutions the designer did not plan.
 
 ## References
 - Game Developer, "IndieCade: Inside Jonathan Blow's Puzzle Design Process" (talk with Marc ten Bosch, 2011).

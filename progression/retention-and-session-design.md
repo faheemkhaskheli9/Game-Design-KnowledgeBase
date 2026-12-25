@@ -71,6 +71,7 @@ Test your retention design with a simple question: if the player stopped playing
 - [[monetization-design]] - passes, offers and the rules on pressure mechanics.
 - [[playtesting-and-metrics]] - how to measure retention and read what the numbers mean.
 - [[player-motivation-and-player-types]] - different players return for different reasons.
+- [[live-service-and-seasons]] - season rhythm, team capacity and planning the end.
 
 ## References
 - Nicholas Lovell, "The Curve" and GamesBrief on retention and long-term engagement: https://www.gamesbrief.com/
