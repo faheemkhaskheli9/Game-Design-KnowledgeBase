@@ -9,7 +9,7 @@ use_cases:
   - "I am building a turn-based or creature-battler combat system with type matchups"
   - "encounters come too fast or too slow and the pacing feels flat"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-25
 sources:
   - "https://gamebalanceconcepts.wordpress.com"
   - "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions"
@@ -83,6 +83,8 @@ for a in T:
 - **Dominant tactic**: kiting, door-dancing or one overpowered spell trivialises everything; give enemies tools against it (gap-closers, ranged units).
 - **Stun-lock and chain crowd control** remove agency; add diminishing returns or recovery invulnerability.
 - **Type chart bloat**: more types multiplies pairings, and balance cost rises faster than player benefit.
+- **Endless air juggles**: in character action games (Devil May Cry, Bayonetta) a launcher lifts a foe, the player follows it up and each air hit re-applies a small upward push to both, so the pair hangs. Without a cap on pushes per jump the foe never lands and never acts; cap the hangs, keep bosses out of the pop, and end the string with a knockdown ender (a slam that drags the foe to the ground). Keep launcher force, follow-up jump force and hang push in data so they can be tuned together.
+- **Style meters that reward spam or stalling**: a style rank (Devil May Cry's D to SSS, Hi-Fi Rush's grade) should score variety, not damage. Give each move kind points, cut a move repeated among the last few (Hi-Fi Rush grants about 70% on a repeat), drain points over time so standing still falls, and drop a rank or two on a hit taken (DMC4 drops two). Players report the rules are opaque, so show the rank and a bar through it, and pop the letter on a rank up.
 - **Boss as an exam of the last tutorial**: if a boss tests a skill that was never practised, the fight is a spike rather than a peak, see [[onboarding-and-tutorials]].
 
 ## Related
@@ -105,3 +107,8 @@ for a in T:
 - Jesse Schell, "The Art of Game Design", chapters on balance and challenge.
 - Sid Meier, "Interesting Decisions", GDC 2012: https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions
 - Ernest Adams and Joris Dormans, "Game Mechanics: Advanced Game Design" (2012).
+- Giant Bomb, "Launching Enemies Into the Air" and "Air Combo" concept pages: https://giantbomb.com/wiki/Concepts/Launching_Enemies_Into_the_Air
+- Construct forum, "How do I make air combo like this?" (re-apply upward velocity per air hit): https://construct.net/en/forum/construct-2/how-do-i-18/air-combo-this-132432
+- Giant Bomb, "Style Meter" concept page: https://giantbomb.com/wiki/Concepts/Style_Meter
+- Game Developer, "Style Meters and Play Aesthetics in Death of a Wish" (repeats score less): https://www.gamedeveloper.com/design/style-meters-and-play-aesthetics-in-death-of-a-wish
+- Game Rant, "Hi-Fi Rush: how to get S rank" (repeat penalty, about 70%): https://gamerant.com/hi-fi-rush-how-to-get-s-rank/
