@@ -1036,7 +1036,7 @@
    ],
    "summary": "Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk? Good encounters make the player's options matter, make threats readable before they land, and vary the question from fight to fight. This topic covers attack readability, enemy roles and combinations, counterplay, matchup systems, turn-based versus real-time choices, bosses and encounter pacing.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "related": [
     "game-balance",
     "randomness-and-luck",
