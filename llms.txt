@@ -27,6 +27,7 @@
 - [Open worlds and exploration](experience/open-world-and-exploration.md): Exploration works when the player notices something, chooses to go there, and is glad they did.
 - [Player toxicity and online safety](experience/player-toxicity-and-safety.md): If strangers can reach each other in your game, their behaviour is part of your design.
 - [Saving, checkpoints and failure](experience/saving-checkpoints-and-failure.md): Saving answers two separate questions: can the player stop now, and how much is at stake when they fail?
+- [Solid NPCs on scheduled routines](experience/solid-npcs-on-routines.md): How to make ambient townsfolk respect walls, one another and the player without giving up a cheap, time-driven schedule.
 - [User-generated content and modding](experience/user-generated-content-and-modding.md): Letting players make things can extend a game's life for years, and creates a second product: tools, sharing, search and moderation.
 - [VR comfort and interaction](experience/vr-comfort-and-interaction.md): In virtual reality the player's body is the camera, so choices that are cosmetic on a screen can make people ill.
 - [Worldbuilding and environmental storytelling](experience/worldbuilding-and-environmental-storytelling.md): Places can tell stories: a barricaded door, two plates on a table, a path worn through grass.

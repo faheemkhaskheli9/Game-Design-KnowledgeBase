@@ -724,6 +724,36 @@
    ]
   },
   {
+   "id": "solid-npcs-on-routines",
+   "path": "experience/solid-npcs-on-routines.md",
+   "title": "Solid NPCs on scheduled routines",
+   "category": "experience",
+   "tags": [
+    "npc",
+    "crowd",
+    "collision",
+    "avoidance",
+    "steering",
+    "navmesh",
+    "routine",
+    "open-world",
+    "immersion",
+    "godot"
+   ],
+   "use_cases": [
+    "NPCs walk through buildings, each other or the player",
+    "townsfolk follow a daily schedule but look like ghosts",
+    "choose between a navmesh, grid A* and local steering for villagers in a streamed or buildable world"
+   ],
+   "summary": "How to make ambient townsfolk respect walls, one another and the player without giving up a cheap, time-driven schedule. A figure placed on a timetable passes through whatever is in the way, which breaks the illusion at once.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "settlement-expansion-and-terrain",
+    "game-feel-and-juice"
+   ]
+  },
+  {
    "id": "user-generated-content-and-modding",
    "path": "experience/user-generated-content-and-modding.md",
    "title": "User-generated content and modding",
@@ -1821,7 +1851,8 @@
     "companion-followers",
     "feedback-loops-and-snowballing",
     "game-economy-sources-and-sinks",
-    "management-and-simulation-games"
+    "management-and-simulation-games",
+    "solid-npcs-on-routines"
    ]
   },
   {
