@@ -24,6 +24,7 @@ Terms used across the base, each linked to the topic that explains it.
 - **Dark pattern** - design that exploits players against their interests. [[retention-and-session-design]]
 - **Juice** - extra feedback (shake, particles, sound) that makes actions feel good. [[game-feel-and-juice]]
 - **Coyote time** - a short grace period to jump after leaving a ledge. [[game-feel-and-juice]]
+- **Kill cam (finisher camera)** - a short blended shot that frames a killing blow beside the attacker and target. [[camera-and-controls]]
 - **Kishotenketsu** - four-step level structure: introduce, develop, twist, conclude. [[level-design-and-pacing]]
 - **Ludonarrative dissonance** - conflict between what the story says and what the mechanics reward. [[narrative-and-player-agency]]
 - **Elo rating** - skill rating updated from expected vs actual results. [[multiplayer-and-social-play]]

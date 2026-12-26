@@ -1,15 +1,21 @@
 ---
 title: Camera and controls
 category: experience
-tags: [camera, controls, input, side-scroller, third-person, look-ahead, dead-zone, motion-sickness, touch, gamepad]
+tags: [camera, controls, input, side-scroller, third-person, look-ahead, dead-zone, motion-sickness, touch, gamepad, finisher, kill-cam, cinematic-blend]
 use_cases:
+  - "how should a finisher or kill camera frame the final blow?"
   - "the camera fights the player or hides what matters"
   - "players feel motion sick"
   - "how should a 2D side-scroller camera follow the character?"
   - "map actions to gamepad, keyboard or touch"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-26
 sources:
+  - https://creativebloq.com/3d/video-game-design/creating-spines-cinematic-gameplay-is-like-making-an-action-movie-within-a-game
+  - https://www.animationmentor.com/?p=101654
+  - https://twinfinite.net/guides/red-dead-redemption-2-change-camera-angles-turn-off-killcam-slow-motion-how/
+  - https://forums.nexusmods.com/topic/1320908-better-kill-cam
+  - https://thegameswiki.com/fatekeeper/wiki/finishers-and-dismemberment
   - https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers
   - https://gdcvault.com/play/1020460/50-Camera
   - https://gameaccessibilityguidelines.com/
@@ -68,6 +74,20 @@ print(round(cam))   # settles near 340 = 300 + 80 lead - 40 window
 | Top-down shooter | Offset toward the aim point | Cursor and camera feeding back |
 | Local co-op | Frame everyone, limit zoom | Players at opposite edges |
 
+**Finisher (kill) camera.** A short cut-away that frames a riposte or killing blow, as in action games and
+Red Dead Redemption 2's kill cam. What keeps it from fighting the player:
+- **A separate shot, blended in and out.** Never rotate the gameplay camera itself; afterwards "forward" and the aim
+  must be exactly as before. Blend from the gameplay camera's real pose and back to it.
+- **Beside the line, not behind it.** Place the shot off the attacker-to-target line, on the side the camera already
+  sits (no flip across the line). Distance out = the largest of a fixed minimum, a fraction of the gap and a multiple
+  of the target's height, so a towering boss and the player both stay in frame. Pull in when a wall is in the way.
+- **Short and at full speed.** About 0.2 s in, 0.6-0.7 s hold, 0.3-0.4 s out. Slow motion is optional, not required;
+  the framing alone sells the hit.
+- **Rationed.** A cooldown between non-lethal triggers (a few seconds) so it stays special; the kill always plays.
+- **Clean frame.** Hide the HUD for the shot and bring it back on the way out.
+- **Switchable.** Off under a reduced-motion setting; RDR2 lets players turn the kill cam off entirely, and players
+  mod kill cams for shorter or rarer shots when they repeat too often.
+
 **Control mapping pass.** List verbs by how often they are used and which must overlap. On a gamepad, jumping while
 aiming with the right stick fails if jump is on a face button and the thumb has to leave the stick; offer a shoulder button.
 On touch, prefer direct manipulation and few on-screen buttons, keep them near the thumbs, and make targets forgiving.
@@ -83,6 +103,8 @@ On touch, prefer direct manipulation and few on-screen buttons, keep them near t
 - Changing camera angle mid-run so "forward" means a new direction: keep the old mapping until the stick is released.
 - Smoothing per frame instead of by time: the camera behaves differently at 30 and 144 fps.
 - Inversion, sensitivity and dead-zone settings missing or not saved per device.
+- Cinematic blends that start from the wrong pose: a virtual camera that records its first output before it is
+  placed eases in from the world origin (under the ground) for its first frames. Place it, then add it to the scene.
 
 ## Related
 - [[game-feel-and-juice]] - responsiveness, buffering and camera shake.
@@ -97,3 +119,8 @@ On touch, prefer direct manipulation and few on-screen buttons, keep them near t
 - Itay Keren, "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers" (GDC 2015).
 - John Nesky, "50 Camera Mistakes" (GDC 2014).
 - Game Accessibility Guidelines, motor and vision sections.
+- Creative Bloq, "Creating SPINE's cinematic gameplay is like making an action movie within a game".
+- Animation Mentor, on blending gameplay cameras into cinematic shots.
+- Twinfinite, Red Dead Redemption 2 guide to camera angles and turning off the kill cam.
+- Nexus Mods forums, "Better Kill Cam" thread (what players change about repeated kill cams).
+- Fatekeeper wiki, "Finishers and dismemberment".
