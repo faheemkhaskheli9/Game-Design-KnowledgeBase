@@ -84,9 +84,13 @@
     "dead-zone",
     "motion-sickness",
     "touch",
-    "gamepad"
+    "gamepad",
+    "finisher",
+    "kill-cam",
+    "cinematic-blend"
    ],
    "use_cases": [
+    "how should a finisher or kill camera frame the final blow?",
     "the camera fights the player or hides what matters",
     "players feel motion sick",
     "how should a 2D side-scroller camera follow the character?",
@@ -94,7 +98,7 @@
    ],
    "summary": "The camera decides what the player knows and the controls decide what they can do about it. Both are good when nobody mentions them. Use this topic when players complain of losing sight of things, feeling sick, or fighting the scheme; those complaints often arrive disguised as \"too hard\".",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-26",
    "related": [
     "game-feel-and-juice",
     "level-design-and-pacing",
