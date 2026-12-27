@@ -23,6 +23,7 @@
 
 ## mechanics
 
+- [City plans and building clearance](mechanics/city-plans-and-building-clearance.md): How a simulated town decides in advance what each plot is for, and keeps walking room around what it builds.
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
 - [Feedback loops and snowballing](mechanics/feedback-loops-and-snowballing.md): A feedback loop is a rule where the output of the system feeds back into its input.
 - [Game balance](mechanics/game-balance.md): Balance is the practice of tuning a game's numbers and relationships so that the intended range of choices is viable, difficulty and rewards feel right, and no option makes the others pointless.

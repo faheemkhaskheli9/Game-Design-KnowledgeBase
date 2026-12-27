@@ -57,6 +57,8 @@ Check the plan against the land now and then: drop plots that became unusable, k
 
 ## Related
 - [[settlement-expansion-and-terrain]] - choosing the town's site and leveling each plot.
+- [[npc-labour-seen-and-unseen]] - how villagers gather for and raise the planned buildings.
+- [[modular-world-buildings]] - what the houses on those plots are made of.
 
 ## References
 - Salge et al., "Generative Design in Minecraft (GDMC), Settlement Generation Competition", 2018.
