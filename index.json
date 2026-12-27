@@ -61,7 +61,7 @@
    ],
    "summary": "A player action reads well when it has three visible phases: anticipation (wind-up), the active swing, and recovery (follow-through back to idle). The game decides how long the player is locked in; the animation should not be squeezed to that same length. Use this topic when attacks or tool swings look weak or robotic, or when auditing a whole set of player animations.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "related": [
     "game-feel-and-juice",
     "combat-and-encounter-design"
@@ -1079,6 +1079,35 @@
    ]
   },
   {
+   "id": "city-plans-and-building-clearance",
+   "path": "mechanics/city-plans-and-building-clearance.md",
+   "title": "City plans and building clearance",
+   "category": "mechanics",
+   "tags": [
+    "settlement",
+    "city-builder",
+    "zoning",
+    "streets",
+    "clearance",
+    "npc-village",
+    "minecraft",
+    "gdmc"
+   ],
+   "use_cases": [
+    "NPC towns look random because each building takes the first free spot",
+    "doors and streets end up blocked by trees, hills or other builds",
+    "a zoning plan must guide AI builders without ever stopping them"
+   ],
+   "summary": "How a simulated town decides in advance what each plot is for, and keeps walking room around what it builds. It solves towns that grow in a random order and buildings whose doors open onto a tree or a wall.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "settlement-expansion-and-terrain",
+    "npc-labour-seen-and-unseen",
+    "modular-world-buildings"
+   ]
+  },
+  {
    "id": "combat-and-encounter-design",
    "path": "mechanics/combat-and-encounter-design.md",
    "title": "Combat and encounter design",
@@ -1563,6 +1592,34 @@
    ]
   },
   {
+   "id": "npc-labour-seen-and-unseen",
+   "path": "mechanics/npc-labour-seen-and-unseen.md",
+   "title": "NPC labour, seen and unseen",
+   "category": "mechanics",
+   "tags": [
+    "npc",
+    "simulation-lod",
+    "colony-sim",
+    "settlement",
+    "resource-gathering",
+    "construction",
+    "reservation",
+    "open-world"
+   ],
+   "use_cases": [
+    "villagers should really gather wood and build houses, not mime it",
+    "an economy that runs as numbers off screen has to match what the player sees on screen",
+    "several workers walk to the same tree"
+   ],
+   "summary": "How to let villagers gather and build for real where the player looks, while every other settlement advances as cheap numbers. One ledger holds the truth; visible trips are an early payment into it, so nothing counts twice.",
+   "status": "draft",
+   "last_verified": "2026-12-27",
+   "related": [
+    "solid-npcs-on-routines",
+    "settlement-expansion-and-terrain"
+   ]
+  },
+  {
    "id": "platforming-and-movement",
    "path": "mechanics/platforming-and-movement.md",
    "title": "Platforming and movement",
@@ -1889,7 +1946,9 @@
     "feedback-loops-and-snowballing",
     "game-economy-sources-and-sinks",
     "management-and-simulation-games",
-    "solid-npcs-on-routines"
+    "solid-npcs-on-routines",
+    "modular-world-buildings",
+    "city-plans-and-building-clearance"
    ]
   },
   {
@@ -2333,6 +2392,33 @@
    ]
   },
   {
+   "id": "harvestable-instanced-forests",
+   "path": "process/harvestable-instanced-forests.md",
+   "title": "Harvestable trees in instanced forests",
+   "category": "process",
+   "tags": [
+    "foliage",
+    "harvesting",
+    "instancing",
+    "multimesh",
+    "godot",
+    "open-world",
+    "survival"
+   ],
+   "use_cases": [
+    "some trees can be chopped and others are only scenery",
+    "make every tree in a dense forest harvestable without losing instancing",
+    "removing one tree from a MultiMesh"
+   ],
+   "summary": "Players expect a tree that looks like a harvestable tree to be one. Draw the forest as instances, give every tree a stable id and a light body, and hide only that tree's instance when it is felled.",
+   "status": "draft",
+   "last_verified": "2026-12-26",
+   "related": [
+    "modular-world-buildings",
+    "core-gameplay-loop"
+   ]
+  },
+  {
    "id": "hitch-attribution-and-frame-budgets",
    "path": "process/hitch-attribution-and-frame-budgets.md",
    "title": "Hitch attribution and frame budgets",
@@ -2433,6 +2519,38 @@
     "scope-and-production-planning",
     "narrative-and-player-agency",
     "pricing-and-regional-prices"
+   ]
+  },
+  {
+   "id": "modular-world-buildings",
+   "path": "process/modular-world-buildings.md",
+   "title": "World buildings from the player's building pieces",
+   "category": "process",
+   "tags": [
+    "modular",
+    "building",
+    "base-building",
+    "crafting",
+    "lod",
+    "hlod",
+    "occlusion",
+    "godot",
+    "cities"
+   ],
+   "use_cases": [
+    "make towns out of the same pieces the player can craft",
+    "modular buildings cost too many draw calls",
+    "players want to build what they see in the world",
+    "town houses are solid blocks nobody can enter"
+   ],
+   "summary": "Write every town house as a list of the same grid pieces a player crafts, then merge each house into one mesh to draw it. The world becomes a catalogue of things the player can build, houses can be entered, and one set of piece models is maintained.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "settlement-expansion-and-terrain",
+    "realistic-3d-rendering",
+    "art-style-cohesion",
+    "harvestable-instanced-forests"
    ]
   },
   {

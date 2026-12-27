@@ -64,6 +64,8 @@ Ground that was already walkable stays walkable after the clamp, and neighbors o
 - [[game-economy-sources-and-sinks]] - founding supplies are a sink for a full village's surplus.
 - [[management-and-simulation-games]] - the loop around the growing settlement.
 - [[solid-npcs-on-routines]] - how the people who live there walk without passing through it.
+- [[modular-world-buildings]] - build the houses themselves from the player's pieces.
+- [[city-plans-and-building-clearance]] - what each plot is for, and the clear ground kept round it.
 
 ## References
 - Salge et al., "Generative Design in Minecraft (GDMC), Settlement Generation Competition", 2018.

@@ -9,7 +9,7 @@ use_cases:
   - "the free hand floats next to a two-handed weapon"
   - "review the animations of every player action"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-25
 sources:
   - https://aztez.com/?p=1365
   - https://www.gamedeveloper.com/programming/common-mistakes-in-game-animation
@@ -60,14 +60,19 @@ Audit method: render each action as a strip of evenly spaced frames, and measure
 
 Hands on a two-handed weapon: solve the off hand with two-bone IK to a point on the shaft held by the main hand, faded in only for clips that use both hands. One solver then fixes every clip. Godot has built-in IK modifiers again since 4.6.
 
+Creatures with no attack clip: tilt the whole body about the hind feet through the wind-up (22-26 degrees), snap it forward past level in 0.1 s on the hit, then settle over 0.35 s. It gives a readable tell without new clips, but suits four-legged bodies only.
+
 ## Trade-offs
-- **Root motion or in place:** root motion keeps feet planted but gives movement to the clip. If code moves the body, hold the clip's root still.
+- **Root motion or in place:** root motion keeps feet planted but gives movement to the clip. If code moves the body, hold the clip's root still. To do that, subtract the root's straight-line drift (end minus start, scaled by time) from every root key. Then set the play rate to code speed ÷ clip speed: a Rocketbox walk travels 1.15 m per 1.2 s loop (0.96 m/s), so a 1.2 m/s crowd plays it at 1.25×. Judge foot slide by the planted foot's median world speed (near 0), not its mean, which includes the loop's snap-back.
 - **Ready-made or custom clips:** free CC0 packs (Universal Animation Library 2, January 2026) have sword combos with separate recovery clips; they still need retargeting and measured contact times.
 
 ## Gotchas
 - Swapping a clip without re-measuring its contact time makes the hit land before or after the visible blow.
 - A clip with travel on a separate root bone is not fixed by pinning the hips.
 - A shared contact time is wrong for a model that overrides the clip with its own.
+- For a shot, the hand is fastest while raising the weapon, not when it fires. Take the contact at the recoil, not at the hand's top speed.
+- A held weapon can point the wrong way in one clip pack and look fine in another. Measure the muzzle axis in the shooting pose and store the correction on the weapon.
+- glTF allows a node either a `matrix` or scale/rotation/translation, not both. Godot 4.7 used the matrix and dropped the scale, which drew creatures 100-1000x too big. Check the drawn (skinned) height and the head-to-tail direction of every creature in a test.
 
 ## Related
 - [[game-feel-and-juice]] - hit-stop, shake and input response on top of these phases.

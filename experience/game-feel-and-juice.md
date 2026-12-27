@@ -97,6 +97,7 @@ Real examples: Celeste (forgiveness windows plus tiny corner-correction so you s
 - Frame-rate dependent tuning: coyote windows, acceleration and decay written per frame change with refresh rate; use delta time.
 - Juice on everything equals juice on nothing; reserve the biggest effects for the rarest, most important events so they stay meaningful.
 - Screen shake that moves the HUD or the aim reticle hurts accuracy; shake the world camera, not the UI.
+- "Ranged weapons are hard and I can't see why I miss": check the hitbox before tuning damage or spread. Compare the target's collision height with its drawn height (a low walking box under a human figure lets chest and head shots pass through), test shots against the drawn size, and let a near miss count (bullet magnetism; Vicencio-Moreira et al., CHI 2014, studied aim-assist techniques). The reticle must agree with the shot: hit colour only when a shot would land, an out-of-range state, a gap as wide as the spread, and a stated reason on a miss.
 - Audio is half of feel. A silent hit-stop feels like a bug; add pitch and volume variation so repeated sounds do not fatigue.
 - Hit-stop applied to the player on getting hit can feel like lag; use it for the attacker's successful hits and keep input live where possible.
 
@@ -117,4 +118,5 @@ Real examples: Celeste (forgiveness windows plus tiny corner-correction so you s
 - Jan Willem Nijman (Vlambeer), "The art of screenshake" talk: https://www.youtube.com/watch?v=AJdEqssNZ-U
 - Martin Jonasson and Petri Purho, "Juice it or lose it" talk: https://www.youtube.com/watch?v=Fy0aCDmgnxg
 - Celeste source code (player movement, coyote and buffer handling): https://github.com/NoelFB/Celeste
+- Vicencio-Moreira, Mandryk, Gutwin, Bateman, "The Effectiveness (or Lack Thereof) of Aim-Assist Techniques in First-Person Shooter Games", CHI 2014, doi 10.1145/2556288.2557308 (search abstract read 2026-12-24, not the full paper)
 - Squirrel Eiserloh, GDC "Math for Game Programmers: Juicing Your Cameras with Maths" (trauma-based shake).

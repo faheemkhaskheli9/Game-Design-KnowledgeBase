@@ -44,6 +44,7 @@
 ## mechanics
 
 - [Boss design](mechanics/boss-design.md): A boss is an exam with a story attached.
+- [City plans and building clearance](mechanics/city-plans-and-building-clearance.md): How a simulated town decides in advance what each plot is for, and keeps walking room around what it builds.
 - [Combat and encounter design](mechanics/combat-and-encounter-design.md): Combat is a conversation between the player's toolset and the enemy's behaviour, and each encounter is a question you ask the player: can you read this, counter it, and manage risk?
 - [Companion and follower behaviour](mechanics/companion-followers.md): How followers that walk, work and fight beside the player should keep up, choose work, retreat and explain themselves.
 - [Companion stances and orders](mechanics/companion-stances.md): A stance is a standing rule that tells an allied character when it may start a fight and how far it may go to finish it.
@@ -58,6 +59,7 @@
 - [Meaningful choices](mechanics/meaningful-choices.md): A game is largely a stream of decisions.
 - [Melee combat, fighting games and frame data](mechanics/melee-combat-and-frame-data.md): Melee combat is a conversation in time: each move commits the attacker for a while, and that commitment is what the other side answers.
 - [Metroidvania design](mechanics/metroidvania-design.md): A metroidvania is one connected world that opens up as the player gains abilities.
+- [NPC labour, seen and unseen](mechanics/npc-labour-seen-and-unseen.md): How to let villagers gather and build for real where the player looks, while every other settlement advances as cheap numbers.
 - [Platforming and movement](mechanics/platforming-and-movement.md): In a platformer, movement is the game, so it has to be enjoyable on an empty screen before any level exists.
 - [Probability and game math](mechanics/probability-and-game-math.md): A handful of calculations answers most balance questions: expected value, spread, the chance of at least one success, and streaks.
 - [Procedural generation](mechanics/procedural-generation.md): Procedural generation makes content by rules instead of by hand.
@@ -85,9 +87,11 @@
 - [Choosing a game engine](process/engine-choice.md): The best engine is usually the one in which your team can finish this game.
 - [Game jams](process/game-jams.md): A game jam is a short, public deadline for a small game, usually with a theme.
 - [Generative AI in game design and production](process/generative-ai-in-games.md): Generative AI can speed up exploration and produce content, before release or live during play.
+- [Harvestable trees in instanced forests](process/harvestable-instanced-forests.md): Players expect a tree that looks like a harvestable tree to be one.
 - [Hitch attribution and frame budgets](process/hitch-attribution-and-frame-budgets.md): A hitch is one frame that takes far longer than its neighbours.
 - [Launch and store page](process/launch-and-store-page.md): A launch is won or lost before release day, by whether the right players could find the game and understand it in seconds.
 - [Localization](process/localization.md): Localization makes a game feel made for players of another language, not only translated for them.
+- [World buildings from the player's building pieces](process/modular-world-buildings.md): Write every town house as a list of the same grid pieces a player crafts, then merge each house into one mesh to draw it.
 - [Player research methods](process/player-research-methods.md): Research methods answer different questions: some show what players do, others why, how many, or how it feels over weeks.
 - [Playtesting and metrics](process/playtesting-and-metrics.md): Playtesting is observing real players with your game to learn what they do, where they get stuck and what they feel.
 - [Predictive world streaming](process/predictive-world-streaming.md): A streamed world loads chunks around the player.

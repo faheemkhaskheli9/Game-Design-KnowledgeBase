@@ -42,6 +42,11 @@ keeps trying worthwhile.
 - **Player-chosen difficulty**: selectable modes and assist options let players
   place themselves in the channel. *Celeste*'s Assist Mode offers adjustable
   game speed, extra dashes and invincibility without shaming the player.
+- **Time-driven difficulty**: the clock itself raises the threat, so every
+  detour is a trade between more loot and stronger enemies. *Risk of Rain 2*
+  grows its difficulty coefficient linearly with minutes played, multiplies it
+  by 1.15 per completed stage, and derives enemy level and kill rewards from
+  it (riskofrain2.wiki.gg/wiki/Difficulty, read 2026-12-27).
 - **Failure cost**: the price of dying (lost time, items, progress) shapes
   how bold players are willing to be.
 
