@@ -50,6 +50,17 @@ Review from screenshots, not from code. For each screen:
 
 Fix shared causes in the theme or widget rather than screen by screen, then take the same screenshots again.
 
+When the menus "look like an app", these changes to the shared material did the most in one large RPG (2026-12):
+
+| App-like | Game-like |
+|---|---|
+| Page in a bordered dialog box | Page straight on a dark, blurred view of the world; keep a solid box in high-contrast mode |
+| Grey filled buttons, white main button | Dark glass buttons, one metal main button |
+| Outlined rectangle on the selected entry | A lit band that fades out, with an edge mark |
+| Hard-edged tint behind HUD text | Tint whose edges fade into the scene |
+| Large blank area under a short bag | Empty slots down to the foot of the list |
+| Status lines boxed like text fields | Plain text; boxes only for things the player can use |
+
 ## Trade-offs
 - **Minimal vs informative.** Exploration games gain from an empty screen; competitive and survival games need state at a glance. Offer toggles and opacity rather than guessing for everyone.
 - **Wrap vs trim.** Wrapping keeps meaning but moves the layout; trimming keeps the layout but hides meaning. Wrap costs, requirements and warnings; trim titles in lists that have a detail pane.
