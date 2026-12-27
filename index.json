@@ -424,7 +424,7 @@
    ],
    "summary": "The HUD answers \"what do I need to know right now?\" and menus answer \"what can I do about it?\". Most HUD problems are not missing information but wrong priority: too much shown at once, one colour meaning two things, or text that cannot be read at the player's distance and scale. This topic gives a way to review both from real screenshots.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-27",
    "related": [
     "game-feel-and-juice",
     "onboarding-and-tutorials",

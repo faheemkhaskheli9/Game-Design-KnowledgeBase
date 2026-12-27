@@ -8,10 +8,12 @@ use_cases:
   - "text is hard to read or cut off in menus"
   - "minimap markers do not tell players what is dangerous"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-27
 sources:
   - https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102
   - https://devdocs.xbox.com/gaming/accessibility/xbox-accessibility-guidelines/101
+  - https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/113
+  - https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/115
   - https://www.strayspark.studio/blog/game-ui-ux-design-principles
   - https://bootcamp.uxdesign.cc/7-obvious-beginner-mistakes-with-your-games-hud-from-a-ui-ux-art-director-d852e255184a
 ---
@@ -72,6 +74,10 @@ When the menus "look like an app", these changes to the shared material did the 
 - A HUD element that hides itself also hides that its key exists. Teach it once before hiding it.
 - Hiding a danger marker for tidiness is worse than clutter; when unsure whether a foe should show, show it.
 
+- A confirm button that appears under the button just pressed turns a double-click into a yes. Ignore the second press for about 400 ms, or put the confirmation elsewhere. Xbox guideline 115 asks for a review step before permanent actions, such as dismissing a companion, and says not to require a button hold for it.
+- Rebuilding a menu on every data update throws keyboard and gamepad focus back to the first control. Update the widgets in place, or put focus back on the control in the same spot. Do not restore it when the new page has a different, destructive button there.
+- Filtering a list while an item is selected can leave its action buttons working on something the player no longer sees. Clear the selection with the filter.
+
 ## Related
 - [[game-feel-and-juice]] - feedback that lives in the world lets the HUD show less.
 - [[onboarding-and-tutorials]] - teaching what the HUD means, one element at a time.
@@ -82,6 +88,6 @@ When the menus "look like an app", these changes to the shared material did the 
 - [[localization]] - layouts that survive longer translated text.
 
 ## References
-- Microsoft, Xbox Accessibility Guidelines 101 (text display) and 102 (contrast).
+- Microsoft, Xbox Accessibility Guidelines 101 (text display), 102 (contrast), 113 (focus handling) and 115 (destructive actions).
 - StraySpark, "Game UI/UX design principles".
 - UX Design Bootcamp, "7 obvious beginner mistakes with your game's HUD, from a UI/UX art director".
