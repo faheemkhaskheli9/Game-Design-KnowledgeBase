@@ -43,6 +43,7 @@ Real games:
 - **Catan**: resources from settlements fund more settlements (positive), but the robber and trading (players refuse to trade with the leader) provide soft negative feedback.
 - **StarCraft / MOBAs**: a kill gives gold, gold gives items, items give kills. Many MOBAs add bounties for killing a leading player and extra XP for lower-level heroes to temper it.
 - **Chess**: material advantage is a positive loop, and it is intended: it brings the game to an end.
+- **Self-breeding animals** (Minecraft mods): more animals make more animals, so the herd needs a brake. The Natural Reproduction mod stops births at a local density (8 of a species in its check radius by default). A food cost per birth is a second, visible brake. Check the cap only when a birth is about to happen, not every tick. (Checked 2026-12-25 from search results: https://www.curseforge.com/minecraft/mc-mods/dg-natural-reproduction)
 
 A tiny simulation to see how the strength of a loop changes how often the early leader wins (two players with equal skill, random luck on each round):
 

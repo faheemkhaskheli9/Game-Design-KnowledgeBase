@@ -57,6 +57,8 @@ Ground that was already walkable stays walkable after the clamp, and neighbors o
 - Without a status line saying what is missing, a blocked expansion looks like a bug.
 
 ## Related
+- [[modular-world-buildings]] - build the houses themselves from the player's pieces.
+- [[solid-npcs-on-routines]] - how the people who live there walk without passing through it.
 - [[feedback-loops-and-snowballing]] - daughter villages compound growth, so cap them with land or population.
 - [[game-economy-sources-and-sinks]] - founding supplies are a sink for a full village's surplus.
 
