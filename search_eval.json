@@ -66,6 +66,7 @@
 {"q": "attack animation wind-up, active and recovery phases", "expect": ["action-animation-phases"]},
 {"q": "NPC shops whose stock is made by villagers and can run out", "expect": ["game-economy-sources-and-sinks"]},
 {"q": "villagers gather wood and build houses by themselves", "expect": ["npc-labour-seen-and-unseen"]},
+{"q": "build towns from the same pieces the player can craft", "expect": ["modular-world-buildings"]},
 {"q": "best database index for a SQL query", "expect": []},
 {"q": "kubernetes ingress certificate renewal", "expect": []},
 {"q": "pediatric antibiotic dosage", "expect": []},
