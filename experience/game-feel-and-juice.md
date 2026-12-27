@@ -102,6 +102,7 @@ Real examples: Celeste (forgiveness windows plus tiny corner-correction so you s
 
 ## Related
 - [[core-gameplay-loop]] - the verb you are polishing is repeated thousands of times, so its feel dominates the loop.
+- [[action-animation-phases]] - wind-up, swing and recovery timing under the effects.
 - [[prototyping-and-finding-the-fun]] - add juice early in prototypes to judge the verb fairly.
 - [[combat-and-encounter-design]] - hit feedback and telegraphs are the core of combat readability.
 - [[audio-and-music-design]] - the sound half of every hit, jump and pickup.

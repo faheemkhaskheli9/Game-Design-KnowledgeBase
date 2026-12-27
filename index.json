@@ -36,6 +36,38 @@
    ]
   },
   {
+   "id": "action-animation-phases",
+   "path": "experience/action-animation-phases.md",
+   "title": "Action animation phases",
+   "category": "experience",
+   "tags": [
+    "animation",
+    "anticipation",
+    "follow-through",
+    "recovery",
+    "attack-timing",
+    "cancel-window",
+    "root-motion",
+    "inverse-kinematics",
+    "melee",
+    "godot"
+   ],
+   "use_cases": [
+    "attacks look weak, stiff or snap back to idle after the hit",
+    "a swing clip is longer than the attack and looks sped up when squeezed in",
+    "the character slides off its collider or snaps back during an attack",
+    "the free hand floats next to a two-handed weapon",
+    "review the animations of every player action"
+   ],
+   "summary": "A player action reads well when it has three visible phases: anticipation (wind-up), the active swing, and recovery (follow-through back to idle). The game decides how long the player is locked in; the animation should not be squeezed to that same length. Use this topic when attacks or tool swings look weak or robotic, or when auditing a whole set of player animations.",
+   "status": "draft",
+   "last_verified": "2026-12-24",
+   "related": [
+    "game-feel-and-juice",
+    "combat-and-encounter-design"
+   ]
+  },
+  {
    "id": "audio-and-music-design",
    "path": "experience/audio-and-music-design.md",
    "title": "Audio and music design",
@@ -327,6 +359,7 @@
    "last_verified": "2026-12-24",
    "related": [
     "core-gameplay-loop",
+    "action-animation-phases",
     "prototyping-and-finding-the-fun",
     "combat-and-encounter-design",
     "audio-and-music-design",
@@ -2135,6 +2168,7 @@
    "last_verified": "2026-12-24",
    "related": [
     "generative-ai-in-games",
+    "realistic-3d-rendering",
     "prototyping-and-finding-the-fun",
     "character-design-and-readability"
    ]
@@ -2636,6 +2670,40 @@
    ]
   },
   {
+   "id": "realistic-3d-rendering",
+   "path": "process/realistic-3d-rendering.md",
+   "title": "Realistic look in 3D games",
+   "category": "process",
+   "tags": [
+    "rendering",
+    "realism",
+    "pbr",
+    "normal-map",
+    "roughness",
+    "soft-shadows",
+    "ambient-occlusion",
+    "volumetric-fog",
+    "bloom",
+    "tone-mapping",
+    "agx",
+    "aces",
+    "godot"
+   ],
+   "use_cases": [
+    "make the game look realistic",
+    "the 3D scene looks flat, plastic or like a prototype",
+    "which rendering features matter most for a realistic outdoor scene",
+    "choose between AgX and ACES tone mapping"
+   ],
+   "summary": "\"Make it realistic\" is not one switch. It is a short list of separate techniques, and a scene looks fake when any of them is missing. Use this topic to audit a scene against that list and fix the weakest item first. Materials and light come before post-processing.",
+   "status": "draft",
+   "last_verified": "2026-12-25",
+   "related": [
+    "art-style-cohesion",
+    "game-feel-and-juice"
+   ]
+  },
+  {
    "id": "scope-and-production-planning",
    "path": "process/scope-and-production-planning.md",
    "title": "Scope and production planning",
@@ -2693,11 +2761,12 @@
     "design currencies, crafting and shops for an RPG or survival game",
     "decide whether to allow player-to-player trading",
     "separate soft and hard currency without making the game pay to win",
-    "simulate an economy before shipping it"
+    "simulate an economy before shipping it",
+    "NPC shops whose stock is made by villagers and can run out"
    ],
    "summary": "A game economy is the set of resources, how they enter the game (sources or faucets), how they leave (sinks or drains), and how players convert them. The designer's job is to keep flows balanced so rewards stay meaningful over months. Unbalanced flows cause inflation, scarcity or exploits that no combat tuning can fix.",
    "status": "draft",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-26",
    "related": [
     "progression-systems",
     "reward-schedules-and-loot",

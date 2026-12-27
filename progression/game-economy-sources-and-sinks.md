@@ -8,8 +8,9 @@ use_cases:
   - "decide whether to allow player-to-player trading"
   - "separate soft and hard currency without making the game pay to win"
   - "simulate an economy before shipping it"
+  - "NPC shops whose stock is made by villagers and can run out"
 status: draft
-last_verified: 2026-12-24
+last_verified: 2026-12-26
 sources:
   - https://gamebalanceconcepts.wordpress.com/
   - https://machinations.io/
@@ -17,6 +18,10 @@ sources:
   - https://www.eveonline.com/news/view/monthly-economic-report-may-2026
   - https://worldofwarcraft.blizzard.com/en-us/news/18141101/introducing-the-wow-token
   - https://www.gamesbrief.com/
+  - https://ianparberry.com/pubs/econ.pdf
+  - https://gamedeveloper.com/design/bazaarbot-an-open-source-economics-engine
+  - https://discussions.unity.com/t/economy-design-in-a-single-player-simulation-game/596443
+  - https://www.gamedeveloper.com/design/the-trials-and-tribulations-of-balancing-your-in-game-economy
 ---
 
 # Game economy - sources and sinks
@@ -69,6 +74,15 @@ for label, kwargs in [("weak sink", dict(spend_rate=0.01)),
 
 With a proportional sink, average wealth converges toward income divided by spend rate. A weak sink lets wealth keep growing for months, so prices must inflate, while a strong one stabilizes early. Real games use sinks that scale with wealth (percentage repair costs, high-end upgrade tiers), because flat sinks do nothing against rich veterans.
 
+## NPC shops that make their own stock
+A shop with endless goods and endless gold is an unlimited faucet and sink. Letting villagers produce what they sell closes the loop:
+- **Production has input costs.** Each trade turns resources into goods, limited by workers and skill, so goods cannot appear from nothing (Doran and Parberry's agents each produce by role, and a shortage moves up the chain).
+- **Stock depletes on sale and refills by production**, up to a cap per item. The cap stops over-production from burying demand.
+- **The trader has a purse.** What the player buys fills it and what the player sells empties it, so selling junk stops paying when the purse is empty.
+- **Price answers scarcity within bounds** (for example 0.8x to 1.5x of the base). Free-running prices such as BazaarBot's price beliefs are richer but harder to read and to test in a single-player game.
+- **Check resale at every price state.** The lowest buy price anywhere must stay at or above the highest sell price, or scarcity pricing becomes a money machine.
+- **Watch for NPCs printing money.** A daily purse refill is a faucet: cap it.
+
 ## Trade-offs
 - **Closed vs open economy**: closed (no trading) is fully controllable and cheat-resistant; open has emergent depth and community, but needs active monitoring and fighting RMT (real-money trading) and bots.
 - **Soft vs hard currency**: separating them protects progression from pay-to-win, but conversion between them must be one-way or very tightly limited.
@@ -99,3 +113,7 @@ With a proportional sink, average wealth converges toward income divided by spen
 - CCP, EVE Online Monthly Economic Report (example): https://www.eveonline.com/news/view/monthly-economic-report-may-2026
 - Blizzard, "Introducing the WoW Token" (no auction house cut): https://worldofwarcraft.blizzard.com/en-us/news/18141101/introducing-the-wow-token
 - Nicholas Lovell, GamesBrief on free-to-play economies: https://www.gamesbrief.com/
+- Doran and Parberry, "Emergent Economies for Role Playing Games" (2010): https://ianparberry.com/pubs/econ.pdf
+- BazaarBot, an open-source economics engine: https://gamedeveloper.com/design/bazaarbot-an-open-source-economics-engine
+- Unity forum, economy design in a single player simulation game: https://discussions.unity.com/t/economy-design-in-a-single-player-simulation-game/596443
+- "The Trials and Tribulations of Balancing Your In-Game Economy": https://www.gamedeveloper.com/design/the-trials-and-tribulations-of-balancing-your-in-game-economy

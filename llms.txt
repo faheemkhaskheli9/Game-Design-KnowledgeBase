@@ -7,6 +7,7 @@
 ## experience
 
 - [Accessibility design](experience/accessibility-design.md): Accessibility is removing demands that stop people from playing and that the game does not need.
+- [Action animation phases](experience/action-animation-phases.md): A player action reads well when it has three visible phases: anticipation (wind-up), the active swing, and recovery (follow-through back to idle).
 - [Audio and music design](experience/audio-and-music-design.md): Game audio does three jobs: it confirms what the player did, tells them what they cannot see, and sets the mood.
 - [Camera and controls](experience/camera-and-controls.md): The camera decides what the player knows and the controls decide what they can do about it.
 - [Character design and readability](experience/character-design-and-readability.md): A game character is a tool before it is a picture: players must recognise who it is, what it is doing and what it can do, often in a fraction of a second and at a small size.
@@ -94,6 +95,7 @@
 - [Prototyping and finding the fun](process/prototyping-and-finding-the-fun.md): Prototyping is building the cheapest thing that can answer one design question, then playing it.
 - [Publishers, funding and pitching](process/publishers-funding-and-pitching.md): Outside money buys time and expertise, and is paid for with revenue, control or both.
 - [QA and bug triage](process/qa-and-bug-triage.md): Quality assurance finds out what state the game is really in, early enough to do something about it.
+- [Realistic look in 3D games](process/realistic-3d-rendering.md): "Make it realistic" is not one switch.
 - [Scope and production planning](process/scope-and-production-planning.md): Scope is everything the game promises to contain, multiplied by the quality each piece needs.
 
 ## progression
