@@ -57,11 +57,13 @@
     "a swing clip is longer than the attack and looks sped up when squeezed in",
     "the character slides off its collider or snaps back during an attack",
     "the free hand floats next to a two-handed weapon",
-    "review the animations of every player action"
+    "review the animations of every player action",
+    "the player stutters or lags while running although the frame rate is steady",
+    "many enemies have no attack, hit or death animation"
    ],
    "summary": "A player action reads well when it has three visible phases: anticipation (wind-up), the active swing, and recovery (follow-through back to idle). The game decides how long the player is locked in; the animation should not be squeezed to that same length. Use this topic when attacks or tool swings look weak or robotic, or when auditing a whole set of player animations.",
    "status": "draft",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-28",
    "related": [
     "game-feel-and-juice",
     "combat-and-encounter-design"

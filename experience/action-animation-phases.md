@@ -8,8 +8,10 @@ use_cases:
   - "the character slides off its collider or snaps back during an attack"
   - "the free hand floats next to a two-handed weapon"
   - "review the animations of every player action"
+  - "the player stutters or lags while running although the frame rate is steady"
+  - "many enemies have no attack, hit or death animation"
 status: draft
-last_verified: 2026-12-25
+last_verified: 2026-12-28
 sources:
   - https://aztez.com/?p=1365
   - https://www.gamedeveloper.com/programming/common-mistakes-in-game-animation
@@ -18,6 +20,7 @@ sources:
   - https://www.gamedeveloper.com/game-platforms/anatomy-of-an-enemy-attack-in-dark-souls-3
   - https://godotengine.org/article/inverse-kinematics-returns-to-godot-4-6/
   - https://opengameart.org/content/universal-animation-library-2
+  - https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/advanced_physics_interpolation.html
 ---
 
 # Action animation phases
@@ -62,11 +65,15 @@ Hands on a two-handed weapon: solve the off hand with two-bone IK to a point on 
 
 Creatures with no attack clip: tilt the whole body about the hind feet through the wind-up (22-26 degrees), snap it forward past level in 0.1 s on the hit, then settle over 0.35 s. It gives a readable tell without new clips, but suits four-legged bodies only.
 
+For any body, write each move once (claw, bite, dive, recoil, collapse) as degrees on named parts (`arm_r`, `neck`, `wing`) in the figure's own frame, and give each creature a list of its bones per part. One set of about nine moves then fills the missing attack, hit and death clips of a whole bestiary; keep the wingbeat loop playing under a flyer's move. Combine it with the whole-body tilt.
+
 ## Trade-offs
 - **Root motion or in place:** root motion keeps feet planted but gives movement to the clip. If code moves the body, hold the clip's root still. To do that, subtract the root's straight-line drift (end minus start, scaled by time) from every root key. Then set the play rate to code speed ÷ clip speed: a Rocketbox walk travels 1.15 m per 1.2 s loop (0.96 m/s), so a 1.2 m/s crowd plays it at 1.25×. Judge foot slide by the planted foot's median world speed (near 0), not its mean, which includes the loop's snap-back.
 - **Ready-made or custom clips:** free CC0 packs (Universal Animation Library 2, January 2026) have sword combos with separate recovery clips; they still need retargeting and measured contact times.
 
 ## Gotchas
+- A figure moved on fixed physics ticks but drawn every frame looks laggy at a low or uneven frame rate: 2, 3 or 4 ticks fall in each frame. Draw the figure and its camera together between the last two ticks; keep aim and hits on the tick, and skip it for a teleport.
+- An importer may drop tracks for bones a clip never turns. A generated clip has to add them itself, and the bones have to be put back to rest when it ends.
 - Swapping a clip without re-measuring its contact time makes the hit land before or after the visible blow.
 - A clip with travel on a separate root bone is not fixed by pinning the hips.
 - A shared contact time is wrong for a model that overrides the clip with its own.
