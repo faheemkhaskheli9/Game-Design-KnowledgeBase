@@ -65,6 +65,7 @@ clone it from GitHub; if you cannot reach it, say the topic is out of scope here
 | AI models for NPCs, content generation with LLMs, speech, machine learning | [AI Knowledge Base](https://github.com/faheemkhaskheli9/AI-Knowledge-Base) (start at its `INDEX.md`) |
 | Account security, anti-cheat as a security problem, server hardening, secrets, incident response | [Cyber Security Knowledge Base](https://github.com/faheemkhaskheli9/Cyber-Security-Knowledge-Base) (start at its `README.md`) |
 | Health claims, therapeutic games, clinical accuracy and safety | [Medical Knowledge Base](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) (start at its `AGENTS.md`) |
+| Chemistry-inspired educational mechanics, substances, materials and scientific accuracy | [Chemistry Knowledge Base](https://github.com/faheemkhaskheli9/Chemistry-Knowledge-Base) (start at its `INDEX.md`) |
 
 Link to them with plain GitHub URLs, never `[[links]]` (those resolve only inside this repo).
 
@@ -91,3 +92,7 @@ Link to them with plain GitHub URLs, never `[[links]]` (those resolve only insid
 6. New terms go in `glossary.md` as `- **Term** - definition. [[topic]]`.
 7. LF line endings, UTF-8.
 8. After adding a topic, add a question a user might ask to `search_eval.json`.
+
+## Chemistry and scientific data
+
+For chemistry-inspired gameplay, use fictional materials and abstract reaction rules where real procedures would be unsafe. Use the chemistry KB to check conceptual claims (e.g. conservation, phase changes, molecular structures), then test whether the simplified rules communicate the intended learning goal.
