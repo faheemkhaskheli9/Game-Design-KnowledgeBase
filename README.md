@@ -29,3 +29,9 @@ tests, QA, community, funding, engine choice and game jams.
 
 After adding or editing a topic: `python build_index.py`, `python test_search.py`,
 and `python check_snippets.py` if it contains code.
+
+## Game design and game development resources
+
+Study game mechanics, gameplay loops, RPG progression, combat design, level design, procedural generation, game economy balancing, multiplayer game design and player research using the topic index and scenario guides. This collection is intended for game developers, indie game designers, students and AI coding agents.
+
+Related: [software engineering and cybersecurity](https://github.com/faheemkhaskheli9/Computer-Science-Knowledge-Base) for game systems and [artificial intelligence and machine learning](https://github.com/faheemkhaskheli9/AI-Knowledge-Base) for AI techniques.
